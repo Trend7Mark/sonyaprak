@@ -189,3 +189,11 @@ ElevenLabs kütüphanesinden seçilecek. Türkçe, popüler, ek ücretsiz sesler
 - Fiyat süreye bağlı: yaklaşık 10 kredi/saniye (otomatik kısa ses ≈17 kredi). 15 sn'lik döngü ≈150 kredi.
 - Elde olanlar: `ses/sfx/` (ofis saati, imza + cep saati, kâğıt, kapı + adım, vapur, şantiye, boş ev rüzgârı, telefon, bağ kuşları). Kısa olanlar kurguda çapraz geçişle döngüye alınıyor.
 - Kurgu betiği: yayın sürümü `yayin/B01-P1/`; Ali Rıza Seyfullah Kartal repliklerinin tek seferde üretilip kayda yerleştirilmesiyle yapıldı (`ses/B01-P1/`).
+
+## Üretim akışı: Neon + Claude (kullanıcı kararı, 11 Ara 2026)
+Neon = Antigravity CLI (`agy`, Gemini 4 Neon), bulut oturumunda Google girişiyle çalışır; ses dinleyip video izleyebiliyor (test edildi).
+1. **Senaryo:** Neon araştırır ve metni yazar → Claude kaynakları kontrol eder → kullanıcı onayına sunar.
+2. **Ses ve karakter çizimleri gelince:** Neon sesi dinler, metinle karşılaştırıp hata arar (rapor: `neon/`).
+3. **Kareler ve video çıkınca:** Neon izler, hata listesi verir (rapor: `neon/`).
+4. **Son düzeltmeler, render ve teslim:** Claude.
+Not: Neon girişi yalnızca o bulut oturumunda geçerli; yeni oturumda giriş bağlantısı yeniden açılır, kullanıcı kodu sohbete yapıştırır.
