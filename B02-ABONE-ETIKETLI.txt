@@ -1,0 +1,95 @@
+SON YAPRAK · 2. BÖLÜM · "TEKLİF" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v1 (onay bekliyor)
+ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
+Zaman: 1. bölümün ertesi günü. Yeni gün = yeni kıyafet (ALI-02, NES-02, EMR-02, LAR-01).
+Açılış kalıbı: S (sondan bir an). Son soru: Emre bu paraya neden bu kadar muhtaç?
+
+SESLER · 2. BÖLÜM
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled        [quietly]
+NESRİN    Mimoza                                     [worried]
+EMRE      Fatih Yıldırım                             [nervous]
+KENAN     Ahmet – Steady, Confident and Deep         [confident]   (telefon efekti YOK: bu bölümde yüz yüze)
+LARA      — SEÇİLECEK (3 aday → deneme → onay)        [cold]
+
+====================================================================
+PARÇA 1 · SAHNE 1–2 · Dolap Sokağı (açılış, sondan bir an) + Kadıköy mutfak, sabah · 5 ses (ANLATICI, ALİ RIZA, KENAN, EMRE, NESRİN)
+====================================================================
+
+[ANLATICI] [softly] Üsküdar. Dolap Sokağı. Tozlu bir masanın üstünde beyaz bir zarf duruyor.
+[KENAN] [calm] Açmanıza gerek yok, Ali Rıza Bey. Rakamı hepiniz duydunuz.
+[ALİ RIZA] [firm] Duyduk. Cevabı da duyun. Bu ev satılmaz.
+[ANLATICI] [softly] Odada beş kişi var. Biri hariç hepsi zarfa bakıyor. [pause] Aynı günün sabahı.
+[ANLATICI] [softly] Kadıköy. Ali Rıza çayını karıştırıyor. Emre gece hiç uyumamış.
+[EMRE] [nervous] Dün gece bir şey sordum, baba. Cevap vermedin.
+[ALİ RIZA] [quietly] Cevabı yok. Çünkü satılık değil.
+[NESRİN] [surprised] Ne satılık değil? Neden bahsediyorsunuz?
+[ALİ RIZA] [tired] Dolap Sokağı'ndaki ev. Bir adam aradı. Almak istiyor.
+[NESRİN] [hurt] Dün gece mi? Ben yanındaydım, Ali Rıza. Bana bir kelime etmedin.
+[ALİ RIZA] [quietly] Söyleyecek bir şey yoktu. Hayır dedim, bitti.
+[EMRE] [nervous] Bitmedi, baba. Kenan Bey bugün saat üçte evde bekliyormuş. Hepimizi.
+[ALİ RIZA] [suspicious] Hepimizi mi? Bunu nereden biliyorsun?
+[EMRE] [nervous] Beni aradı.
+[ALİ RIZA] [cold] Ne zaman?
+[EMRE] [quietly] Geçen hafta.
+[ANLATICI] [softly] Mutfakta kimse konuşmuyor. Nesrin bileğindeki tek bileziği çeviriyor.
+[ALİ RIZA] [bitter] Bir haftadır biliyorsun. Ve dün akşam sofrada kadeh kaldırdın.
+[EMRE] [firm] Sen de emekli olduğunu bir gün sakladın, baba. Bu evde herkes bir şey saklıyor.
+[NESRİN] [firm] Yeter. İkiniz de.
+[ANLATICI] [softly] Ali Rıza ceketini alıyor. Cep saatine bakıyor.
+[ALİ RIZA] [cold] Saat üçte orada olacağız. Ama satmak için değil.
+
+====================================================================
+PARÇA 2 · SAHNE 3–4 · Dolap Sokağı, öğleden sonra · kapı önü + evin içi · 6 ses (ANLATICI, ALİ RIZA, NESRİN, EMRE, LARA, KENAN)
+====================================================================
+
+[ANLATICI] [softly] Dolap Sokağı. İki yanında şantiye, arkasında yangın duvarı. Ortada küçük, eski bir ev. Kapının önüne sarı yapraklar birikmiş.
+[ANLATICI] [softly] Kapıda biri bekliyor. Siyah gözlüklü, uzun siyah saçlı bir kadın.
+[NESRİN] [surprised] Lara? Sen burada ne arıyorsun?
+[LARA] [cold] Emre söyledi. Ailece toplanıyormuşuz. Beni çağırmak aklınıza gelmedi herhalde.
+[EMRE] [nervous] Ben… evet. Ben söyledim.
+[ANLATICI] [softly] Emre söylememişti. Ama kimse sormadı.
+[ANLATICI] [softly] Siyah bir araba sokağın başında duruyor. Kenan iniyor. Elinde deri bir dosya.
+[KENAN] [confident] Ali Rıza Bey. Nihayet yüz yüzeyiz. Nesrin Hanım, Emre Bey. [pause] Lara Hanım.
+[ANLATICI] [softly] Kimse Lara'yı tanıştırmadı. Kenan adını biliyordu.
+[ALİ RIZA] [cold] Kapı açık, Kenan Bey. Ama ev satılık değil.
+[KENAN] [chuckles] Biliyorum. Ben sadece görmek istiyorum.
+[ANLATICI] [softly] İçerisi karanlık. İki oda. Toz. Pencere, yarısı yıkık bir yangın duvarına bakıyor.
+[KENAN] [calm] Yüz yıl. Bir duvara bakarak geçmiş yüz yıl.
+[ALİ RIZA] [quietly] Babam bu pencereden bakardı. Dedem de. Onlar duvarı değil, ötesini görürdü.
+[LARA] [sarcastic] Ötesinde şantiye var, baba.
+[NESRİN] [hurt] Lara.
+[LARA] [cold] Ne? Yalan mı? Bu ev yıllardır kimseye bir şey vermedi. Sadece vergi.
+[EMRE] [nervous] Lara haklı, anne. Çatı akıyor. Duvar her kış biraz daha eğiliyor.
+[ALİ RIZA] [bitter] Siz bu eve bir kere bile gelmediniz. Çatının aktığını nereden biliyorsunuz?
+[ANLATICI] [softly] Emre ile Lara birbirine bakıyor. Kenan gülümsüyor.
+[KENAN] [calm] Ben söyledim. Raporu gönderdim. Çocuklarınız ödevini yapmış, Ali Rıza Bey.
+[ANLATICI] [softly] Kenan dosyayı açıyor. Tozlu masanın üstüne beyaz bir zarf koyuyor.
+
+====================================================================
+PARÇA 3 · SAHNE 5–6 · Dolap Sokağı: teklif + sokak, akşamüstü · 6 ses (ANLATICI, KENAN, ALİ RIZA, LARA, EMRE, NESRİN)
+====================================================================
+
+[KENAN] [confident] Altmış milyon lira. Peşin. Bu hafta.
+[ANLATICI] [softly] Odada kimse nefes almıyor. Rüzgâr pencereden bir yaprak içeri atıyor.
+[LARA] [whispers] Altmış milyon…
+[EMRE] [shaky] Baba. Bu para… bu para hepimizi kurtarır.
+[ALİ RIZA] [suspicious] Neyden kurtarır, Emre? Kimin neyi var ki kurtarılacak?
+[EMRE] [nervous] Kimsenin bir şeyi yok. Ben sadece… düşün diyorum.
+[NESRİN] [quietly] Ali Rıza. Belki bir dinlesen…
+[ALİ RIZA] [hurt] Sen de mi, Nesrin?
+[NESRİN] [shaky] Ben kimsenin tarafında değilim. Ben sadece yoruldum.
+[KENAN] [calm] Kimseyi zorlamıyorum. Benim projem bu evsiz de biter. Sadece daha geç biter, sizin için daha ucuza biter.
+[ALİ RIZA] [cold] Tehdit mi bu, Kenan Bey?
+[KENAN] [chuckles] Hesap, Ali Rıza Bey. Siz müfettiştiniz. Hesaptan anlarsınız.
+[ANLATICI] [softly] Kenan zarfı Ali Rıza'nın önüne itiyor.
+[KENAN] [calm] Açmanıza gerek yok, Ali Rıza Bey. Rakamı hepiniz duydunuz.
+[ALİ RIZA] [firm] Duyduk. Cevabı da duyun. Bu ev satılmaz.
+[KENAN] [confident] Bir hafta. Sonra rakam düşer. Şantiyeler beklemez.
+[ANLATICI] [softly] Kenan çıkıyor. Kapıda bir an duruyor. Lara'ya bakmıyor. Lara da ona bakmıyor.
+[ANLATICI] [softly] Sokak. Akşamüstü. Emre'nin bileğinde saat titriyor. Bir kez. İki kez. Ekranda bankanın adı.
+[ANLATICI] [softly] Emre kolunu cebine sokuyor. Ama Ali Rıza görmüş.
+[ALİ RIZA] [quietly] Kim arıyor?
+[EMRE] [nervous] Banka. İş. Önemli değil.
+[ALİ RIZA] [slowly] Emre. Neden bu evi bu kadar istiyorsun, oğlum?
+[EMRE] [quietly] İstemiyorum, baba. [shaky] Mecburum.
+[ANLATICI] [softly] [slowly] Sarı bir yaprak düşüyor. Ali Rıza onu yakalayamıyor.

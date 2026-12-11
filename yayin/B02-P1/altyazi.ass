@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Lbl,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,0,0,9,0,30,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:06.00,Nar,,0,0,0,,Üsküdar. Dolap Sokağı. Tozlu bir masanın üstünde beyaz bir zarf duruyor.
+Dialogue: 0,0:00:06.27,0:00:09.01,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Açmanıza gerek yok, Ali Rıza Bey.
+Dialogue: 0,0:00:09.01,0:00:10.66,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Rakamı hepiniz duydunuz.
+Dialogue: 0,0:00:10.68,0:00:14.40,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Duyduk. Cevabı da duyun. Bu ev satılmaz.
+Dialogue: 0,0:00:14.67,0:00:18.95,Nar,,0,0,0,,Odada beş kişi var. Biri hariç hepsi zarfa bakıyor.
+Dialogue: 0,0:00:18.95,0:00:20.46,Nar,,0,0,0,,Aynı günün sabahı.
+Dialogue: 0,0:00:20.73,0:00:23.79,Nar,,0,0,0,,Kadıköy. Ali Rıza çayını karıştırıyor.
+Dialogue: 0,0:00:23.79,0:00:25.86,Nar,,0,0,0,,Emre gece hiç uyumamış.
+Dialogue: 0,0:00:26.13,0:00:30.23,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Dün gece bir şey sordum, baba. Cevap vermedin.
+Dialogue: 0,0:00:30.25,0:00:33.26,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Cevabı yok. Çünkü satılık değil.
+Dialogue: 0,0:00:33.28,0:00:36.54,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Ne satılık değil? Neden bahsediyorsunuz?
+Dialogue: 0,0:00:36.56,0:00:40.56,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Dolap Sokağı'ndaki ev. Bir adam aradı. Almak istiyor.
+Dialogue: 0,0:00:40.58,0:00:43.07,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Dün gece mi? Ben yanındaydım, Ali Rıza.
+Dialogue: 0,0:00:43.07,0:00:44.78,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Bana bir kelime etmedin.
+Dialogue: 0,0:00:44.80,0:00:48.04,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Söyleyecek bir şey yoktu. Hayır dedim, bitti.
+Dialogue: 0,0:00:48.06,0:00:53.56,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bitmedi, baba. Kenan Bey bugün saat üçte evde bekliyormuş. Hepimizi.
+Dialogue: 0,0:00:53.58,0:00:56.19,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Hepimizi mi? Bunu nereden biliyorsun?
+Dialogue: 0,0:00:56.21,0:00:57.69,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Beni aradı.
+Dialogue: 0,0:00:57.71,0:00:58.65,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Ne zaman?
+Dialogue: 0,0:00:58.67,0:00:59.84,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Geçen hafta.
+Dialogue: 0,0:01:00.11,0:01:02.15,Nar,,0,0,0,,Mutfakta kimse konuşmuyor.
+Dialogue: 0,0:01:02.15,0:01:05.01,Nar,,0,0,0,,Nesrin bileğindeki tek bileziği çeviriyor.
+Dialogue: 0,0:01:05.28,0:01:09.58,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bir haftadır biliyorsun. Ve dün akşam sofrada kadeh kaldırdın.
+Dialogue: 0,0:01:09.60,0:01:12.49,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Sen de emekli olduğunu bir gün sakladın, baba.
+Dialogue: 0,0:01:12.49,0:01:14.78,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bu evde herkes bir şey saklıyor.
+Dialogue: 0,0:01:14.81,0:01:16.61,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Yeter. İkiniz de.
+Dialogue: 0,0:01:16.88,0:01:20.19,Nar,,0,0,0,,Ali Rıza ceketini alıyor. Cep saatine bakıyor.
+Dialogue: 0,0:01:20.46,0:01:24.03,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Saat üçte orada olacağız. Ama satmak için değil.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs42\pos(540,270)\fad(400,600)}2. Bölüm · Teklif

@@ -1,0 +1,6 @@
+file '/home/user/SonYaprak/ses/deneme2/mudur-1-Orhan.mp3'
+file '/tmp/claude-0/s/701792002554/scratchpad/sil.mp3'
+file '/home/user/SonYaprak/ses/deneme2/mudur-2-Umit.mp3'
+file '/tmp/claude-0/s/701792002554/scratchpad/sil.mp3'
+file '/home/user/SonYaprak/ses/deneme2/mudur-3-AtesDemirtas.mp3'
+file '/tmp/claude-0/s/701792002554/scratchpad/sil.mp3'

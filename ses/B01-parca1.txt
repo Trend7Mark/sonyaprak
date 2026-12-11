@@ -1,0 +1,53 @@
+SON YAPRAK · 1. BÖLÜM · "İMZA" · ABONE VERSİYONU · ETİKETLİ METİN
+ElevenLabs Text to Dialogue · Model: eleven_v4 · Stability 30–35 (Creative) · Her parça: 1 üretim, iyisi MP3 192 kbps
+Reels bu kayıttan kesilir ([ORTAK] satırları), ayrıca seslendirilmez.
+
+SESLER · PARÇA 1
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+MÜDÜR     Orhan – Expressive Istanbul Actor    [cold]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled  [quietly]
+ZEYNEP    Tomris                               [calm]
+
+====================================================================
+PARÇA 1 · SAHNE 1–2 · Kurum + Dolap Sokağı · 4 ses (ANLATICI, MÜDÜR, ALİ RIZA, ZEYNEP)
+====================================================================
+
+[ANLATICI] [softly] Ali Rıza Tekin otuz yıl tek bir sahte imza atmadı. Bugün, imza atmadığı için kapının önüne konuyor.
+[MÜDÜR] [calm] Ali Rıza Bey, sadece bir imza. Rapor zaten yazıldı.
+[ALİ RIZA] [firm] Raporu ben yazmadım. Ben gördüğümü yazarım.
+[MÜDÜR] [cold] Gördüğünüz şey, bu binada kimsenin görmek istemediği şey.
+[ALİ RIZA] [sarcastic] O zaman gözlüğümü çıkarayım, siz de rahat edin.
+[MÜDÜR] [cold] [serious] Şaka yapmayın. Ya bu raporu imzalarsınız, ya şu dilekçeyi.
+[ALİ RIZA] [quietly] Dilekçede ne yazıyor?
+[MÜDÜR] [cold] Emeklilik. Kendi isteğinizle. [calm] Otuz yıl, Ali Rıza Bey. Bir kere de siz göz yumun.
+[ALİ RIZA] [quietly] Ben göz yumarsam, bu binada kim açık tutacak?
+[MÜDÜR] [cold] Herkes yumuyor zaten. Bir siz kaldınız.
+[ALİ RIZA] [firm] Bir ben kaldıysam, o hâlde ben gidiyorum.
+[MÜDÜR] [serious] Ailenizi düşünün. Bu yaşta, bu piyasada, dışarıda kimse size iş vermez.
+[ALİ RIZA] [quietly] Ailemi düşünüyorum. Onlara temiz bir isim bırakmak istiyorum.
+[MÜDÜR] [cold] Temiz isimle kira ödenmiyor.
+[ALİ RIZA] [calm] Ödenmiyor. Ama başın yastığa rahat konuyor.
+[ANLATICI] [softly] Ali Rıza kalemi alıyor. Raporu değil, dilekçeyi imzalıyor. Yelek cebindeki saate bakıyor. Bu saat yüz yıldır bu ailede.
+[MÜDÜR] [cold] Eşinize ne diyeceksiniz?
+[ALİ RIZA] [bitter] Kendi isteğimle ayrıldığımı. Sizin yazdığınız gibi.
+[ANLATICI] [softly] Eve gitmiyor. Vapura binip Üsküdar'a geçiyor. Dolap Sokağı. Şantiyelerin arasında tek başına kalmış küçük bir ev. Yüz yıl önce dedesinin babası Ali Rıza Bey, bu evi elinde kalan son parayla almış.
+[ALİ RIZA] [tired] Sen de iki kere kapının önüne konmuştun, değil mi dede? Biri devletti, biri şirket. Benimki ilk. Daha yolum var.
+[ANLATICI] [softly] Pencere, yarı yıkık bir yangın duvarına bakıyor. Duvarın dibine sarı bir yaprak düşüyor. Telefonunu çıkarıyor. Bir tek bir kişiyi arıyor.
+[ZEYNEP] [surprised] Baba? Bu saatte? İyi misin?
+[ALİ RIZA] [quietly] İyiyim kızım. Bugün işten ayrıldım. Daha doğrusu, ayrıldım dediler.
+[ZEYNEP] [confused] Ne demek ayrıldım dediler?
+[ALİ RIZA] [quietly] Bir rapor vardı. Yalan bir rapor. İmzalamadım.
+[ZEYNEP] [worried] Annem biliyor mu?
+[ALİ RIZA] [firm] Bilmeyecek. Kimse bilmeyecek. Bir tek sen.
+[ZEYNEP] [calm] Neden ben?
+[ALİ RIZA] [quietly] Çünkü sen bu ailede yalan söylemeyen tek kişisin. Sen de beni ele vermezsin.
+[ZEYNEP] [worried] Baba, bu yükü tek başına taşıyamazsın.
+[ALİ RIZA] [firm] Taşırım. Dedem taşıdı, ben de taşırım.
+[ZEYNEP] [calm] Gel bize, baba. Bağda hava başka. Birkaç gün kal.
+[ALİ RIZA] [quietly] Gelirim. Ama önce bir şeyi kurtarmam lazım.
+[ZEYNEP] [calm] Neyi?
+[ALİ RIZA] [tired] Bilmiyorum. Henüz bilmiyorum.
+[ZEYNEP] [suspicious] Neredesin sen? Arkada rüzgâr var.
+[ALİ RIZA] [quietly] Dolap Sokağı'nda. Eski evde.
+[ZEYNEP] [worried] Orası yıkılacak diyorlardı.
+[ALİ RIZA] [firm] [slowly] Diyorlar. Ama bu ev satılmaz. Ne olursa olsun.

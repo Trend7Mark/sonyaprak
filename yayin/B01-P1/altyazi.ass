@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Lbl,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,0,0,9,0,30,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.99,Nar,,0,0,0,,Ali Rıza Tekin otuz yıl tek bir sahte imza atmadı.
+Dialogue: 0,0:00:03.99,0:00:07.44,Nar,,0,0,0,,Bugün, imza atmadığı için kapının önüne konuyor.
+Dialogue: 0,0:00:07.57,0:00:10.09,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Ali Rıza Bey, sadece bir imza.
+Dialogue: 0,0:00:10.09,0:00:11.60,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Rapor zaten yazıldı.
+Dialogue: 0,0:00:11.77,0:00:15.04,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Raporu ben yazmadım. Ben gördüğümü yazarım.
+Dialogue: 0,0:00:15.09,0:00:18.96,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Gördüğünüz şey, bu binada kimsenin görmek istemediği şey.
+Dialogue: 0,0:00:18.99,0:00:22.06,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} O zaman gözlüğümü çıkarayım, siz de rahat edin.
+Dialogue: 0,0:00:22.09,0:00:26.27,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Şaka yapmayın. Ya bu raporu imzalarsınız, ya şu dilekçeyi.
+Dialogue: 0,0:00:26.27,0:00:27.74,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Dilekçede ne yazıyor?
+Dialogue: 0,0:00:27.89,0:00:30.17,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Emeklilik. Kendi isteğinizle.
+Dialogue: 0,0:00:30.17,0:00:33.55,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Otuz yıl, Ali Rıza Bey. Bir kere de siz göz yumun.
+Dialogue: 0,0:00:33.55,0:00:36.86,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Ben göz yumarsam, bu binada kim açık tutacak?
+Dialogue: 0,0:00:36.97,0:00:39.68,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Herkes yumuyor zaten. Bir siz kaldınız.
+Dialogue: 0,0:00:39.81,0:00:42.64,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bir ben kaldıysam, o hâlde ben gidiyorum.
+Dialogue: 0,0:00:42.73,0:00:47.80,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Ailenizi düşünün. Bu yaşta, bu piyasada, dışarıda kimse size iş vermez.
+Dialogue: 0,0:00:47.87,0:00:51.74,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Ailemi düşünüyorum. Onlara temiz bir isim bırakmak istiyorum.
+Dialogue: 0,0:00:51.79,0:00:53.88,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Temiz isimle kira ödenmiyor.
+Dialogue: 0,0:00:53.93,0:00:57.26,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Ödenmiyor. Ama başın yastığa rahat konuyor.
+Dialogue: 0,0:00:57.29,0:01:02.21,Nar,,0,0,0,,Ali Rıza kalemi alıyor. Raporu değil, dilekçeyi imzalıyor.
+Dialogue: 0,0:01:02.21,0:01:04.31,Nar,,0,0,0,,Yelek cebindeki saate bakıyor.
+Dialogue: 0,0:01:04.31,0:01:06.56,Nar,,0,0,0,,Bu saat yüz yıldır bu ailede.
+Dialogue: 0,0:01:06.85,0:01:08.44,Sub,,0,0,0,,{\c&H7FC8F0&}MÜDÜR:{\c&HFFFFFF&} Eşinize ne diyeceksiniz?
+Dialogue: 0,0:01:08.61,0:01:10.49,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Kendi isteğimle ayrıldığımı.
+Dialogue: 0,0:01:10.49,0:01:12.02,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sizin yazdığınız gibi.
+Dialogue: 0,0:01:12.37,0:01:16.11,Nar,,0,0,0,,Eve gitmiyor. Vapura binip Üsküdar'a geçiyor.
+Dialogue: 0,0:01:16.11,0:01:19.95,Nar,,0,0,0,,Dolap Sokağı. Şantiyelerin arasında tek başına kalmış küçük
+Dialogue: 0,0:01:19.95,0:01:24.31,Nar,,0,0,0,,bir ev. Yüz yıl önce dedesinin babası Ali Rıza Bey, bu evi
+Dialogue: 0,0:01:24.31,0:01:26.52,Nar,,0,0,0,,elinde kalan son parayla almış.
+Dialogue: 0,0:01:26.69,0:01:29.97,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sen de iki kere kapının önüne konmuştun, değil mi dede?
+Dialogue: 0,0:01:29.97,0:01:32.25,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Biri devletti, biri şirket.
+Dialogue: 0,0:01:32.25,0:01:34.54,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Benimki ilk. Daha yolum var.
+Dialogue: 0,0:01:34.89,0:01:38.09,Nar,,0,0,0,,Pencere, yarı yıkık bir yangın duvarına bakıyor.
+Dialogue: 0,0:01:38.09,0:01:40.77,Nar,,0,0,0,,Duvarın dibine sarı bir yaprak düşüyor.
+Dialogue: 0,0:01:40.77,0:01:43.94,Nar,,0,0,0,,Telefonunu çıkarıyor. Bir tek bir kişiyi arıyor.
+Dialogue: 0,0:01:44.21,0:01:47.08,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Baba? Bu saatte? İyi misin?
+Dialogue: 0,0:01:47.19,0:01:49.79,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} İyiyim kızım. Bugün işten ayrıldım.
+Dialogue: 0,0:01:49.79,0:01:52.18,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Daha doğrusu, ayrıldım dediler.
+Dialogue: 0,0:01:52.25,0:01:54.30,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Ne demek ayrıldım dediler?
+Dialogue: 0,0:01:54.77,0:01:58.54,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bir rapor vardı. Yalan bir rapor. İmzalamadım.
+Dialogue: 0,0:01:58.55,0:01:59.92,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Annem biliyor mu?
+Dialogue: 0,0:02:00.09,0:02:03.34,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bilmeyecek. Kimse bilmeyecek. Bir tek sen.
+Dialogue: 0,0:02:03.35,0:02:04.46,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Neden ben?
+Dialogue: 0,0:02:04.55,0:02:07.81,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Çünkü sen bu ailede yalan söylemeyen tek kişisin.
+Dialogue: 0,0:02:07.81,0:02:09.61,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sen de beni ele vermezsin.
+Dialogue: 0,0:02:09.61,0:02:12.73,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Baba, bu yükü tek başına taşıyamazsın.
+Dialogue: 0,0:02:12.73,0:02:15.72,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Taşırım. Dedem taşıdı, ben de taşırım.
+Dialogue: 0,0:02:15.75,0:02:19.61,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Gel bize, baba. Bağda hava başka. Birkaç gün kal.
+Dialogue: 0,0:02:19.61,0:02:22.41,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Gelirim. Ama önce bir şeyi kurtarmam lazım.
+Dialogue: 0,0:02:22.41,0:02:23.81,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Neyi?
+Dialogue: 0,0:02:23.81,0:02:25.98,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bilmiyorum. Henüz bilmiyorum.
+Dialogue: 0,0:02:26.17,0:02:28.96,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Neredesin sen? Arkada rüzgâr var.
+Dialogue: 0,0:02:29.05,0:02:31.12,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Dolap Sokağı'nda. Eski evde.
+Dialogue: 0,0:02:31.45,0:02:33.44,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Orası yıkılacak diyorlardı.
+Dialogue: 0,0:02:33.51,0:02:37.88,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Diyorlar. Ama bu ev satılmaz. Ne olursa olsun.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK

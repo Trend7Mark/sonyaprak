@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Lbl,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,0,0,9,0,30,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:04.04,Nar,,0,0,0,,Kadıköy'deki evde sofra kurulmuş. Mumlar yanıyor.
+Dialogue: 0,0:00:04.31,0:00:08.67,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Geldin mi? Sürpriz! Oğlun şube müdür yardımcısı oldu!
+Dialogue: 0,0:00:08.69,0:00:12.42,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bir basamak daha, baba. Artık bu evin yükü bende.
+Dialogue: 0,0:00:12.44,0:00:14.83,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Aferin oğlum. Hak ettin.
+Dialogue: 0,0:00:14.85,0:00:17.83,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Bir fotoğraf çekelim. Herkes gülsün.
+Dialogue: 0,0:00:17.83,0:00:19.41,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Ali Rıza amca, siz de.
+Dialogue: 0,0:00:19.68,0:00:23.50,Nar,,0,0,0,,Ali Rıza gülüyor. Kendi haberini cebinde tutuyor.
+Dialogue: 0,0:00:23.77,0:00:26.90,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Baba, yüzün bembeyaz. Hasta mısın?
+Dialogue: 0,0:00:26.92,0:00:30.31,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Yorgunum kızım. Otuz yıllık yorgunluk.
+Dialogue: 0,0:00:30.33,0:00:34.57,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Lara yine gelmedi. Nil'in de sınavı varmış, güya.
+Dialogue: 0,0:00:34.59,0:00:37.57,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Lara bir davette, Boğaz'da.
+Dialogue: 0,0:00:37.57,0:00:39.04,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Kiminle olduğunu sormayın.
+Dialogue: 0,0:00:39.06,0:00:40.12,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Defne.
+Dialogue: 0,0:00:40.14,0:00:43.24,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Ne var? Herkes biliyor. Zengin biri.
+Dialogue: 0,0:00:43.26,0:00:46.62,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Yeter. Bu akşam kimse kimseyi üzmeyecek.
+Dialogue: 0,0:00:46.64,0:00:48.44,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Zeynep ablam aradı mı?
+Dialogue: 0,0:00:48.46,0:00:50.95,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Zeynep bağdan çıkar mı hiç?
+Dialogue: 0,0:00:50.95,0:00:52.90,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Üzümleri bizden çok seviyor.
+Dialogue: 0,0:00:52.92,0:00:55.01,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bu akşam benim gecem, anne.
+Dialogue: 0,0:00:55.01,0:00:56.77,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Herkes gülsün, tamam mı?
+Dialogue: 0,0:00:56.79,0:00:58.51,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Ben gülüyorum. Bak.
+Dialogue: 0,0:00:58.53,0:01:00.83,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Baba, kadeh kaldırmayacak mısın?
+Dialogue: 0,0:01:00.85,0:01:03.73,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Kaldıracağım. Benim de bir haberim var.
+Dialogue: 0,0:01:03.73,0:01:07.36,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Emekli oldum. Bugün. Kendi isteğimle.
+Dialogue: 0,0:01:07.38,0:01:10.45,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Kendi isteğinle mi? Bana bir kelime etmeden?
+Dialogue: 0,0:01:10.47,0:01:12.43,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Otuz yıl yeter, Nesrin.
+Dialogue: 0,0:01:12.45,0:01:15.43,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Otuz yıl o masada oturdun, bir gün izin almadın.
+Dialogue: 0,0:01:15.43,0:01:17.45,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Şimdi bir günde mi karar verdin?
+Dialogue: 0,0:01:17.47,0:01:21.58,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bazı kararlar bir günde verilir, Nesrin. Otuz yılda değil.
+Dialogue: 0,0:01:21.60,0:01:24.95,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Tebrikler o zaman. Değil mi Emre? Tebrikler!
+Dialogue: 0,0:01:24.97,0:01:28.59,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Tabii. Tebrikler baba. Artık dinlenirsin.
+Dialogue: 0,0:01:28.86,0:01:32.80,Nar,,0,0,0,,Ada babasının ellerine bakıyor. Elleri titriyor.
+Dialogue: 0,0:01:33.07,0:01:36.92,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Baba, yalan söylerken hep saatine bakarsın.
+Dialogue: 0,0:01:36.94,0:01:40.63,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Saatime bakıyorum, çünkü saat kaç merak ediyorum.
+Dialogue: 0,0:01:40.90,0:01:45.31,Nar,,0,0,0,,Masanın altında Emre'nin saati titriyor. Ekrana bakmıyor.
+Dialogue: 0,0:01:45.58,0:01:50.54,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Şimdi emekli maaşıyla mı… Yani, siz nasıl geçineceksiniz?
+Dialogue: 0,0:01:50.56,0:01:51.60,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Defne!
+Dialogue: 0,0:01:51.62,0:01:54.87,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Kimse kimsenin sırtında değil. Merak etme kızım.
+Dialogue: 0,0:01:54.89,0:01:57.05,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Babam haklı. Ben buradayım.
+Dialogue: 0,0:01:57.05,0:01:58.69,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Artık her şey bende.
+Dialogue: 0,0:01:58.96,0:02:03.41,Nar,,0,0,0,,Yüz yıl önce başka bir oğul, başka bir sofrada, başka bir
+Dialogue: 0,0:02:03.41,0:02:05.63,Nar,,0,0,0,,babaya aynı sözü vermişti.
+Dialogue: 0,0:02:05.63,0:02:07.69,Nar,,0,0,0,,Ali Rıza Bey'in oğlu Şevket.
+Dialogue: 0,0:02:07.69,0:02:09.49,Nar,,0,0,0,,O da bankada çalışıyordu.
+Dialogue: 0,0:02:09.76,0:02:12.80,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Baba, saatin hiç geri kalmaz, değil mi?
+Dialogue: 0,0:02:12.82,0:02:15.31,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Hiç kalmadı. Yüz yıldır.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK

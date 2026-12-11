@@ -1,0 +1,54 @@
+SON YAPRAK · 1. BÖLÜM · "İMZA" · ABONE VERSİYONU · ETİKETLİ METİN
+ElevenLabs Text to Dialogue · Model: eleven_v4 · Stability 30–35 (Creative) · Her parça: 1 üretim, iyisi MP3 192 kbps
+Reels bu kayıttan kesilir ([ORTAK] satırları), ayrıca seslendirilmez.
+
+SESLER · PARÇA 3
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+NESRİN    Mimoza                               [worried]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled  [quietly]
+DEFNE     Gökçe Deniz                          [cheerful]
+EMRE      Fatih Yıldırım                       [nervous]
+KENAN     Ahmet – Steady, Confident and Deep   [confident]
+
+====================================================================
+PARÇA 3 · SAHNE 4–6 · Mutfak, kapı önü, balkon · 6 ses (ANLATICI, NESRİN, ALİ RIZA, DEFNE, EMRE, KENAN)
+====================================================================
+
+[ANLATICI] [softly] Mutfakta Nesrin bulaşık yıkıyor. Sol bileğini ovuşturuyor.
+[NESRİN] [worried] Otuz yıl o binaya bir gün geç kalmadın. Şimdi kendi isteğinle mi?
+[ALİ RIZA] [tired] İnsan yaşlanınca isteği değişiyor.
+[NESRİN] [suspicious] Senin isteğin hiç değişmez, Ali Rıza. Seni tanırım.
+[ALİ RIZA] [quietly] O zaman güven bana.
+[NESRİN] [worried] Güveniyorum. Ama korkuyorum da. Emre'nin, Lara'nın, Nil'in hepsinin bir derdi var. Bir de sen eklenme.
+[ALİ RIZA] [firm] Ben dert değilim. Ben bu evin direğiyim.
+[NESRİN] [bitter] Direk de çürür. [shaky] Ben de bu evde bir şeyleri tek başıma taşıyorum, bilmiyorsun.
+[ALİ RIZA] [surprised] Neyi?
+[NESRİN] [tired] Hiç. Yorgunum. Hadi yat.
+[ANLATICI] [softly] Kapı önünde Emre ceketini giyiyor. Defne telefonuna bakıyor.
+[DEFNE] [cheerful] Terfi aldın. Kart limitini artırırlar artık, değil mi?
+[EMRE] [tired] Defne, bu gece değil.
+[DEFNE] [sarcastic] Her gece bu gece değil. Cuma davet var. Sponsor gelecek. Elbise lazım.
+[EMRE] [nervous] [shaky] Bir şey söylemem lazım sana. Bankada… Cuma davetini iptal etsek? Bir ay, sadece bir ay sakin dursak?
+[DEFNE] [shocked] İptal mi? Yüz bin kişi o daveti bekliyor, Emre. Ben dursam, onlar durmaz.
+[EMRE] [bitter] Yüz bin kişi senin kartını mı ödüyor?
+[DEFNE] [cold] Hayır. Sen ödüyorsun. Kocam olduğun için.
+[ANLATICI] [softly] Defne'nin telefonuna bir mesaj geliyor. Ekranı hemen kapatıyor.
+[DEFNE] [suspicious] Bankada ne?
+[EMRE] [nervous] Hiç. Bankada her şey yolunda.
+[ANLATICI] [softly] İkisi de yalan söylüyor. İkisi de biliyor. Balkonda Ali Rıza tek başına. Telefon çalıyor. Bilmediği bir numara.
+[KENAN] [confident] Ali Rıza Bey? Kenan Aydemir. Üsküdar'daki eviniz için arıyorum.
+[ALİ RIZA] [suspicious] Hangi ev?
+[KENAN] [calm] Dolap Sokağı. Yangın duvarının dibindeki.
+[ALİ RIZA] [cold] Satılık değil.
+[KENAN] [chuckles] Herkes böyle der. Sonra çocuklar büyür, faturalar büyür.
+[ALİ RIZA] [firm] Benim çocuklarım büyüdü, Kenan Bey. Faturalarımı da ben öderim.
+[KENAN] [confident] Daha rakamı duymadınız. Dolap Sokağı'nın dört bir yanı benim. Bir tek sizin eviniz kaldı. Ortada, çürük bir diş gibi.
+[ALİ RIZA] [bitter] Dişi çekersiniz, Kenan Bey. Evi yıkarsınız. Ama o evde dedemin babasının son parası var.
+[KENAN] [calm] Para dediniz. İşte ben de paradan bahsediyorum.
+[ALİ RIZA] [suspicious] Bu numarayı nereden buldunuz?
+[KENAN] [confident] Bulmak benim işim. Sizin işiniz, düşünmek.
+[ANLATICI] [softly] Kenan bir rakam söylüyor. Ali Rıza'nın eli balkon demirine yapışıyor.
+[ALİ RIZA] [shocked] [whispers] Çürük bir ev için mi?
+[KENAN] [confident] Ev için değil, Ali Rıza Bey. Arsa için. Düşünün. Çocuklarınıza sorun. [slowly] Bence onlar çoktan düşündü.
+[ANLATICI] [softly] Ali Rıza telefonu kapatıyor. Saatine bakıyor. Ali Rıza dönüyor. [whispers] Balkon kapısında Emre duruyor. Her şeyi duymuş.
+[EMRE] [quietly] Ne kadar, baba?

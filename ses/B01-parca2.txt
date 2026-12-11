@@ -1,0 +1,52 @@
+SON YAPRAK · 1. BÖLÜM · "İMZA" · ABONE VERSİYONU · ETİKETLİ METİN
+ElevenLabs Text to Dialogue · Model: eleven_v4 · Stability 30–35 (Creative) · Her parça: 1 üretim, iyisi MP3 192 kbps
+Reels bu kayıttan kesilir ([ORTAK] satırları), ayrıca seslendirilmez.
+
+SESLER · PARÇA 2
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+NESRİN    Mimoza                               [worried]
+EMRE      Fatih Yıldırım                       [nervous]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled  [quietly]
+DEFNE     Gökçe Deniz                          [cheerful]
+ADA       Betül Tuna                           [quietly]
+
+====================================================================
+PARÇA 2 · SAHNE 3 · Kadıköy, sofra · 6 ses (ANLATICI, NESRİN, EMRE, ALİ RIZA, DEFNE, ADA)
+====================================================================
+
+[ANLATICI] [softly] Kadıköy'deki evde sofra kurulmuş. Mumlar yanıyor.
+[NESRİN] [cheerful] Geldin mi? Sürpriz! Oğlun şube müdür yardımcısı oldu!
+[EMRE] [excited] Bir basamak daha, baba. Artık bu evin yükü bende.
+[ALİ RIZA] [quietly] Aferin oğlum. Hak ettin.
+[DEFNE] [cheerful] Bir fotoğraf çekelim. Herkes gülsün. Ali Rıza amca, siz de.
+[ANLATICI] [softly] Ali Rıza gülüyor. Kendi haberini cebinde tutuyor.
+[ADA] [worried] Baba, yüzün bembeyaz. Hasta mısın?
+[ALİ RIZA] [tired] Yorgunum kızım. Otuz yıllık yorgunluk.
+[NESRİN] [bitter] Lara yine gelmedi. Nil'in de sınavı varmış, güya.
+[DEFNE] [sarcastic] Lara bir davette, Boğaz'da. Kiminle olduğunu sormayın.
+[EMRE] [firm] Defne.
+[DEFNE] [cheerful] Ne var? Herkes biliyor. Zengin biri.
+[NESRİN] [firm] Yeter. Bu akşam kimse kimseyi üzmeyecek.
+[ADA] [quietly] Zeynep ablam aradı mı?
+[NESRİN] [chuckles] Zeynep bağdan çıkar mı hiç? Üzümleri bizden çok seviyor.
+[EMRE] [nervous] Bu akşam benim gecem, anne. Herkes gülsün, tamam mı?
+[ADA] [quietly] Ben gülüyorum. Bak.
+[EMRE] [cheerful] Baba, kadeh kaldırmayacak mısın?
+[ALİ RIZA] [quietly] Kaldıracağım. Benim de bir haberim var. [slowly] Emekli oldum. Bugün. Kendi isteğimle.
+[NESRİN] [shocked] [hurt] Kendi isteğinle mi? Bana bir kelime etmeden?
+[ALİ RIZA] [calm] Otuz yıl yeter, Nesrin.
+[NESRİN] [hurt] Otuz yıl o masada oturdun, bir gün izin almadın. Şimdi bir günde mi karar verdin?
+[ALİ RIZA] [firm] Bazı kararlar bir günde verilir, Nesrin. Otuz yılda değil.
+[DEFNE] [cheerful] Tebrikler o zaman. Değil mi Emre? Tebrikler!
+[EMRE] [nervous] Tabii. Tebrikler baba. Artık dinlenirsin.
+[ANLATICI] [softly] Ada babasının ellerine bakıyor. Elleri titriyor.
+[ADA] [quietly] [slowly] Baba, yalan söylerken hep saatine bakarsın.
+[ALİ RIZA] [calm] Saatime bakıyorum, çünkü saat kaç merak ediyorum.
+[ANLATICI] [softly] Masanın altında Emre'nin saati titriyor. Ekrana bakmıyor.
+[DEFNE] [confused] Şimdi emekli maaşıyla mı… Yani, siz nasıl geçineceksiniz?
+[NESRİN] [angry] Defne!
+[ALİ RIZA] [calm] Kimse kimsenin sırtında değil. Merak etme kızım.
+[EMRE] [nervous] Babam haklı. Ben buradayım. Artık her şey bende.
+[ANLATICI] [softly] [slowly] Yüz yıl önce başka bir oğul, başka bir sofrada, başka bir babaya aynı sözü vermişti. Ali Rıza Bey'in oğlu Şevket. O da bankada çalışıyordu.
+[ADA] [quietly] Baba, saatin hiç geri kalmaz, değil mi?
+[ALİ RIZA] [quietly] Hiç kalmadı. Yüz yıldır.

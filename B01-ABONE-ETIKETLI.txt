@@ -1,0 +1,142 @@
+SON YAPRAK · 1. BÖLÜM · "İMZA" · ABONE VERSİYONU · ETİKETLİ METİN
+ElevenLabs Text to Dialogue · Model: eleven_v4 · Stability 30–35 (Creative) · Her parça: 1 üretim, iyisi MP3 192 kbps
+Reels bu kayıttan kesilir ([ORTAK] satırları), ayrıca seslendirilmez.
+
+SESLER (DIZI.md · kilitli)
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled  [quietly]
+MÜDÜR     Orhan – Expressive Istanbul Actor    [cold]
+ZEYNEP    Tomris                               [calm]
+NESRİN    Mimoza                               [worried]
+EMRE      Fatih Yıldırım                       [nervous]
+DEFNE     Gökçe Deniz                          [cheerful]
+ADA       Betül Tuna                           [quietly]
+KENAN     Ahmet – Steady, Confident and Deep   [confident]
+
+====================================================================
+PARÇA 1 · SAHNE 1–2 · Kurum + Dolap Sokağı · 4 ses (ANLATICI, MÜDÜR, ALİ RIZA, ZEYNEP)
+====================================================================
+
+[ANLATICI] [softly] Ali Rıza Tekin otuz yıl tek bir sahte imza atmadı. Bugün, imza atmadığı için kapının önüne konuyor.
+[MÜDÜR] [calm] Ali Rıza Bey, sadece bir imza. Rapor zaten yazıldı.
+[ALİ RIZA] [firm] Raporu ben yazmadım. Ben gördüğümü yazarım.
+[MÜDÜR] [cold] Gördüğünüz şey, bu binada kimsenin görmek istemediği şey.
+[ALİ RIZA] [sarcastic] O zaman gözlüğümü çıkarayım, siz de rahat edin.
+[MÜDÜR] [cold] [serious] Şaka yapmayın. Ya bu raporu imzalarsınız, ya şu dilekçeyi.
+[ALİ RIZA] [quietly] Dilekçede ne yazıyor?
+[MÜDÜR] [cold] Emeklilik. Kendi isteğinizle. [calm] Otuz yıl, Ali Rıza Bey. Bir kere de siz göz yumun.
+[ALİ RIZA] [quietly] Ben göz yumarsam, bu binada kim açık tutacak?
+[MÜDÜR] [cold] Herkes yumuyor zaten. Bir siz kaldınız.
+[ALİ RIZA] [firm] Bir ben kaldıysam, o hâlde ben gidiyorum.
+[MÜDÜR] [serious] Ailenizi düşünün. Bu yaşta, bu piyasada, dışarıda kimse size iş vermez.
+[ALİ RIZA] [quietly] Ailemi düşünüyorum. Onlara temiz bir isim bırakmak istiyorum.
+[MÜDÜR] [cold] Temiz isimle kira ödenmiyor.
+[ALİ RIZA] [calm] Ödenmiyor. Ama başın yastığa rahat konuyor.
+[ANLATICI] [softly] Ali Rıza kalemi alıyor. Raporu değil, dilekçeyi imzalıyor. Yelek cebindeki saate bakıyor. Bu saat yüz yıldır bu ailede.
+[MÜDÜR] [cold] Eşinize ne diyeceksiniz?
+[ALİ RIZA] [bitter] Kendi isteğimle ayrıldığımı. Sizin yazdığınız gibi.
+[ANLATICI] [softly] Eve gitmiyor. Vapura binip Üsküdar'a geçiyor. Dolap Sokağı. Şantiyelerin arasında tek başına kalmış küçük bir ev. Yüz yıl önce dedesinin babası Ali Rıza Bey, bu evi elinde kalan son parayla almış.
+[ALİ RIZA] [tired] Sen de iki kere kapının önüne konmuştun, değil mi dede? Biri devletti, biri şirket. Benimki ilk. Daha yolum var.
+[ANLATICI] [softly] Pencere, yarı yıkık bir yangın duvarına bakıyor. Duvarın dibine sarı bir yaprak düşüyor. Telefonunu çıkarıyor. Bir tek bir kişiyi arıyor.
+[ZEYNEP] [surprised] Baba? Bu saatte? İyi misin?
+[ALİ RIZA] [quietly] İyiyim kızım. Bugün işten ayrıldım. Daha doğrusu, ayrıldım dediler.
+[ZEYNEP] [confused] Ne demek ayrıldım dediler?
+[ALİ RIZA] [quietly] Bir rapor vardı. Yalan bir rapor. İmzalamadım.
+[ZEYNEP] [worried] Annem biliyor mu?
+[ALİ RIZA] [firm] Bilmeyecek. Kimse bilmeyecek. Bir tek sen.
+[ZEYNEP] [calm] Neden ben?
+[ALİ RIZA] [quietly] Çünkü sen bu ailede yalan söylemeyen tek kişisin. Sen de beni ele vermezsin.
+[ZEYNEP] [worried] Baba, bu yükü tek başına taşıyamazsın.
+[ALİ RIZA] [firm] Taşırım. Dedem taşıdı, ben de taşırım.
+[ZEYNEP] [calm] Gel bize, baba. Bağda hava başka. Birkaç gün kal.
+[ALİ RIZA] [quietly] Gelirim. Ama önce bir şeyi kurtarmam lazım.
+[ZEYNEP] [calm] Neyi?
+[ALİ RIZA] [tired] Bilmiyorum. Henüz bilmiyorum.
+[ZEYNEP] [suspicious] Neredesin sen? Arkada rüzgâr var.
+[ALİ RIZA] [quietly] Dolap Sokağı'nda. Eski evde.
+[ZEYNEP] [worried] Orası yıkılacak diyorlardı.
+[ALİ RIZA] [firm] [slowly] Diyorlar. Ama bu ev satılmaz. Ne olursa olsun.
+
+====================================================================
+PARÇA 2 · SAHNE 3 · Kadıköy, sofra · 6 ses (ANLATICI, NESRİN, EMRE, ALİ RIZA, DEFNE, ADA)
+====================================================================
+
+[ANLATICI] [softly] Kadıköy'deki evde sofra kurulmuş. Mumlar yanıyor.
+[NESRİN] [cheerful] Geldin mi? Sürpriz! Oğlun şube müdür yardımcısı oldu!
+[EMRE] [excited] Bir basamak daha, baba. Artık bu evin yükü bende.
+[ALİ RIZA] [quietly] Aferin oğlum. Hak ettin.
+[DEFNE] [cheerful] Bir fotoğraf çekelim. Herkes gülsün. Ali Rıza amca, siz de.
+[ANLATICI] [softly] Ali Rıza gülüyor. Kendi haberini cebinde tutuyor.
+[ADA] [worried] Baba, yüzün bembeyaz. Hasta mısın?
+[ALİ RIZA] [tired] Yorgunum kızım. Otuz yıllık yorgunluk.
+[NESRİN] [bitter] Lara yine gelmedi. Nil'in de sınavı varmış, güya.
+[DEFNE] [sarcastic] Lara bir davette, Boğaz'da. Kiminle olduğunu sormayın.
+[EMRE] [firm] Defne.
+[DEFNE] [cheerful] Ne var? Herkes biliyor. Zengin biri.
+[NESRİN] [firm] Yeter. Bu akşam kimse kimseyi üzmeyecek.
+[ADA] [quietly] Zeynep ablam aradı mı?
+[NESRİN] [chuckles] Zeynep bağdan çıkar mı hiç? Üzümleri bizden çok seviyor.
+[EMRE] [nervous] Bu akşam benim gecem, anne. Herkes gülsün, tamam mı?
+[ADA] [quietly] Ben gülüyorum. Bak.
+[EMRE] [cheerful] Baba, kadeh kaldırmayacak mısın?
+[ALİ RIZA] [quietly] Kaldıracağım. Benim de bir haberim var. [slowly] Emekli oldum. Bugün. Kendi isteğimle.
+[NESRİN] [shocked] [hurt] Kendi isteğinle mi? Bana bir kelime etmeden?
+[ALİ RIZA] [calm] Otuz yıl yeter, Nesrin.
+[NESRİN] [hurt] Otuz yıl o masada oturdun, bir gün izin almadın. Şimdi bir günde mi karar verdin?
+[ALİ RIZA] [firm] Bazı kararlar bir günde verilir, Nesrin. Otuz yılda değil.
+[DEFNE] [cheerful] Tebrikler o zaman. Değil mi Emre? Tebrikler!
+[EMRE] [nervous] Tabii. Tebrikler baba. Artık dinlenirsin.
+[ANLATICI] [softly] Ada babasının ellerine bakıyor. Elleri titriyor.
+[ADA] [quietly] [slowly] Baba, yalan söylerken hep saatine bakarsın.
+[ALİ RIZA] [calm] Saatime bakıyorum, çünkü saat kaç merak ediyorum.
+[ANLATICI] [softly] Masanın altında Emre'nin saati titriyor. Ekrana bakmıyor.
+[DEFNE] [confused] Şimdi emekli maaşıyla mı… Yani, siz nasıl geçineceksiniz?
+[NESRİN] [angry] Defne!
+[ALİ RIZA] [calm] Kimse kimsenin sırtında değil. Merak etme kızım.
+[EMRE] [nervous] Babam haklı. Ben buradayım. Artık her şey bende.
+[ANLATICI] [softly] [slowly] Yüz yıl önce başka bir oğul, başka bir sofrada, başka bir babaya aynı sözü vermişti. Ali Rıza Bey'in oğlu Şevket. O da bankada çalışıyordu.
+[ADA] [quietly] Baba, saatin hiç geri kalmaz, değil mi?
+[ALİ RIZA] [quietly] Hiç kalmadı. Yüz yıldır.
+
+====================================================================
+PARÇA 3 · SAHNE 4–6 · Mutfak, kapı önü, balkon · 6 ses (ANLATICI, NESRİN, ALİ RIZA, DEFNE, EMRE, KENAN)
+====================================================================
+
+[ANLATICI] [softly] Mutfakta Nesrin bulaşık yıkıyor. Sol bileğini ovuşturuyor.
+[NESRİN] [worried] Otuz yıl o binaya bir gün geç kalmadın. Şimdi kendi isteğinle mi?
+[ALİ RIZA] [tired] İnsan yaşlanınca isteği değişiyor.
+[NESRİN] [suspicious] Senin isteğin hiç değişmez, Ali Rıza. Seni tanırım.
+[ALİ RIZA] [quietly] O zaman güven bana.
+[NESRİN] [worried] Güveniyorum. Ama korkuyorum da. Emre'nin, Lara'nın, Nil'in hepsinin bir derdi var. Bir de sen eklenme.
+[ALİ RIZA] [firm] Ben dert değilim. Ben bu evin direğiyim.
+[NESRİN] [bitter] Direk de çürür. [shaky] Ben de bu evde bir şeyleri tek başıma taşıyorum, bilmiyorsun.
+[ALİ RIZA] [surprised] Neyi?
+[NESRİN] [tired] Hiç. Yorgunum. Hadi yat.
+[ANLATICI] [softly] Kapı önünde Emre ceketini giyiyor. Defne telefonuna bakıyor.
+[DEFNE] [cheerful] Terfi aldın. Kart limitini artırırlar artık, değil mi?
+[EMRE] [tired] Defne, bu gece değil.
+[DEFNE] [sarcastic] Her gece bu gece değil. Cuma davet var. Sponsor gelecek. Elbise lazım.
+[EMRE] [nervous] [shaky] Bir şey söylemem lazım sana. Bankada… Cuma davetini iptal etsek? Bir ay, sadece bir ay sakin dursak?
+[DEFNE] [shocked] İptal mi? Yüz bin kişi o daveti bekliyor, Emre. Ben dursam, onlar durmaz.
+[EMRE] [bitter] Yüz bin kişi senin kartını mı ödüyor?
+[DEFNE] [cold] Hayır. Sen ödüyorsun. Kocam olduğun için.
+[ANLATICI] [softly] Defne'nin telefonuna bir mesaj geliyor. Ekranı hemen kapatıyor.
+[DEFNE] [suspicious] Bankada ne?
+[EMRE] [nervous] Hiç. Bankada her şey yolunda.
+[ANLATICI] [softly] İkisi de yalan söylüyor. İkisi de biliyor. Balkonda Ali Rıza tek başına. Telefon çalıyor. Bilmediği bir numara.
+[KENAN] [confident] Ali Rıza Bey? Kenan Aydemir. Üsküdar'daki eviniz için arıyorum.
+[ALİ RIZA] [suspicious] Hangi ev?
+[KENAN] [calm] Dolap Sokağı. Yangın duvarının dibindeki.
+[ALİ RIZA] [cold] Satılık değil.
+[KENAN] [chuckles] Herkes böyle der. Sonra çocuklar büyür, faturalar büyür.
+[ALİ RIZA] [firm] Benim çocuklarım büyüdü, Kenan Bey. Faturalarımı da ben öderim.
+[KENAN] [confident] Daha rakamı duymadınız. Dolap Sokağı'nın dört bir yanı benim. Bir tek sizin eviniz kaldı. Ortada, çürük bir diş gibi.
+[ALİ RIZA] [bitter] Dişi çekersiniz, Kenan Bey. Evi yıkarsınız. Ama o evde dedemin babasının son parası var.
+[KENAN] [calm] Para dediniz. İşte ben de paradan bahsediyorum.
+[ALİ RIZA] [suspicious] Bu numarayı nereden buldunuz?
+[KENAN] [confident] Bulmak benim işim. Sizin işiniz, düşünmek.
+[ANLATICI] [softly] Kenan bir rakam söylüyor. Ali Rıza'nın eli balkon demirine yapışıyor.
+[ALİ RIZA] [shocked] [whispers] Çürük bir ev için mi?
+[KENAN] [confident] Ev için değil, Ali Rıza Bey. Arsa için. Düşünün. Çocuklarınıza sorun. [slowly] Bence onlar çoktan düşündü.
+[ANLATICI] [softly] Ali Rıza telefonu kapatıyor. Saatine bakıyor. Ali Rıza dönüyor. [whispers] Balkon kapısında Emre duruyor. Her şeyi duymuş.
+[EMRE] [quietly] Ne kadar, baba?

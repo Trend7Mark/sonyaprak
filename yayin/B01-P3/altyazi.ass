@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Lbl,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,0,0,9,0,30,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:02.25,Nar,,0,0,0,,Mutfakta Nesrin bulaşık yıkıyor.
+Dialogue: 0,0:00:02.25,0:00:04.10,Nar,,0,0,0,,Sol bileğini ovuşturuyor.
+Dialogue: 0,0:00:04.37,0:00:07.27,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Otuz yıl o binaya bir gün geç kalmadın.
+Dialogue: 0,0:00:07.27,0:00:09.11,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Şimdi kendi isteğinle mi?
+Dialogue: 0,0:00:09.13,0:00:12.45,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} İnsan yaşlanınca isteği değişiyor.
+Dialogue: 0,0:00:12.47,0:00:16.25,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Senin isteğin hiç değişmez, Ali Rıza. Seni tanırım.
+Dialogue: 0,0:00:16.27,0:00:18.24,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} O zaman güven bana.
+Dialogue: 0,0:00:18.26,0:00:20.79,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Güveniyorum. Ama korkuyorum da.
+Dialogue: 0,0:00:20.79,0:00:24.29,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Emre'nin, Lara'nın, Nil'in hepsinin bir derdi var.
+Dialogue: 0,0:00:24.29,0:00:25.68,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Bir de sen eklenme.
+Dialogue: 0,0:00:25.70,0:00:28.67,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Ben dert değilim. Ben bu evin direğiyim.
+Dialogue: 0,0:00:28.69,0:00:33.76,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Direk de çürür. Ben de bu evde bir şeyleri tek başıma taşıyorum, bilmiyorsun.
+Dialogue: 0,0:00:33.78,0:00:34.67,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Neyi?
+Dialogue: 0,0:00:34.69,0:00:37.48,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Hiç. Yorgunum. Hadi yat.
+Dialogue: 0,0:00:37.76,0:00:40.17,Nar,,0,0,0,,Kapı önünde Emre ceketini giyiyor.
+Dialogue: 0,0:00:40.17,0:00:41.94,Nar,,0,0,0,,Defne telefonuna bakıyor.
+Dialogue: 0,0:00:42.21,0:00:46.03,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Terfi aldın. Kart limitini artırırlar artık, değil mi?
+Dialogue: 0,0:00:46.05,0:00:48.67,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Defne, bu gece değil.
+Dialogue: 0,0:00:48.69,0:00:51.83,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Her gece bu gece değil. Cuma davet var.
+Dialogue: 0,0:00:51.83,0:00:54.49,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Sponsor gelecek. Elbise lazım.
+Dialogue: 0,0:00:54.51,0:00:57.41,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bir şey söylemem lazım sana.
+Dialogue: 0,0:00:57.41,0:00:59.95,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bankada… Cuma davetini iptal etsek?
+Dialogue: 0,0:00:59.95,0:01:03.01,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bir ay, sadece bir ay sakin dursak?
+Dialogue: 0,0:01:03.03,0:01:06.63,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} İptal mi? Yüz bin kişi o daveti bekliyor, Emre.
+Dialogue: 0,0:01:06.63,0:01:08.79,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Ben dursam, onlar durmaz.
+Dialogue: 0,0:01:08.81,0:01:11.37,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Yüz bin kişi senin kartını mı ödüyor?
+Dialogue: 0,0:01:11.39,0:01:14.64,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Hayır. Sen ödüyorsun. Kocam olduğun için.
+Dialogue: 0,0:01:14.91,0:01:17.21,Nar,,0,0,0,,Defne'nin telefonuna bir mesaj geliyor.
+Dialogue: 0,0:01:17.21,0:01:18.88,Nar,,0,0,0,,Ekranı hemen kapatıyor.
+Dialogue: 0,0:01:19.15,0:01:20.39,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Bankada ne?
+Dialogue: 0,0:01:20.41,0:01:22.97,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Hiç. Bankada her şey yolunda.
+Dialogue: 0,0:01:23.24,0:01:26.43,Nar,,0,0,0,,İkisi de yalan söylüyor. İkisi de biliyor.
+Dialogue: 0,0:01:26.43,0:01:28.77,Nar,,0,0,0,,Balkonda Ali Rıza tek başına.
+Dialogue: 0,0:01:28.77,0:01:31.34,Nar,,0,0,0,,Telefon çalıyor. Bilmediği bir numara.
+Dialogue: 0,0:01:31.61,0:01:33.79,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Ali Rıza Bey? Kenan Aydemir.
+Dialogue: 0,0:01:33.79,0:01:36.01,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Üsküdar'daki eviniz için arıyorum.
+Dialogue: 0,0:01:36.03,0:01:37.04,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Hangi ev?
+Dialogue: 0,0:01:37.06,0:01:40.09,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Dolap Sokağı. Yangın duvarının dibindeki.
+Dialogue: 0,0:01:40.11,0:01:41.33,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Satılık değil.
+Dialogue: 0,0:01:41.35,0:01:46.42,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Herkes böyle der. Sonra çocuklar büyür, faturalar büyür.
+Dialogue: 0,0:01:46.44,0:01:48.37,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Benim çocuklarım büyüdü, Kenan Bey.
+Dialogue: 0,0:01:48.37,0:01:50.11,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Faturalarımı da ben öderim.
+Dialogue: 0,0:01:50.13,0:01:53.87,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Daha rakamı duymadınız. Dolap Sokağı'nın dört bir yanı benim.
+Dialogue: 0,0:01:53.87,0:01:55.99,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Bir tek sizin eviniz kaldı.
+Dialogue: 0,0:01:55.99,0:01:57.72,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Ortada, çürük bir diş gibi.
+Dialogue: 0,0:01:57.74,0:01:59.71,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Dişi çekersiniz, Kenan Bey.
+Dialogue: 0,0:01:59.71,0:02:04.65,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Evi yıkarsınız. Ama o evde dedemin babasının son parası var.
+Dialogue: 0,0:02:04.67,0:02:08.10,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Para dediniz. İşte ben de paradan bahsediyorum.
+Dialogue: 0,0:02:08.12,0:02:10.00,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Bu numarayı nereden buldunuz?
+Dialogue: 0,0:02:10.02,0:02:13.37,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Bulmak benim işim. Sizin işiniz, düşünmek.
+Dialogue: 0,0:02:13.64,0:02:18.15,Nar,,0,0,0,,Kenan bir rakam söylüyor. Ali Rıza'nın eli balkon demirine yapışıyor.
+Dialogue: 0,0:02:18.42,0:02:20.18,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Çürük bir ev için mi?
+Dialogue: 0,0:02:20.20,0:02:21.99,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Ev için değil, Ali Rıza Bey.
+Dialogue: 0,0:02:21.99,0:02:24.59,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Arsa için. Düşünün. Çocuklarınıza sorun.
+Dialogue: 0,0:02:24.59,0:02:28.04,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Bence onlar çoktan düşündü.
+Dialogue: 0,0:02:28.31,0:02:30.11,Nar,,0,0,0,,Ali Rıza telefonu kapatıyor.
+Dialogue: 0,0:02:30.11,0:02:32.91,Nar,,0,0,0,,Saatine bakıyor. Ali Rıza dönüyor.
+Dialogue: 0,0:02:32.91,0:02:36.57,Nar,,0,0,0,,Balkon kapısında Emre duruyor. Her şeyi duymuş.
+Dialogue: 0,0:02:36.84,0:02:38.31,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Ne kadar, baba?
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
