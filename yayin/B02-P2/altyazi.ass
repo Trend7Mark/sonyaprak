@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Lbl,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,0,0,9,0,30,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:04.87,Nar,,0,0,0,,Dolap Sokağı. İki yanında şantiye, arkasında yangın duvarı.
+Dialogue: 0,0:00:04.87,0:00:07.35,Nar,,0,0,0,,Ortada küçük, eski bir ev.
+Dialogue: 0,0:00:07.35,0:00:09.88,Nar,,0,0,0,,Kapının önüne sarı yapraklar birikmiş.
+Dialogue: 0,0:00:10.15,0:00:14.97,Nar,,0,0,0,,Kapıda biri bekliyor. Siyah gözlüklü, uzun siyah saçlı bir kadın.
+Dialogue: 0,0:00:15.24,0:00:17.91,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Lara? Sen burada ne arıyorsun?
+Dialogue: 0,0:00:17.93,0:00:20.79,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Emre söyledi. Ailece toplanıyormuşuz.
+Dialogue: 0,0:00:20.79,0:00:23.35,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Beni çağırmak aklınıza gelmedi herhalde.
+Dialogue: 0,0:00:23.37,0:00:26.73,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Ben… evet. Ben söyledim.
+Dialogue: 0,0:00:27.00,0:00:30.20,Nar,,0,0,0,,Emre söylememişti. Ama kimse sormadı.
+Dialogue: 0,0:00:30.47,0:00:33.05,Nar,,0,0,0,,Siyah bir araba sokağın başında duruyor.
+Dialogue: 0,0:00:33.05,0:00:35.83,Nar,,0,0,0,,Kenan iniyor. Elinde deri bir dosya.
+Dialogue: 0,0:00:36.10,0:00:39.29,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Ali Rıza Bey. Nihayet yüz yüzeyiz.
+Dialogue: 0,0:00:39.29,0:00:41.31,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Nesrin Hanım, Emre Bey.
+Dialogue: 0,0:00:41.31,0:00:42.46,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Lara Hanım.
+Dialogue: 0,0:00:42.73,0:00:44.57,Nar,,0,0,0,,Kimse Lara'yı tanıştırmadı.
+Dialogue: 0,0:00:44.57,0:00:46.28,Nar,,0,0,0,,Kenan adını biliyordu.
+Dialogue: 0,0:00:46.55,0:00:50.03,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Kapı açık, Kenan Bey. Ama ev satılık değil.
+Dialogue: 0,0:00:50.05,0:00:53.42,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Biliyorum. Ben sadece görmek istiyorum.
+Dialogue: 0,0:00:53.69,0:00:56.03,Nar,,0,0,0,,İçerisi karanlık. İki oda.
+Dialogue: 0,0:00:56.03,0:01:00.21,Nar,,0,0,0,,Toz. Pencere, yarısı yıkık bir yangın duvarına bakıyor.
+Dialogue: 0,0:01:00.48,0:01:04.37,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Yüz yıl. Bir duvara bakarak geçmiş yüz yıl.
+Dialogue: 0,0:01:04.39,0:01:06.47,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Babam bu pencereden bakardı.
+Dialogue: 0,0:01:06.47,0:01:10.29,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Dedem de. Onlar duvarı değil, ötesini görürdü.
+Dialogue: 0,0:01:10.31,0:01:12.51,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Ötesinde şantiye var, baba.
+Dialogue: 0,0:01:12.53,0:01:13.53,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Lara.
+Dialogue: 0,0:01:13.56,0:01:18.79,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Ne? Yalan mı? Bu ev yıllardır kimseye bir şey vermedi. Sadece vergi.
+Dialogue: 0,0:01:18.81,0:01:21.45,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Lara haklı, anne. Çatı akıyor.
+Dialogue: 0,0:01:21.45,0:01:24.16,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Duvar her kış biraz daha eğiliyor.
+Dialogue: 0,0:01:24.18,0:01:26.71,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Siz bu eve bir kere bile gelmediniz.
+Dialogue: 0,0:01:26.71,0:01:28.94,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Çatının aktığını nereden biliyorsunuz?
+Dialogue: 0,0:01:29.21,0:01:32.81,Nar,,0,0,0,,Emre ile Lara birbirine bakıyor. Kenan gülümsüyor.
+Dialogue: 0,0:01:33.08,0:01:35.27,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Ben söyledim. Raporu gönderdim.
+Dialogue: 0,0:01:35.27,0:01:37.98,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Çocuklarınız ödevini yapmış, Ali Rıza Bey.
+Dialogue: 0,0:01:38.25,0:01:42.68,Nar,,0,0,0,,Kenan dosyayı açıyor. Tozlu masanın üstüne beyaz bir zarf koyuyor.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs42\pos(540,270)\fad(400,600)}2. Bölüm · Teklif

@@ -23,6 +23,8 @@ def tight(s,a,b,pad=0.06,thr=0.006):
     if not len(idx): return a,b
     return max(0,(i0+idx[0])/SR-pad),min(len(s)/SR,(i0+idx[-1])/SR+pad)
 def rms(x): x=x[np.abs(x)>0.01]; return float(np.sqrt(np.mean(x**2))) if len(x) else 1
+import os
+DZ=json.load(open('duzelt.json')) if os.path.exists('duzelt.json') else {}
 clips={}
 for spk,(f,L) in T.items():
     s=load(f+'.mp3'); d=len(s)/SR; s=s*(0.12/rms(s)); s=np.clip(s,-1,1); out=[]
@@ -43,6 +45,13 @@ for l in open('/home/user/SonYaprak/ses/B02-parca'+P+'.txt'):
 k={s:0 for s in T}; out=[]; t=0; tim=[]
 for i,(s,txt) in enumerate(lines):
     c=clips[s][k[s]].copy(); k[s]+=1
+    for fx in DZ.get(str(i),[]):
+        if fx[0]=='gain': c=c*10**(fx[1]/20)
+        elif fx[0]=='seg':
+            a0,a1,g=int(fx[1]*SR),int(fx[2]*SR),10**(fx[3]/20); e=np.ones(len(c),np.float32); r=int(0.08*SR)
+            e[a0:a1]=g; e[a1:a1+r]=np.linspace(g,1,len(e[a1:a1+r])); c=c*e
+        elif fx[0]=='pause':
+            p=int(fx[1]*SR); c=np.concatenate([c[:p],np.zeros(int(fx[2]*SR),np.float32),c[p:]])
     if out:
         g=0.6 if 'ANLATICI' in (s,lines[i-1][0]) else 0.35
         out.append(np.zeros(int(g*SR),np.float32)); t+=g
