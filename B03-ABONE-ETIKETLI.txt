@@ -1,0 +1,95 @@
+SON YAPRAK · 3. BÖLÜM · "AÇIK" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v1 (Neon, onay bekliyor)
+ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
+Zaman: 2. bölümün aynı gecesi (Salı 22.15, Ataşehir rezidans) → ertesi gün (Çarşamba 08.40 banka, 23.15 rezidans). Yeni gün = yeni kıyafet (Salı gecesi: EMR-02, DEF-02; Çarşamba: EMR-03, DEF-03, HAK-01).
+Açılış kalıbı: K (kavga). Son soru: Defne geceleri kiminle yazışıyor?
+
+SESLER · 3. BÖLÜM
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+EMRE      Fatih Yıldırım                             [nervous]
+DEFNE     Gökçe Deniz                                [cheerful]
+HAKAN     — YENİ SES GEREKİR (Şube Müdürü; 3 aday → deneme → onay)  [calm]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled        [quietly]     (kısa, telefon efektiyle)
+
+====================================================================
+PARÇA 1 · SAHNE 1 · Ataşehir rezidans, gece (açılış: kavga) · 3 ses (ANLATICI, DEFNE, EMRE)
+====================================================================
+
+[DEFNE] [angry] Kasa başında reddedildi, Emre. Herkesin önünde!
+[EMRE] [nervous] Sesini alçalt, Defne. Ne aldın yine?
+[DEFNE] [bitter] Cuma daveti için elbise. Pos ekranında kıpkırmızı yazdı: "İşlem onaylanmadı, yetersiz limit."
+[ANLATICI] [softly] Ataşehir. Cam ve mermer bir salon. Defne, sağ elindeki inci kılıflı telefonu Emre'ye çeviriyor.
+[DEFNE] [angry] Bak! Bankadan mesaj da gelmiş. "Yetersiz limit nedeniyle onaylanmadı." Kasiyer gözümün içine baktı.
+[EMRE] [tired] Kod elli bir. Provizyonda bekleyen taksitler kullanılabilir limiti kapatmış, Defne.
+[DEFNE] [sarcastic] Dün babanın sofrasında "artık her şey bende" diyordun. Terfi almadın mı sen?
+[EMRE] [nervous] Terfi bir günde limiti artırmıyor. Dün gece söyledim. Cuma davetini iptal et.
+[DEFNE] [hurt] O daveti keyfimden yapmıyorum, Emre. Marka imza atarsa bu evin üç aylık taksitini ben çıkaracağım.
+[DEFNE] [firm] Bana tek kelime etmiyorsun. Sonra kasa başında rezil olan ben oluyorum.
+[ANLATICI] [softly] Emre ceketini koltuğa atıyor. Beyaz gömleği hâlâ öğleden sonraki toplantıdan buruşuk.
+[EMRE] [tired] Bugün Dolap Sokağı'ndaydık. Müteahhit altmış milyon teklif etti. Peşin.
+[DEFNE] [surprised] Altmış milyon mu? Evi sattınız mı?
+[EMRE] [bitter] Babam hayır dedi. "Bu ev satılmaz" dedi, çıktı.
+[DEFNE] [cold] Altmış milyonu reddetti. Biz burada kart borcundan boğulurken.
+[EMRE] [nervous] Bir hafta süresi var. Bir hafta sonra rakam düşecek.
+[DEFNE] [suspicious] Emre. Senin yüzün bembeyaz. Bu sadece benim kartım değil, değil mi?
+[ANLATICI] [softly] Emre'nin sol bileğindeki saat titriyor. Akşamüstü sokakta arayan aynı numara: banka.
+[DEFNE] [firm] Bu saatte bankadan kim arıyor? Açsana.
+[EMRE] [nervous] Şube müdürü. Yarınki dosya içindir.
+[DEFNE] [hurt] Benden ne saklıyorsun?
+[EMRE] [quietly] Hiçbir şey. [pause] Sadece yorgunum.
+[ANLATICI] [softly] Defne uzun süre ona bakıyor. Telefonunu sıkıca tutup odadan çıkıyor.
+
+====================================================================
+PARÇA 2 · SAHNE 2–3 · Banka şubesi (Mekân 04), ertesi sabah · 4 ses (ANLATICI, HAKAN, EMRE, ALİ RIZA)
+====================================================================
+
+[ANLATICI] [softly] Ertesi sabah. Banka şubesinin cam kapısı önünde sarı bir yaprak rüzgârla sürükleniyor.
+[ANLATICI] [softly] İçerisi soğuk floresan ışığı. Emre herkesten önce gelmiş. Cam bölmeli odasında ekrana bakıyor.
+[ANLATICI] [softly] Kapı tıklanıyor. Şube müdürü Hakan giriyor. Elinde ince bir dosya.
+[HAKAN] [calm] Dün akşamüstü aradım, Emre. Gece de aradım. Açmadın.
+[EMRE] [nervous] Aile işi vardı, Hakan Bey. Saati duymadım.
+[HAKAN] [firm] Teftiş Kurulu'ndan yazı düştü. On gün içinde şubeye müfettiş iniyor.
+[EMRE] [shaky] On gün mü? Daha geçen ay iç kontrol geçti.
+[HAKAN] [calm] Bu rutin kontrol değil. Risk odaklı yerinde denetim. Doğrudan yönetim kuruluna raporlayacaklar.
+[HAKAN] [firm] İki yıldır işlem görmeyen hareketsiz hesaplar taranacak. Müşterilerle mutabakat yapılacak.
+[EMRE] [quietly] Müşterileri tek tek arayacaklar mı?
+[HAKAN] [calm] Müfettiş bakiye teyidi için doğrudan mudiye ulaşır. Portföyündeki dosyaları hazırla.
+[ANLATICI] [softly] Hakan çıkıp kapıyı kapatıyor. Emre'nin eli masada donuyor.
+[ANLATICI] [softly] Ekranda yetmiş sekiz yaşındaki emekli bir müşterinin hesabı açık. İki yıldır şubeye uğramamış.
+[ANLATICI] [softly] Emre o hesaptan para çekti. Açığı gizlemek için her ay kayıtları döndürdü.
+[EMRE] [whispers] Bankacılık Kanunu yüz altmışıncı madde. Zimmet.
+[EMRE] [shaky] Altı yıldan on iki yıla... Kayıtla oynadıysan on iki yıldan az değil.
+[ANLATICI] [softly] Müfettiş yaşlı adamı aramadan parayı yerine koymazsa, kapıdan kelepçeyle çıkacak.
+[ANLATICI] [softly] Sol bileğindeki saat dokuzu gösteriyor. Kenan'ın teklifine altı gün, denetime on gün.
+[ANLATICI] [softly] Emre telefonunu kaldırıyor. Babasını arıyor.
+[ALİ RIZA] [quietly] Efendim Emre? Sabahın bu saatinde hayırdır?
+[EMRE] [shaky] Baba. Dünkü altmış milyon... Kenan Bey bir hafta dedi. Bir daha düşünsen?
+[ALİ RIZA] [firm] Cevabımı dün verdim, oğlum. O ev satılmaz. [pause] Sende bir hâl var. Doğruyu söyle.
+[EMRE] [quietly] Yok baba. [pause] Hiçbir şey yok.
+
+====================================================================
+PARÇA 3 · SAHNE 4–5 · Ataşehir rezidans, ertesi gece (yüzleşme + gece yarısı) · 3 ses (ANLATICI, EMRE, DEFNE)
+====================================================================
+
+[ANLATICI] [softly] Aynı günün gecesi. Ataşehir. Salonda yalnızca mavi ışık ve şehrin camlara vuran parlaklığı.
+[ANLATICI] [softly] Emre kravatını çözmüş, pencere önünde duruyor. Dışarıda rüzgâr, bir yaprağı cama vurup savuruyor.
+[DEFNE] [quietly] Yemek yemedin.
+[EMRE] [tired] Canım istemiyor.
+[DEFNE] [calm] Emre. Dün gece bağırdım, biliyorum. Ama bir kere de bana bak.
+[DEFNE] [hurt] Bu rezidansı tek başıma mı tuttum? O saati bileğine ben mi zorla taktım?
+[EMRE] [quietly] Hayır. İkimiz istedik.
+[DEFNE] [firm] Öyleyse tek suçlu ben değilim. Borç varsa birlikte bakalım. Benden saklama.
+[EMRE] [shaky] Defne... Bu sefer sadece kredi kartı borcu değil.
+[DEFNE] [suspicious] Ne o zaman? Ne kadar açık var?
+[ANLATICI] [softly] Emre'nin sol bileğindeki saat yine titriyor. Ekranda bankadan bir hatırlatma: teftiş, on gün.
+[EMRE] [nervous] Cuma davetini ertele. Bu hafta babamın evini konuşacağım. Halletmem lazım.
+[DEFNE] [cold] Baban o evi satmayacak, Emre. Bunu sen de biliyorsun.
+[EMRE] [shaky] Satmak zorunda. Yoksa... her şey biter.
+[DEFNE] [quietly] O zaman ben de kendimi korumak zorundayım.
+[ANLATICI] [softly] İkisi de susuyor. Aynı salonda, iki ayrı kıyı gibi.
+[ANLATICI] [softly] [pause] Gece yarısı. Emre koltukta, üzerindeki gömlekle sızmış.
+[ANLATICI] [softly] Yatak odasının kapısı aralık. Mavi karanlıkta bir telefon ekranı yanıyor.
+[ANLATICI] [softly] Defne uyanık. Sağ elinde inci kılıflı telefonu. Karşıdaki numara rehberde kayıtlı değil.
+[ANLATICI] [softly] Parmakları hiç tereddüt etmeden yazıyor. "Dediğin gibi oldu. Artık bekleyemem. Yarın konuşalım."
+[ANLATICI] [softly] Üç saniye sonra telefon titriyor. Defne gelen tek satırı fısıldıyor.
+[DEFNE] [whispers] Tamam. Saat ikide.
+[ANLATICI] [softly] [slowly] Defne ekranı kapatıyor. Karanlıkta gözleri açık. [pause] Bu evde kimse, kimsenin yanında değil.
