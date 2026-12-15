@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Lbl,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,0,0,9,0,30,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:02.90,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Altmış milyon lira. Peşin. Bu hafta.
+Dialogue: 0,0:00:03.17,0:00:05.35,Nar,,0,0,0,,Odada kimse nefes almıyor.
+Dialogue: 0,0:00:05.35,0:00:08.46,Nar,,0,0,0,,Rüzgâr pencereden bir yaprak içeri atıyor.
+Dialogue: 0,0:00:08.73,0:00:10.53,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Altmış milyon…
+Dialogue: 0,0:00:10.55,0:00:14.77,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Baba. Bu para… bu para hepimizi kurtarır.
+Dialogue: 0,0:00:14.79,0:00:18.85,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Neyden kurtarır, Emre? Kimin neyi var ki kurtarılacak?
+Dialogue: 0,0:00:18.87,0:00:22.85,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Kimsenin bir şeyi yok. Ben sadece… düşün diyorum.
+Dialogue: 0,0:00:22.87,0:00:25.70,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Ali Rıza. Belki bir dinlesen…
+Dialogue: 0,0:00:25.72,0:00:26.98,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sen de mi, Nesrin?
+Dialogue: 0,0:00:27.00,0:00:28.75,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Ben kimsenin tarafında değilim.
+Dialogue: 0,0:00:28.75,0:00:31.09,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Ben sadece yoruldum.
+Dialogue: 0,0:00:31.11,0:00:34.59,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Kimseyi zorlamıyorum. Benim projem bu evsiz de biter.
+Dialogue: 0,0:00:34.59,0:00:38.44,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Sadece daha geç biter, sizin için daha ucuza biter.
+Dialogue: 0,0:00:38.47,0:00:40.18,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Tehdit mi bu, Kenan Bey?
+Dialogue: 0,0:00:40.20,0:00:43.61,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Hesap, Ali Rıza Bey. Siz müfettiştiniz.
+Dialogue: 0,0:00:43.61,0:00:45.19,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Hesaptan anlarsınız.
+Dialogue: 0,0:00:45.46,0:00:48.86,Nar,,0,0,0,,Kenan zarfı Ali Rıza'nın önüne itiyor.
+Dialogue: 0,0:00:49.13,0:00:51.15,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Açmanıza gerek yok, Ali Rıza Bey.
+Dialogue: 0,0:00:51.15,0:00:52.98,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Rakamı hepiniz duydunuz.
+Dialogue: 0,0:00:53.00,0:00:56.34,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Duyduk. Cevabı da duyun. Bu ev satılmaz.
+Dialogue: 0,0:00:56.36,0:00:58.23,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Bir hafta. Sonra rakam düşer.
+Dialogue: 0,0:00:58.23,0:01:00.22,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Şantiyeler beklemez.
+Dialogue: 0,0:01:00.49,0:01:03.73,Nar,,0,0,0,,Kenan çıkıyor. Kapıda bir an duruyor.
+Dialogue: 0,0:01:03.73,0:01:06.46,Nar,,0,0,0,,Lara'ya bakmıyor. Lara da ona bakmıyor.
+Dialogue: 0,0:01:06.73,0:01:11.27,Nar,,0,0,0,,Sokak. Akşamüstü. Emre'nin bileğinde saat titriyor.
+Dialogue: 0,0:01:11.27,0:01:15.12,Nar,,0,0,0,,Bir kez. İki kez. Ekranda bankanın adı.
+Dialogue: 0,0:01:15.40,0:01:17.37,Nar,,0,0,0,,Emre kolunu cebine sokuyor.
+Dialogue: 0,0:01:17.37,0:01:19.33,Nar,,0,0,0,,Ama Ali Rıza görmüş.
+Dialogue: 0,0:01:19.60,0:01:20.64,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Kim arıyor?
+Dialogue: 0,0:01:20.66,0:01:23.50,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Banka. İş. Önemli değil.
+Dialogue: 0,0:01:23.52,0:01:26.91,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Emre. Neden bu evi bu kadar istiyorsun, oğlum?
+Dialogue: 0,0:01:26.93,0:01:28.83,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} İstemiyorum, baba.
+Dialogue: 0,0:01:28.83,0:01:29.71,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Mecburum.
+Dialogue: 0,0:01:29.98,0:01:34.12,Nar,,0,0,0,,{\an8\pos(540,330)}Sarı bir yaprak düşüyor.\NAli Rıza onu yakalayamıyor.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs42\pos(540,270)\fad(400,600)}2. Bölüm · Teklif
