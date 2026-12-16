@@ -1,0 +1,57 @@
+   0.00-   5.89 | ANLATICI | -17.0 dBFS
+  METİN : Ertesi sabah. Banka şubesinin cam kapısı önünde sarı bir yaprak rüzgârla sürükleniyor.
+  DUYULAN: Ertesi sabah. Banka Şubesi 'nin can kapısı önünde sarı bir yaprak rüzgarla sürükleniyor.
+   6.49-  13.15 | ANLATICI | -17.100000381469727 dBFS
+  METİN : İçerisi soğuk floresan ışığı. Emre herkesten önce gelmiş. Cam bölmeli odasında ekrana bakıyor.
+  DUYULAN: İçerisi soğuk floresan ışığı. Emre herkesten önce gelmiş. Can bölmeli odasında ekrana bakıyor.
+  13.75-  19.01 | ANLATICI | -18.299999237060547 dBFS
+  METİN : Sol bileğindeki saat titriyor. Yeni bir e-posta. Gönderen: Teftiş Kurulu.
+  DUYULAN: Sol bileğindeki saat titriyor. Yeni bir e -posta. Gönderen teftiş kurulu.
+  19.61-  23.77 | EMRE | -18.799999237060547 dBFS
+  METİN : "Şubenizde on gün içinde risk odaklı yerinde denetim yapılacaktır."
+  DUYULAN: Şubemizde 10 gün içinde risk odaklı yerinde denetim yapılacaktır.
+  24.12-  27.37 | EMRE | -15.199999809265137 dBFS
+  METİN : On gün mü? Daha geçen ay iç kontrol geçti.
+  DUYULAN: 10 gün mü? Daha geçen ay iç kontrol geçti.
+  27.97-  32.91 | ANLATICI | -17.399999618530273 dBFS
+  METİN : Dün akşam açmadığı aramaların nedeni buymuş. Şube müdürü haberi ondan önce almış.
+  DUYULAN: akşam açmadığı aramaların nedeni buymuş. Şube müdürü haberi ondan önce almış.
+  33.51-  39.26 | EMRE | -18.200000762939453 dBFS
+  METİN : "İki yıldır işlem görmeyen hesaplar taranacak. Bakiyeler müşterilerle doğrudan teyit edilecektir."
+  DUYULAN: İki yıldır işlem görmeyen hesaplar taranacak. Bakıyerler müşterilerle doğrudan teyit edilecektir.
+  39.61-  41.77 | EMRE | -22.200000762939453 dBFS
+  METİN : Müşterileri tek tek arayacaklar.
+  DUYULAN: Müşterileri tek tek arayacaklar.
+  42.37-  48.26 | ANLATICI | -15.100000381469727 dBFS
+  METİN : Ekranda yetmiş sekiz yaşındaki emekli bir müşterinin hesabı açık. İki yıldır şubeye uğramamış.
+  DUYULAN: Ekranda 78 yaşındaki emekli bir müşterinin hesabı açık. İki yıldır Şube 'ye uğramamış.
+  48.86-  53.72 | ANLATICI | -16.299999237060547 dBFS
+  METİN : Emre o hesaptan para çekti. Açığı gizlemek için her ay kayıtları döndürdü.
+  DUYULAN: Emre o hesaptan para çekti. Açığı gizlemek için her ay kayıtları döndürdü.
+  54.32-  57.68 | EMRE | -22.899999618530273 dBFS
+  METİN : Bankacılık Kanunu yüz altmışıncı madde. Zimmet.
+  DUYULAN: Bankacılık kanunu 160. madde. Zimmet.
+  58.03-  62.54 | EMRE | -15.699999809265137 dBFS
+  METİN : Altı yıldan on iki yıla... Kayıtla oynadıysan on iki yıldan az değil.
+  DUYULAN: 6 yıldan 12 yıva. Kayıtla oynadıysan 12 yıldan az değil.
+  63.14-  67.95 | ANLATICI | -15.699999809265137 dBFS
+  METİN : Müfettiş yaşlı adamı aramadan parayı yerine koymazsa, kapıdan kelepçeyle çıkacak.
+  DUYULAN: Müfettiş yaşlı adamı aramadan parayı yerine koymazsa kapıdan kelepçeyle çıkacak.
+  68.56-  74.12 | ANLATICI | -17.600000381469727 dBFS
+  METİN : Sol bileğindeki saat dokuzu gösteriyor. Kenan'ın teklifine altı gün, denetime on gün.
+  DUYULAN: Sol bileğindeki saat 9 'u gösteriyor. Kenanın teklifine 6 gün denetime 10 gün.
+  74.72-  77.56 | ANLATICI | -16.799999237060547 dBFS
+  METİN : Emre telefonunu kaldırıyor. Babasını arıyor.
+  DUYULAN: Emre telefonunu kaldırıyor. Babasını arıyor.
+  78.16-  81.16 | ALİ RIZA | -20.100000381469727 dBFS
+  METİN : Efendim Emre? Sabahın bu saatinde hayırdır?
+  DUYULAN: Efendim Emre? Sabahın bu saatinde hayırdır?
+  81.51-  86.80 | EMRE | -16.0 dBFS
+  METİN : Baba. Dünkü altmış milyon... Kenan Bey bir hafta dedi. Bir daha düşünsen?
+  DUYULAN: Baba, dünkü 60 milyon Kenan Bey bir hafta dedi. Bir daha düşün sen.
+  87.14-  92.71 | ALİ RIZA | -17.0 dBFS
+  METİN : Cevabımı dün verdim, oğlum. O ev satılmaz. Sende bir hâl var. Doğruyu söyle.
+  DUYULAN: Cevabımı dün verdim oğlum. O ev satılmaz. Sende bir hal var. Doğruyu söyle.
+  93.06-  95.10 | EMRE | -23.600000381469727 dBFS
+  METİN : Yok baba. Hiçbir şey yok.
+  DUYULAN: Yok baba. Hiçbir şey yok.

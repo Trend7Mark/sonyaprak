@@ -1,0 +1,66 @@
+   0.00-   6.93 | ANLATICI | -16.200000762939453 dBFS
+  METİN : Aynı günün gecesi. Ataşehir. Salonda yalnızca mavi ışık ve şehrin camlara vuran parlaklığı.
+  DUYULAN: Aynı günün gecesi. Ataşehir. Salonda yalnızca mavi ışık ve şehrin camlara vuran parlaklığı.
+   7.53-  13.75 | ANLATICI | -16.5 dBFS
+  METİN : Emre kravatını çözmüş, pencere önünde duruyor. Dışarıda rüzgâr, bir yaprağı cama vurup savuruyor.
+  DUYULAN: Emre kravatını çözmüş, pencere önünde duruyor. Dışarıda rüzgar bir yaprağa cama vurup savuruyor.
+  14.35-  15.63 | DEFNE | -22.100000381469727 dBFS
+  METİN : Yemek yemedin.
+  DUYULAN: Yemek yemedin.
+  15.98-  17.49 | EMRE | -19.700000762939453 dBFS
+  METİN : Canım istemiyor.
+  DUYULAN: Canım istemiyor.
+  17.84-  22.35 | DEFNE | -18.700000762939453 dBFS
+  METİN : Emre. Dün gece bağırdım, biliyorum. Ama bir kere de bana bak.
+  DUYULAN: Emre, dün gece bağırdım, biliyorum. Ama bir kere de bana bak.
+  22.70-  26.98 | DEFNE | -15.699999809265137 dBFS
+  METİN : Bu rezidansı tek başıma mı tuttum? O saati bileğine ben mi zorla taktım?
+  DUYULAN: Bu rezidansı tek başıma mı tuttum? O saati bile yine ben de zorla taktım.
+  27.33-  29.37 | EMRE | -22.600000381469727 dBFS
+  METİN : Hayır. İkimiz istedik.
+  DUYULAN: Hayır, ikimiz istedik.
+  29.72-  34.44 | DEFNE | -16.600000381469727 dBFS
+  METİN : Öyleyse tek suçlu ben değilim. Borç varsa birlikte bakalım. Benden saklama.
+  DUYULAN: Öyleyse tek suçlu ben değilim. Borç var ise birlikte bakalım. Benden saklama.
+  34.79-  38.60 | EMRE | -17.799999237060547 dBFS
+  METİN : Defne... Bu sefer sadece kredi kartı borcu değil.
+  DUYULAN: Defne, bu sefer sadece kredi kartı borcu değil.
+  38.95-  41.05 | DEFNE | -19.200000762939453 dBFS
+  METİN : Ne o zaman? Ne kadar açık var?
+  DUYULAN: Ne o zaman? Ne kadar açık var?
+  41.65-  48.25 | ANLATICI | -17.299999237060547 dBFS
+  METİN : Emre'nin sol bileğindeki saat yine titriyor. Ekranda bankadan bir hatırlatma: teftiş, on gün.
+  DUYULAN: Emre 'nin sol bileğindeki saat yine titriyor. Ekranda bankadan bir hatırlatma. Tevthiş 10 gün.
+  48.85-  53.74 | EMRE | -17.200000762939453 dBFS
+  METİN : Cuma davetini ertele. Bu hafta babamın evini konuşacağım. Halletmem lazım.
+  DUYULAN: Cuma davetini ertele. Bu hafta babamın evini konuşacağım. Halletmem lazım.
+  54.09-  57.31 | DEFNE | -18.5 dBFS
+  METİN : Baban o evi satmayacak, Emre. Bunu sen de biliyorsun.
+  DUYULAN: Baban o evi satmayacak Emre. Bunu sen de biliyorsun.
+  57.66-  60.99 | EMRE | -21.399999618530273 dBFS
+  METİN : Satmak zorunda. Yoksa... her şey biter.
+  DUYULAN: Satmak zorunda. Yoksa her şey biter.
+  61.34-  63.80 | DEFNE | -21.600000381469727 dBFS
+  METİN : O zaman ben de kendimi korumak zorundayım.
+  DUYULAN: O zaman ben de kendimi korumak zorundayım.
+  64.40-  68.61 | ANLATICI | -19.399999618530273 dBFS
+  METİN : İkisi de susuyor. Aynı salonda, iki ayrı kıyı gibi.
+  DUYULAN: İkisi de susuyor. Aynı salonda iki ayrı kıyı gibi.
+  69.21-  74.11 | ANLATICI | -16.700000762939453 dBFS
+  METİN : Gece yarısı. Emre koltukta, üzerindeki gömlekle sızmış.
+  DUYULAN: Gece yarısı. Emre koltukta üzerindeki gömlekle sızmış.
+  74.71-  81.55 | ANLATICI | -16.799999237060547 dBFS
+  METİN : Yatak odasında Defne uyanık. Sağ elinde inci kılıflı telefonu. Karşıdaki numara rehberde kayıtlı değil.
+  DUYULAN: Yatak odasında Defne uyanık. Sahelinde inci kılıflı telefonu. Karşıdaki numara rehberde kayıtlı değil.
+  82.15-  88.12 | ANLATICI | -17.100000381469727 dBFS
+  METİN : Parmakları hiç tereddüt etmeden yazıyor. "Dediğin gibi oldu. Artık bekleyemem. Yarın konuşalım."
+  DUYULAN: Parmakları hiç tereddüt etmeden yazıyor. Dediğin gibi oldu. Artık bekleyemem. Yarın konuşalım.
+  88.72-  93.36 | ANLATICI | -17.299999237060547 dBFS
+  METİN : Üç saniye sonra telefon titriyor. Defne gelen tek satırı fısıldıyor.
+  DUYULAN: saniye sonra telefon titriyor. Defne gelen tek satırı fısıldıyor.
+  93.96-  95.69 | DEFNE | -25.399999618530273 dBFS
+  METİN : Tamam. Saat ikide.
+  DUYULAN: Tamam. Sadikide.
+  96.29- 103.14 | ANLATICI | -18.5 dBFS
+  METİN : Defne ekranı kapatıyor. Karanlıkta gözleri açık. Bu evde kimse, kimsenin yanında değil.
+  DUYULAN: Defne ekranı kapatıyor. Karanlıkta gözleri açık. Bu evde kimse, kimsenin yanında değil.

@@ -1,0 +1,69 @@
+   0.00-   3.47 | DEFNE | -18.200000762939453 dBFS
+  METİN : Kasa başında reddedildi, Emre. Herkesin önünde!
+  DUYULAN: Kasa başında reddedildi Emre. Herkesin önünde!
+   3.82-   6.94 | EMRE | -19.899999618530273 dBFS
+  METİN : Sesini alçalt, Defne. Ne aldın yine?
+  DUYULAN: Sesini alçalt Defne. Ne aldı yine?
+   7.29-  14.43 | DEFNE | -20.100000381469727 dBFS
+  METİN : Cuma daveti için elbise. Pos ekranında kıpkırmızı yazdı: "İşlem onaylanmadı, yetersiz limit."
+  DUYULAN: Cuma daveti için elbise. POS ekranında kıpkırmızı yazdı. İşlem onaylanmadı. Yetersiz limit.
+  15.03-  22.32 | ANLATICI | -17.5 dBFS
+  METİN : Ataşehir. Cam ve mermer bir salon. Defne, sağ elindeki inci kılıflı telefonu Emre'ye çeviriyor.
+  DUYULAN: Ataşehir. Cam ve mermer bir salon. Defne, sahilindeki inci kılıflı telefonu Emre 'ye çeviriyor.
+  22.92-  29.88 | DEFNE | -18.0 dBFS
+  METİN : Bak! Bankadan mesaj da gelmiş. "Yetersiz limit nedeniyle onaylanmadı." Kasiyer gözümün içine baktı.
+  DUYULAN: Bak, bankadan mesaj da gelmiş. Yetersiz limit nedeniyle onaylanmadı. Kasiyer gözümün içine baktı.
+  30.23-  35.68 | EMRE | -18.600000381469727 dBFS
+  METİN : Kod elli bir. Provizyonda bekleyen taksitler kullanılabilir limiti kapatmış, Defne.
+  DUYULAN: Kod 51. Provizyonda bekleyen taksitler kullanılabilir limiti kapatmış Defne.
+  36.03-  40.95 | DEFNE | -17.700000762939453 dBFS
+  METİN : Dün babanın sofrasında "artık her şey bende" diyordun. Terfi almadın mı sen?
+  DUYULAN: Dün babanın sofrasında artık her şey bende diyordun. Terfiği almadın mı sen?
+  41.30-  46.23 | EMRE | -16.200000762939453 dBFS
+  METİN : Terfi bir günde limiti artırmıyor. Dün gece söyledim. Cuma davetini iptal et.
+  DUYULAN: Terfiği bir günde limiti artırmıyor. Dün gece söyledim. Cuma davetini iptal et.
+  46.58-  52.28 | DEFNE | -17.899999618530273 dBFS
+  METİN : O daveti keyfimden yapmıyorum, Emre. Marka imza atarsa bu evin üç aylık taksitini ben çıkaracağım.
+  DUYULAN: O daveti keyfimden yapmıyorum Emre. Marka imza atarsa bu evin 3 aylık taksitini ben çıkaracağım.
+  52.63-  56.72 | DEFNE | -16.399999618530273 dBFS
+  METİN : Bana tek kelime etmiyorsun. Sonra kasa başında rezil olan ben oluyorum.
+  DUYULAN: Bana tek kelime etmiyorsun. Sonra kasa başında rezil olan ben oluyorum.
+  57.32-  62.02 | ANLATICI | -18.399999618530273 dBFS
+  METİN : Emre ceketini koltuğa atıyor. Beyaz gömleği Dolap Sokağı'ndan beri buruşuk.
+  DUYULAN: Emre ceketini koltuğa atıyor. Beyaz gömleği dolap sokağından beri buruşuk.
+  62.62-  67.33 | EMRE | -19.600000381469727 dBFS
+  METİN : Bugün Dolap Sokağı'ndaydık. Müteahhit altmış milyon teklif etti. Peşin.
+  DUYULAN: Bugün dolap sokağındaydık. Müteahhit 60 milyon teklif etti. Peşin.
+  67.68-  70.20 | DEFNE | -18.0 dBFS
+  METİN : Altmış milyon mu? Evi sattınız mı?
+  DUYULAN: 60 milyon mu? Evi sattınız mı?
+  70.55-  74.34 | EMRE | -19.100000381469727 dBFS
+  METİN : Babam hayır dedi. "Bu ev satılmaz" dedi, çıktı.
+  DUYULAN: Babam hayır dedi. Bu ev satılmaz dedi. Çıktı.
+  74.69-  78.42 | DEFNE | -19.200000762939453 dBFS
+  METİN : Altmış milyonu reddetti. Biz burada kart borcundan boğulurken.
+  DUYULAN: 60 milyonu reddetti. Biz burada kart borcundan boğulurken.
+  78.78-  81.86 | EMRE | -18.799999237060547 dBFS
+  METİN : Bir hafta süresi var. Bir hafta sonra rakam düşecek.
+  DUYULAN: Bir hafta süresi var. Bir hafta sonra rakam düşecek.
+  82.21-  86.76 | DEFNE | -19.200000762939453 dBFS
+  METİN : Emre. Senin yüzün bembeyaz. Bu sadece benim kartım değil, değil mi?
+  DUYULAN: Emre, senin yüzün ben beyaz. Bu sadece benim kartım değil değil mi?
+  87.36-  93.09 | ANLATICI | -17.700000762939453 dBFS
+  METİN : Emre'nin sol bileğindeki saat titriyor. Akşamüstü sokakta arayan aynı numara: banka.
+  DUYULAN: Emre 'nin sol bileyindeki saat titriyor. Akşam üstü sokakta arayan aynı numara. Banka.
+  93.69-  95.99 | DEFNE | -16.5 dBFS
+  METİN : Bu saatte bankadan kim arıyor? Açsana.
+  DUYULAN: Bu saatte bankadan kim arıyor? Açsana.
+  96.34-  98.90 | EMRE | -19.0 dBFS
+  METİN : Şube müdürü. Yarınki dosya içindir.
+  DUYULAN: Şube müdürü. Yarınki dosya içindir.
+  99.25- 100.62 | DEFNE | -17.600000381469727 dBFS
+  METİN : Benden ne saklıyorsun?
+  DUYULAN: Benden ne saklıyorsun?
+ 100.97- 103.30 | EMRE | -22.899999618530273 dBFS
+  METİN : Hiçbir şey. Sadece yorgunum.
+  DUYULAN: Hiçbir şey. Sadece yorgunum.
+ 103.90- 108.54 | ANLATICI | -17.600000381469727 dBFS
+  METİN : Defne uzun süre ona bakıyor. Telefonunu sıkıca tutup odadan çıkıyor.
+  DUYULAN: Defne uzun süre ona bakıyor. Telefonunu sıkıca tutup odadan çıkıyor.
