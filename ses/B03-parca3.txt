@@ -1,0 +1,24 @@
+SON YAPRAK · 3. BÖLÜM · "AÇIK" · PARÇA 3
+
+[ANLATICI] [softly] Aynı günün gecesi. Ataşehir. Salonda yalnızca mavi ışık ve şehrin camlara vuran parlaklığı.
+[ANLATICI] [softly] Emre kravatını çözmüş, pencere önünde duruyor. Dışarıda rüzgâr, bir yaprağı cama vurup savuruyor.
+[DEFNE] [quietly] Yemek yemedin.
+[EMRE] [tired] Canım istemiyor.
+[DEFNE] [calm] Emre. Dün gece bağırdım, biliyorum. Ama bir kere de bana bak.
+[DEFNE] [hurt] Bu rezidansı tek başıma mı tuttum? O saati bileğine ben mi zorla taktım?
+[EMRE] [quietly] Hayır. İkimiz istedik.
+[DEFNE] [firm] Öyleyse tek suçlu ben değilim. Borç varsa birlikte bakalım. Benden saklama.
+[EMRE] [shaky] Defne... Bu sefer sadece kredi kartı borcu değil.
+[DEFNE] [suspicious] Ne o zaman? Ne kadar açık var?
+[ANLATICI] [softly] Emre'nin sol bileğindeki saat yine titriyor. Ekranda bankadan bir hatırlatma: teftiş, on gün.
+[EMRE] [nervous] Cuma davetini ertele. Bu hafta babamın evini konuşacağım. Halletmem lazım.
+[DEFNE] [cold] Baban o evi satmayacak, Emre. Bunu sen de biliyorsun.
+[EMRE] [shaky] Satmak zorunda. Yoksa... her şey biter.
+[DEFNE] [quietly] O zaman ben de kendimi korumak zorundayım.
+[ANLATICI] [softly] İkisi de susuyor. Aynı salonda, iki ayrı kıyı gibi.
+[ANLATICI] [softly] [pause] Gece yarısı. Emre koltukta, üzerindeki gömlekle sızmış.
+[ANLATICI] [softly] Yatak odasında Defne uyanık. Sağ elinde inci kılıflı telefonu. Karşıdaki numara rehberde kayıtlı değil.
+[ANLATICI] [softly] Parmakları hiç tereddüt etmeden yazıyor. "Dediğin gibi oldu. Artık bekleyemem. Yarın konuşalım."
+[ANLATICI] [softly] Üç saniye sonra telefon titriyor. Defne gelen tek satırı fısıldıyor.
+[DEFNE] [whispers] Tamam. Saat ikide.
+[ANLATICI] [softly] [slowly] Defne ekranı kapatıyor. Karanlıkta gözleri açık. [pause] Bu evde kimse, kimsenin yanında değil.

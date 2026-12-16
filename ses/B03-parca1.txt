@@ -1,0 +1,25 @@
+SON YAPRAK · 3. BÖLÜM · "AÇIK" · PARÇA 1
+
+[DEFNE] [angry] Kasa başında reddedildi, Emre. Herkesin önünde!
+[EMRE] [nervous] Sesini alçalt, Defne. Ne aldın yine?
+[DEFNE] [bitter] Cuma daveti için elbise. Pos ekranında kıpkırmızı yazdı: "İşlem onaylanmadı, yetersiz limit."
+[ANLATICI] [softly] Ataşehir. Cam ve mermer bir salon. Defne, sağ elindeki inci kılıflı telefonu Emre'ye çeviriyor.
+[DEFNE] [angry] Bak! Bankadan mesaj da gelmiş. "Yetersiz limit nedeniyle onaylanmadı." Kasiyer gözümün içine baktı.
+[EMRE] [tired] Kod elli bir. Provizyonda bekleyen taksitler kullanılabilir limiti kapatmış, Defne.
+[DEFNE] [sarcastic] Dün babanın sofrasında "artık her şey bende" diyordun. Terfi almadın mı sen?
+[EMRE] [nervous] Terfi bir günde limiti artırmıyor. Dün gece söyledim. Cuma davetini iptal et.
+[DEFNE] [hurt] O daveti keyfimden yapmıyorum, Emre. Marka imza atarsa bu evin üç aylık taksitini ben çıkaracağım.
+[DEFNE] [firm] Bana tek kelime etmiyorsun. Sonra kasa başında rezil olan ben oluyorum.
+[ANLATICI] [softly] Emre ceketini koltuğa atıyor. Beyaz gömleği Dolap Sokağı'ndan beri buruşuk.
+[EMRE] [tired] Bugün Dolap Sokağı'ndaydık. Müteahhit altmış milyon teklif etti. Peşin.
+[DEFNE] [surprised] Altmış milyon mu? Evi sattınız mı?
+[EMRE] [bitter] Babam hayır dedi. "Bu ev satılmaz" dedi, çıktı.
+[DEFNE] [cold] Altmış milyonu reddetti. Biz burada kart borcundan boğulurken.
+[EMRE] [nervous] Bir hafta süresi var. Bir hafta sonra rakam düşecek.
+[DEFNE] [suspicious] Emre. Senin yüzün bembeyaz. Bu sadece benim kartım değil, değil mi?
+[ANLATICI] [softly] Emre'nin sol bileğindeki saat titriyor. Akşamüstü sokakta arayan aynı numara: banka.
+[DEFNE] [firm] Bu saatte bankadan kim arıyor? Açsana.
+[EMRE] [nervous] Şube müdürü. Yarınki dosya içindir.
+[DEFNE] [hurt] Benden ne saklıyorsun?
+[EMRE] [quietly] Hiçbir şey. [pause] Sadece yorgunum.
+[ANLATICI] [softly] Defne uzun süre ona bakıyor. Telefonunu sıkıca tutup odadan çıkıyor.
