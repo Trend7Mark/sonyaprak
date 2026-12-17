@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:01.28,Nar,,0,0,640,,Ertesi sabah.
+Dialogue: 0,0:00:01.28,0:00:03.20,Nar,,0,0,640,,Banka şubesinin cam kapısı önünde
+Dialogue: 0,0:00:03.20,0:00:06.23,Nar,,0,0,640,,sarı bir yaprak rüzgârla sürükleniyor.
+Dialogue: 0,0:00:06.50,0:00:08.68,Nar,,0,0,0,,İçerisi soğuk floresan ışığı.
+Dialogue: 0,0:00:08.68,0:00:10.79,Nar,,0,0,0,,Emre herkesten önce gelmiş.
+Dialogue: 0,0:00:10.79,0:00:13.49,Nar,,0,0,0,,Cam bölmeli odasında ekrana bakıyor.
+Dialogue: 0,0:00:13.76,0:00:15.93,Nar,,0,0,0,,Sol bileğindeki saat titriyor.
+Dialogue: 0,0:00:15.93,0:00:19.35,Nar,,0,0,0,,Yeni bir e-posta. Gönderen: Teftiş Kurulu.
+Dialogue: 0,0:00:19.62,0:00:21.85,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} "Şubenizde on gün içinde risk odaklı
+Dialogue: 0,0:00:21.85,0:00:24.11,Sub,,0,0,0,,yerinde denetim yapılacaktır."
+Dialogue: 0,0:00:24.13,0:00:27.71,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} On gün mü? Daha geçen ay iç kontrol geçti.
+Dialogue: 0,0:00:27.98,0:00:30.67,Nar,,0,0,0,,Dün akşam açmadığı aramaların nedeni buymuş.
+Dialogue: 0,0:00:30.67,0:00:33.25,Nar,,0,0,0,,Şube müdürü haberi ondan önce almış.
+Dialogue: 0,0:00:33.52,0:00:36.25,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} "İki yıldır işlem görmeyen hesaplar taranacak.
+Dialogue: 0,0:00:36.25,0:00:37.55,Sub,,0,0,0,,Bakiyeler müşterilerle
+Dialogue: 0,0:00:37.55,0:00:39.60,Sub,,0,0,0,,doğrudan teyit edilecektir."
+Dialogue: 0,0:00:39.62,0:00:42.11,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Müşterileri tek tek arayacaklar.
+Dialogue: 0,0:00:42.38,0:00:44.28,Nar,,0,0,0,,Ekranda yetmiş sekiz yaşındaki
+Dialogue: 0,0:00:44.28,0:00:46.37,Nar,,0,0,0,,emekli bir müşterinin hesabı açık.
+Dialogue: 0,0:00:46.37,0:00:48.60,Nar,,0,0,0,,İki yıldır şubeye uğramamış.
+Dialogue: 0,0:00:48.87,0:00:50.96,Nar,,0,0,0,,Emre o hesaptan para çekti.
+Dialogue: 0,0:00:50.96,0:00:54.06,Nar,,0,0,0,,Açığı gizlemek için her ay kayıtları döndürdü.
+Dialogue: 0,0:00:54.33,0:00:56.89,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bankacılık Kanunu yüz altmışıncı madde.
+Dialogue: 0,0:00:56.89,0:00:58.02,Sub,,0,0,0,,Zimmet.
+Dialogue: 0,0:00:58.04,0:01:00.08,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Altı yıldan on iki yıla...
+Dialogue: 0,0:01:00.08,0:01:02.88,Sub,,0,0,0,,Kayıtla oynadıysan on iki yıldan az değil.
+Dialogue: 0,0:01:03.15,0:01:06.40,Nar,,0,0,0,,Müfettiş yaşlı adamı aramadan parayı yerine
+Dialogue: 0,0:01:06.40,0:01:08.30,Nar,,0,0,640,,koymazsa, kapıdan kelepçeyle çıkacak.
+Dialogue: 0,0:01:08.57,0:01:11.11,Nar,,0,0,0,,Sol bileğindeki saat dokuzu gösteriyor.
+Dialogue: 0,0:01:11.11,0:01:14.47,Nar,,0,0,0,,Kenan'ın teklifine altı gün, denetime on gün.
+Dialogue: 0,0:01:14.73,0:01:17.90,Nar,,0,0,0,,Emre telefonunu kaldırıyor. Babasını arıyor.
+Dialogue: 0,0:01:20.57,0:01:23.90,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Efendim Emre? Sabahın bu saatinde hayırdır?
+Dialogue: 0,0:01:23.92,0:01:26.36,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Baba. Dünkü altmış milyon...
+Dialogue: 0,0:01:26.36,0:01:29.54,Sub,,0,0,0,,Kenan Bey bir hafta dedi. Bir daha düşünsen?
+Dialogue: 0,0:01:29.56,0:01:32.80,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Cevabımı dün verdim, oğlum. O ev satılmaz.
+Dialogue: 0,0:01:32.80,0:01:35.45,Sub,,0,0,0,,Sende bir hâl var. Doğruyu söyle.
+Dialogue: 0,0:01:35.47,0:01:37.84,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Yok baba. Hiçbir şey yok.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}3. Bölüm · Açık

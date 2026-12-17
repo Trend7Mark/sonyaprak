@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:01.92,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Kasa başında reddedildi, Emre.
+Dialogue: 0,0:00:01.92,0:00:03.81,Sub,,0,0,0,,Herkesin önünde!
+Dialogue: 0,0:00:03.83,0:00:07.28,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Sesini alçalt, Defne. Ne aldın yine?
+Dialogue: 0,0:00:07.30,0:00:09.50,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Cuma daveti için elbise.
+Dialogue: 0,0:00:09.50,0:00:11.84,Sub,,0,0,0,,POS ekranında kıpkırmızı yazdı:
+Dialogue: 0,0:00:11.84,0:00:14.77,Sub,,0,0,0,,"İşlem onaylanmadı, yetersiz limit."
+Dialogue: 0,0:00:15.04,0:00:18.19,Nar,,0,0,0,,Ataşehir. Cam ve mermer bir salon.
+Dialogue: 0,0:00:18.19,0:00:20.17,Nar,,0,0,0,,Defne, sağ elindeki inci kılıflı
+Dialogue: 0,0:00:20.17,0:00:22.66,Nar,,0,0,0,,telefonu Emre'ye çeviriyor.
+Dialogue: 0,0:00:22.93,0:00:25.30,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Bak! Bankadan mesaj da gelmiş.
+Dialogue: 0,0:00:25.30,0:00:27.87,Sub,,0,0,0,,"Yetersiz limit nedeniyle onaylanmadı."
+Dialogue: 0,0:00:27.87,0:00:30.22,Sub,,0,0,0,,Kasiyer gözümün içine baktı.
+Dialogue: 0,0:00:30.24,0:00:31.77,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Kod elli bir.
+Dialogue: 0,0:00:31.77,0:00:33.10,Sub,,0,0,0,,Provizyonda bekleyen taksitler
+Dialogue: 0,0:00:33.10,0:00:36.02,Sub,,0,0,0,,kullanılabilir limiti kapatmış, Defne.
+Dialogue: 0,0:00:36.04,0:00:37.94,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Dün babanın sofrasında "artık
+Dialogue: 0,0:00:37.94,0:00:39.59,Sub,,0,0,0,,her şey bende" diyordun.
+Dialogue: 0,0:00:39.59,0:00:41.29,Sub,,0,0,0,,Terfi almadın mı sen?
+Dialogue: 0,0:00:41.31,0:00:44.74,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Terfi bir günde limiti artırmıyor.
+Dialogue: 0,0:00:44.74,0:00:46.57,Sub,,0,0,0,,Dün gece söyledim. Cuma davetini iptal et.
+Dialogue: 0,0:00:46.59,0:00:48.72,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} O daveti keyfimden yapmıyorum, Emre.
+Dialogue: 0,0:00:48.72,0:00:50.70,Sub,,0,0,0,,Marka imza atarsa bu evin üç aylık
+Dialogue: 0,0:00:50.70,0:00:52.62,Sub,,0,0,0,,taksitini ben çıkaracağım.
+Dialogue: 0,0:00:52.64,0:00:54.40,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Bana tek kelime etmiyorsun.
+Dialogue: 0,0:00:54.40,0:00:57.06,Sub,,0,0,0,,Sonra kasa başında rezil olan ben oluyorum.
+Dialogue: 0,0:00:57.33,0:00:59.44,Nar,,0,0,0,,Emre ceketini koltuğa atıyor.
+Dialogue: 0,0:00:59.44,0:01:02.36,Nar,,0,0,0,,Beyaz gömleği Dolap Sokağı'ndan beri buruşuk.
+Dialogue: 0,0:01:02.63,0:01:04.52,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bugün Dolap Sokağı'ndaydık.
+Dialogue: 0,0:01:04.52,0:01:07.67,Sub,,0,0,0,,Müteahhit altmış milyon teklif etti. Peşin.
+Dialogue: 0,0:01:07.69,0:01:10.54,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Altmış milyon mu? Evi sattınız mı?
+Dialogue: 0,0:01:10.56,0:01:11.97,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Babam hayır dedi.
+Dialogue: 0,0:01:11.97,0:01:14.68,Sub,,0,0,0,,"Bu ev satılmaz" dedi, çıktı.
+Dialogue: 0,0:01:14.70,0:01:16.14,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Altmış milyonu reddetti.
+Dialogue: 0,0:01:16.14,0:01:18.77,Sub,,0,0,0,,Biz burada kart borcundan boğulurken.
+Dialogue: 0,0:01:18.79,0:01:20.13,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Bir hafta süresi var.
+Dialogue: 0,0:01:20.13,0:01:22.20,Sub,,0,0,0,,Bir hafta sonra rakam düşecek.
+Dialogue: 0,0:01:22.22,0:01:24.69,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Emre. Senin yüzün bembeyaz.
+Dialogue: 0,0:01:24.69,0:01:27.10,Sub,,0,0,0,,Bu sadece benim kartım değil, değil mi?
+Dialogue: 0,0:01:27.37,0:01:29.87,Nar,,0,0,150,,Emre'nin sol bileğindeki saat titriyor.
+Dialogue: 0,0:01:29.87,0:01:33.43,Nar,,0,0,150,,Akşamüstü sokakta arayan aynı numara: banka.
+Dialogue: 0,0:01:33.70,0:01:36.33,Sub,,0,0,230,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Bu saatte bankadan kim arıyor? Açsana.
+Dialogue: 0,0:01:36.35,0:01:39.24,Sub,,0,0,230,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Şube müdürü. Yarınki dosya içindir.
+Dialogue: 0,0:01:39.26,0:01:40.96,Sub,,0,0,230,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Benden ne saklıyorsun?
+Dialogue: 0,0:01:40.98,0:01:43.64,Sub,,0,0,230,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Hiçbir şey. Sadece yorgunum.
+Dialogue: 0,0:01:43.91,0:01:46.02,Nar,,0,0,0,,Defne uzun süre ona bakıyor.
+Dialogue: 0,0:01:46.02,0:01:48.88,Nar,,0,0,0,,Telefonunu sıkıca tutup odadan çıkıyor.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}3. Bölüm · Açık

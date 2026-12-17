@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,0,1,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:02.58,Nar,,0,0,0,,Aynı günün gecesi. Ataşehir.
+Dialogue: 0,0:00:02.58,0:00:04.78,Nar,,0,0,0,,Salonda yalnızca mavi ışık ve şehrin
+Dialogue: 0,0:00:04.78,0:00:07.27,Nar,,0,0,0,,camlara vuran parlaklığı.
+Dialogue: 0,0:00:07.54,0:00:10.64,Nar,,0,0,0,,Emre kravatını çözmüş, pencere önünde duruyor.
+Dialogue: 0,0:00:10.64,0:00:14.09,Nar,,0,0,0,,Dışarıda rüzgâr, bir yaprağı cama vurup savuruyor.
+Dialogue: 0,0:00:14.36,0:00:15.97,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Yemek yemedin.
+Dialogue: 0,0:00:15.99,0:00:17.83,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Canım istemiyor.
+Dialogue: 0,0:00:17.85,0:00:20.83,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Emre. Dün gece bağırdım, biliyorum.
+Dialogue: 0,0:00:20.83,0:00:22.69,Sub,,0,0,0,,Ama bir kere de bana bak.
+Dialogue: 0,0:00:22.71,0:00:24.67,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Bu rezidansı tek başıma mı tuttum?
+Dialogue: 0,0:00:24.67,0:00:27.32,Sub,,0,0,150,,O saati bileğine ben mi zorla taktım?
+Dialogue: 0,0:00:27.34,0:00:29.71,Sub,,0,0,150,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Hayır. İkimiz istedik.
+Dialogue: 0,0:00:29.73,0:00:31.69,Sub,,0,0,150,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Öyleyse tek suçlu ben değilim.
+Dialogue: 0,0:00:31.69,0:00:34.78,Sub,,0,0,150,,Borç varsa birlikte bakalım. Benden saklama.
+Dialogue: 0,0:00:34.80,0:00:35.42,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Defne...
+Dialogue: 0,0:00:35.42,0:00:38.94,Sub,,0,0,0,,Bu sefer sadece kredi kartı borcu değil.
+Dialogue: 0,0:00:38.96,0:00:41.38,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Ne o zaman? Ne kadar açık var?
+Dialogue: 0,0:00:41.66,0:00:44.53,Nar,,0,0,0,,Emre'nin sol bileğindeki saat yine titriyor.
+Dialogue: 0,0:00:44.53,0:00:48.59,Nar,,0,0,0,,Ekranda bankadan bir hatırlatma: teftiş, on gün.
+Dialogue: 0,0:00:48.86,0:00:50.60,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Cuma davetini ertele.
+Dialogue: 0,0:00:50.60,0:00:52.61,Sub,,0,0,0,,Bu hafta babamın evini konuşacağım.
+Dialogue: 0,0:00:52.61,0:00:54.08,Sub,,0,0,0,,Halletmem lazım.
+Dialogue: 0,0:00:54.10,0:00:56.14,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Baban o evi satmayacak, Emre.
+Dialogue: 0,0:00:56.14,0:00:57.65,Sub,,0,0,0,,Bunu sen de biliyorsun.
+Dialogue: 0,0:00:57.68,0:01:01.33,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Satmak zorunda. Yoksa... her şey biter.
+Dialogue: 0,0:01:01.36,0:01:04.14,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} O zaman ben de kendimi korumak zorundayım.
+Dialogue: 0,0:01:04.41,0:01:05.87,Nar,,0,0,0,,İkisi de susuyor.
+Dialogue: 0,0:01:05.87,0:01:08.95,Nar,,0,0,0,,Aynı salonda, iki ayrı kıyı gibi.
+Dialogue: 0,0:01:09.92,0:01:11.78,Nar,,0,0,0,,Gece yarısı.
+Dialogue: 0,0:01:11.78,0:01:15.15,Nar,,0,0,0,,Emre koltukta, üzerindeki gömlekle sızmış.
+Dialogue: 0,0:01:15.42,0:01:17.44,Nar,,0,0,0,,Yatak odasında Defne uyanık.
+Dialogue: 0,0:01:17.44,0:01:19.83,Nar,,0,0,0,,Sağ elinde inci kılıflı telefonu.
+Dialogue: 0,0:01:19.83,0:01:22.59,Nar,,0,0,0,,Karşıdaki numara rehberde kayıtlı değil.
+Dialogue: 0,0:01:22.86,0:01:25.43,Nar,,0,0,0,,Parmakları hiç tereddüt etmeden yazıyor.
+Dialogue: 0,0:01:25.43,0:01:27.92,Nar,,0,0,0,,"Dediğin gibi oldu. Artık bekleyemem.
+Dialogue: 0,0:01:27.92,0:01:29.16,Nar,,0,0,0,,Yarın konuşalım."
+Dialogue: 0,0:01:29.43,0:01:31.72,Nar,,0,0,0,,Üç saniye sonra telefon titriyor.
+Dialogue: 0,0:01:31.72,0:01:34.40,Nar,,0,0,0,,Defne gelen tek satırı fısıldıyor.
+Dialogue: 0,0:01:34.67,0:01:36.73,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Tamam. Saat ikide.
+Dialogue: 0,0:01:37.00,0:01:38.77,Nar,,0,0,100,,Defne ekranı kapatıyor.
+Dialogue: 0,0:01:38.77,0:01:40.75,Nar,,0,0,100,,Karanlıkta gözleri açık.
+Dialogue: 0,0:01:40.75,0:01:44.18,Nar,,0,0,100,,Bu evde kimse, kimsenin yanında değil.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}3. Bölüm · Açık
+Dialogue: 1,0:01:44.14,0:01:47.34,Nar,,0,0,0,,{\an8\fs54\bord5\pos(540,50)\fad(500,500)}Defne yarın saat ikide\Nkiminle buluşacak?
