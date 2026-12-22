@@ -190,7 +190,7 @@ for k in range(1, len(parts)):
 flt.append(f"[{last}]subtitles={OUTD}/altyazi.ass,fade=t=out:st={TOTAL - 1.2:.2f}:d=1.2[vout]")
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-i', f'{SP}/mix.wav',
                 '-filter_complex', ';'.join(flt), '-map', '[vout]', '-map', f'{len(parts)}:a',
-                '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-c:a', 'aac', '-b:a', '192k', '-shortest',
+                '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-preset', 'medium', '-crf', '21', '-c:a', 'aac', '-b:a', '192k', '-shortest',
                 '-movflags', '+faststart', f'{OUTD}/B03-parca{N_}-yayin.mp4'], check=True)
 for p, _ in parts: os.remove(p)
 print('ok', round(TOTAL, 2))
