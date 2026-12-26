@@ -1,4 +1,4 @@
-# 4. Bölüm "Boğaz" · Kare listesi (30 kare) · ONAY BEKLİYOR
+# 4. Bölüm "Boğaz" · Kare listesi (30 kare) · ONAYLANDI
 
 Temel: Neon'un önerisi (neon/B04-kaynaklar.md §4). Claude'un değişiklikleri ★ ile işaretli.
 
