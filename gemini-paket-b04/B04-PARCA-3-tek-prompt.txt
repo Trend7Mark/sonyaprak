@@ -1,0 +1,51 @@
+I am making a vertical illustrated web series. I need 10 images, B4-21 to B4-30, described in the IMAGE LIST below. Every image is a SEPARATE full picture, vertical 9:16. Do NOT make a collage, a grid, a comic page or several panels in one image.
+
+ATTACHED
+- stil-balkon.png = the EXACT drawing style, colours and level of detail to copy for every image. Do not copy its person.
+- kenan.png, lara.png, nesrin.png = character references; copy each face and hair EXACTLY. Use them only for identity, not their background or poses. Clothes: follow the CHARACTERS list below, NOT the sheets.
+- mekan-mutfak.png = places; copy the room or building only, not the people in them.
+- B4-01.png = the RESTAURANT; keep the same table, window and light.
+
+RULES FOR ALL IMAGES
+STYLE: same as stil-balkon.png: black ink linework with transparent watercolour washes, visible paper texture, autumn palette (mustard, rust, burnt orange, olive, deep brown, warm grey) with deep navy night outside. NOT anime, NOT photorealistic, NOT 3D.
+FORMAT: vertical 9:16, full-bleed, no border. NO text, NO letters, NO numbers, NO logos, NO signs, NO menus, NO phones, NO screens, NO speech bubbles.
+ANATOMY: every visible hand has exactly five separate fingers and a natural wrist; each person has exactly two hands. No hands touching the face. Only the people listed; NO extra people, NO background figures.
+LEFT/RIGHT: when a person faces us, their RIGHT hand is on the LEFT side of the picture.
+
+CHARACTERS (Thursday night, November)
+- LARA (lara.png): 26, Turkish, long straight black hair to the waist parted in the middle, olive skin, thick eyebrows, sharp cheekbones, dark red lipstick, bright crimson nail polish, a thin silver SNAKE RING on her RIGHT hand only. TODAY she wears a deep burgundy long-sleeved midi dress and a long black wool coat (NOT the camel coat of the sheet). No sunglasses.
+- KENAN (kenan.png): 52, Turkish, broad-shouldered, dark swept-back hair with grey temples, short grey beard, tanned. A thick GOLD RING on his RIGHT hand only. TODAY he wears a midnight-blue suit over a thin dark-grey turtleneck (NOT the brown/charcoal suit of the reference). No earbuds, no watch.
+- NESRIN (nesrin.png): 59, short dyed auburn wavy hair, soft round kind face. TODAY: cinnamon-brown cardigan, cream blouse, long dark-brown skirt. ONE thin gold bangle on her RIGHT wrist only; her LEFT wrist is bare.
+
+PLACES
+- RESTAURANT (Bosphorus shore, Istanbul, cold November night): small, quiet, elegant; stone walls, dark wood, tall windows right on the water; one table by the window with a white tablecloth, ONE candle in a clear glass holder and two wine glasses. Outside: black water with trembling golden reflections, far shore lights and a lit suspension bridge. Warm amber inside, deep navy outside. LARA always sits on the LEFT side of the picture, KENAN on the RIGHT side. Other tables are empty. Keep this SAME table and window in every restaurant image.
+- KITCHEN as in mekan-mutfak.png (same window, lamp, jars, plants), at night.
+- QUAY: the stone waterfront just outside the restaurant, wet cobblestones, iron railing, warm old street lamps, black Bosphorus water, wind. KENAN outdoors wears a dark-brown wool overcoat over the suit; LARA wears her black coat buttoned.
+
+IMAGE LIST
+
+B4-21 · RESTAURANT. Close-up of Lara looking straight ahead with a direct, clear question in her eyes; the candle flame is mirrored in the dark window beside her. Hands out of frame. Only Lara.
+
+B4-22 · RESTAURANT. Close-up of Kenan holding her gaze, sincere and convincing, soft shadows, no smirk. Hands out of frame. Only Kenan.
+
+B4-23 · RESTAURANT. Medium two-shot at the table: Lara on the left looks down at the tablecloth, quietly exhausted; Kenan on the right watches her closely. Hands resting on the table. Exactly two people.
+
+B4-24 · KITCHEN at night. Nesrin sits alone at the small kitchen table under the lamp, counting a few plain coins in a small row on the wood, tired face. Her RIGHT hand, on the LEFT side of the picture, wears the single gold bangle. The coins are blank, no numbers. Only Nesrin.
+
+B4-25 · RESTAURANT. Tight dramatic two-shot in profile: Lara on the left, Kenan on the right leaning forward, their faces lit by the candle between them, eyes locked, silent tension. Hands out of frame. Exactly two people.
+
+B4-26 · RESTAURANT. Close-up detail: Lara’s RIGHT hand (crimson nails, thin snake ring) sets a half-full glass of red wine down on the white tablecloth, fingers around the stem. Candle glow. Only this one hand and burgundy sleeve; no face.
+
+B4-27 · RESTAURANT. Over-the-shoulder shot: in the blurred foreground on the right the back of Kenan’s head and shoulder; Lara faces us, head raised, firm, setting her condition. Hands out of frame. Exactly two people.
+
+B4-28 · QUAY at night. Wide shot: Lara and Kenan stand two paces apart under a street lamp, not touching, not looking at each other, like strangers; both with hands in their coat pockets. Wind moves her hair and coat. Exactly two people.
+
+B4-29 · QUAY at night. Low angle close to the wet stones: in sharp foreground a golden-yellow plane leaf has just landed beside Lara’s black ankle boots (only her boots and coat hem visible); in the soft background Kenan walks away towards a plain dark car with no plate and no badge. No other people.
+
+B4-30 · QUAY at night, final image. Lara stands alone at the iron railing, seen from behind at three-quarters, long hair blowing, looking over the black Bosphorus and the golden lights of the far shore. Hands in her coat pockets. Large dark empty sky above her. Only Lara.
+
+HOW TO WORK
+- Generate the images in order, starting with B4-21, each one as its own separate image. Before each image write only its code (for example "B4-21") as chat text, never inside the picture.
+- Keep faces, hair, clothes, rings and places identical in all 10 images.
+- If you cannot make all 10 in one reply, make as many as you can and stop. When I write "devam", continue with the next code in the list. Do not skip or repeat any.
+- Do not ask questions. Start now with B4-21.

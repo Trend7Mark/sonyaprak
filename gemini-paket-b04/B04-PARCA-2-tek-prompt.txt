@@ -1,0 +1,49 @@
+I am making a vertical illustrated web series. I need 10 images, B4-11 to B4-20, described in the IMAGE LIST below. Every image is a SEPARATE full picture, vertical 9:16. Do NOT make a collage, a grid, a comic page or several panels in one image.
+
+ATTACHED
+- stil-balkon.png = the EXACT drawing style, colours and level of detail to copy for every image. Do not copy its person.
+- kenan.png, lara.png = character references; copy each face and hair EXACTLY. Use them only for identity, not their background or poses. Clothes: follow the CHARACTERS list below, NOT the sheets.
+- mekan-eski-ev.png = places; copy the room or building only, not the people in them.
+- B4-01.png = the RESTAURANT; keep the same table, window and light.
+
+RULES FOR ALL IMAGES
+STYLE: same as stil-balkon.png: black ink linework with transparent watercolour washes, visible paper texture, autumn palette (mustard, rust, burnt orange, olive, deep brown, warm grey) with deep navy night outside. NOT anime, NOT photorealistic, NOT 3D.
+FORMAT: vertical 9:16, full-bleed, no border. NO text, NO letters, NO numbers, NO logos, NO signs, NO menus, NO phones, NO screens, NO speech bubbles.
+ANATOMY: every visible hand has exactly five separate fingers and a natural wrist; each person has exactly two hands. No hands touching the face. Only the people listed; NO extra people, NO background figures.
+LEFT/RIGHT: when a person faces us, their RIGHT hand is on the LEFT side of the picture.
+
+CHARACTERS (Thursday night, November)
+- LARA (lara.png): 26, Turkish, long straight black hair to the waist parted in the middle, olive skin, thick eyebrows, sharp cheekbones, dark red lipstick, bright crimson nail polish, a thin silver SNAKE RING on her RIGHT hand only. TODAY she wears a deep burgundy long-sleeved midi dress and a long black wool coat (NOT the camel coat of the sheet). No sunglasses.
+- KENAN (kenan.png): 52, Turkish, broad-shouldered, dark swept-back hair with grey temples, short grey beard, tanned. A thick GOLD RING on his RIGHT hand only. TODAY he wears a midnight-blue suit over a thin dark-grey turtleneck (NOT the brown/charcoal suit of the reference). No earbuds, no watch.
+
+PLACES
+- RESTAURANT (Bosphorus shore, Istanbul, cold November night): small, quiet, elegant; stone walls, dark wood, tall windows right on the water; one table by the window with a white tablecloth, ONE candle in a clear glass holder and two wine glasses. Outside: black water with trembling golden reflections, far shore lights and a lit suspension bridge. Warm amber inside, deep navy outside. LARA always sits on the LEFT side of the picture, KENAN on the RIGHT side. Other tables are empty. Keep this SAME table and window in every restaurant image.
+- OLD HOUSE as in mekan-eski-ev.png: the small old wooden house squeezed between construction sites and cranes, dusk. Keep it exactly.
+
+IMAGE LIST
+
+B4-11 · OUTSIDE the RESTAURANT at night. Wide establishing shot: small stone building with tall glowing amber windows on the shore, wind blowing yellow plane-tree leaves over wet cobblestones, black Bosphorus water beside it. NO sign on the building. NO people.
+
+B4-12 · RESTAURANT, standing beside the window table. Medium shot, both facing us: Kenan stands just behind Lara helping her out of her black coat, one hand resting for a moment on her shoulder; Lara looks sideways, not smiling. Tender but restrained. Exactly two people.
+
+B4-13 · RESTAURANT. Medium shot of Lara seated, facing us, a sharp accusing look; both hands folded on the white tablecloth. The snake ring is on her RIGHT hand, which is on the LEFT side of the picture. Only Lara.
+
+B4-14 · RESTAURANT. Medium close-up of Kenan with a warm, charming, slightly amused smile, attentive eyes. Candle glow. Hands out of frame. Only Kenan.
+
+B4-15 · RESTAURANT. Side view of the whole table along the window: Lara in profile on the left, Kenan in profile on the right, candle between them, black water and the lit bridge outside. She is tense, he is relaxed. Exactly two people.
+
+B4-16 · RESTAURANT. Close-up of the tabletop seen from the side, no faces. From the RIGHT edge comes Kenan’s arm (midnight-blue sleeve): his RIGHT hand with the thick gold ring lies gently on top of Lara’s LEFT hand, which has no ring. Lara’s RIGHT hand lies alone on the cloth nearer to the viewer, crimson nails, thin snake ring visible. Exactly three hands in total, five fingers each. Candle beside them.
+
+B4-17 · OLD HOUSE at November dusk. The little wooden house stands completely alone between concrete skeletons and two tall cranes, one weak street lamp, dead yellow leaves on the cobblestones. Its windows are dark. NO people, NO signs.
+
+B4-18 · RESTAURANT. Medium shot of Kenan facing us, upright and serious, explaining like a businessman; both hands resting flat on the tablecloth. The gold ring is on his RIGHT hand, which is on the LEFT side of the picture. Only Kenan.
+
+B4-19 · RESTAURANT. Tight close-up of Lara listening, torn: neither naive nor cold, eyes lowered a little. Candlelight on her cheekbones, dark window behind. Hands out of frame. Only Lara.
+
+B4-20 · OUTSIDE the RESTAURANT window at night, seen from over the water. In the foreground a single bright yellow plane-tree leaf falls towards the black rippling water; behind, through the amber window glass, the soft silhouettes of Lara (left) and Kenan (right) at their table. Exactly two people, only as silhouettes.
+
+HOW TO WORK
+- Generate the images in order, starting with B4-11, each one as its own separate image. Before each image write only its code (for example "B4-11") as chat text, never inside the picture.
+- Keep faces, hair, clothes, rings and places identical in all 10 images.
+- If you cannot make all 10 in one reply, make as many as you can and stop. When I write "devam", continue with the next code in the list. Do not skip or repeat any.
+- Do not ask questions. Start now with B4-11.

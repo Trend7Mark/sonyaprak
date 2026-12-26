@@ -1,0 +1,50 @@
+I am making a vertical illustrated web series. I need 10 images, B4-01 to B4-10, described in the IMAGE LIST below. Every image is a SEPARATE full picture, vertical 9:16. Do NOT make a collage, a grid, a comic page or several panels in one image.
+
+ATTACHED
+- stil-balkon.png = the EXACT drawing style, colours and level of detail to copy for every image. Do not copy its person.
+- kenan.png, lara.png, ali-riza.png, nesrin.png = character references; copy each face and hair EXACTLY. Use them only for identity, not their background or poses. Clothes: follow the CHARACTERS list below, NOT the sheets.
+- mekan-salon.png, mekan-koridor.png = places; copy the room or building only, not the people in them.
+
+RULES FOR ALL IMAGES
+STYLE: same as stil-balkon.png: black ink linework with transparent watercolour washes, visible paper texture, autumn palette (mustard, rust, burnt orange, olive, deep brown, warm grey) with deep navy night outside. NOT anime, NOT photorealistic, NOT 3D.
+FORMAT: vertical 9:16, full-bleed, no border. NO text, NO letters, NO numbers, NO logos, NO signs, NO menus, NO phones, NO screens, NO speech bubbles.
+ANATOMY: every visible hand has exactly five separate fingers and a natural wrist; each person has exactly two hands. No hands touching the face. Only the people listed; NO extra people, NO background figures.
+LEFT/RIGHT: when a person faces us, their RIGHT hand is on the LEFT side of the picture.
+
+CHARACTERS (Thursday, November)
+- LARA (lara.png): 26, Turkish, long straight black hair to the waist parted in the middle, olive skin, thick eyebrows, sharp cheekbones, dark red lipstick, bright crimson nail polish, a thin silver SNAKE RING on her RIGHT hand only. TODAY she wears a deep burgundy long-sleeved midi dress and a long black wool coat (NOT the camel coat of the sheet). No sunglasses.
+- KENAN (kenan.png): 52, Turkish, broad-shouldered, dark swept-back hair with grey temples, short grey beard, tanned. A thick GOLD RING on his RIGHT hand only. TODAY he wears a midnight-blue suit over a thin dark-grey turtleneck (NOT the brown/charcoal suit of the reference). No earbuds, no watch.
+- ALI RIZA (ali-riza.png): 63, thin, upright, swept-back grey hair, grey moustache, round wire glasses. TODAY: light grey shirt, olive-grey knitted waistcoat, dark trousers, NO jacket, NO tie; pocket-watch chain on the waistcoat on the LEFT side of the picture when he faces us (his own right).
+- NESRIN (nesrin.png): 59, short dyed auburn wavy hair, soft round kind face. TODAY: cinnamon-brown cardigan, cream blouse, long dark-brown skirt. ONE thin gold bangle on her RIGHT wrist only; her LEFT wrist is bare.
+
+PLACES
+- RESTAURANT (Bosphorus shore, Istanbul, cold November night): small, quiet, elegant; stone walls, dark wood, tall windows right on the water; one table by the window with a white tablecloth, ONE candle in a clear glass holder and two wine glasses. Outside: black water with trembling golden reflections, far shore lights and a lit suspension bridge. Warm amber inside, deep navy outside. LARA always sits on the LEFT side of the picture, KENAN on the RIGHT side. Other tables are empty. Keep this SAME table and window in every restaurant image.
+- KADIKOY FLAT (parents' modest 1980s apartment, November dusk, grey-blue sky outside, warm yellow ceiling lamp inside): SALON as in mekan-salon.png (dark wooden dining table, bookcase, plants, framed old photos) but table cleared and NOBODY from that image; HALLWAY as in mekan-koridor.png (coat hooks, shoe rack, patterned wallpaper, wooden front door).
+
+IMAGE LIST
+
+B4-01 · RESTAURANT at night. Wide shot: Lara and Kenan sit opposite each other at the candlelit window table, seen from a few metres away, small in the frame; the dark shimmering water fills the tall window behind them. Hands resting on the table. Exactly two people.
+
+B4-02 · RESTAURANT. Medium close-up of Kenan, leaning slightly forward over the table, calm and persuasive, a hint of tenderness, not villainous. Candle glow on his face, dark water behind him. Hands out of frame. Only Kenan.
+
+B4-03 · RESTAURANT. Close-up of Lara, frozen, guarded, she has just understood what he wants. Candle glow on one cheek, dark window behind her. Hands out of frame. Only Lara.
+
+B4-04 · KADIKOY FLAT, SALON, empty. November dusk: slate-grey sky in the window, the yellow ceiling lamp just switched on, cleared dark wooden table, one armchair, framed old family photos on the wall (tiny, faces not readable). Quiet, a little lonely. NO people at all.
+
+B4-05 · KADIKOY FLAT, HALLWAY. Medium-wide shot: Lara stands by the shoe rack stepping into a black ankle boot, her black coat hanging folded over one forearm; Nesrin stands one step behind her, worried, both hands clasped at her waist. Exactly two people.
+
+B4-06 · KADIKOY FLAT. Close-up of Nesrin in the doorway of the salon, tired and wistful, one hand resting flat on the wooden door frame: this is her RIGHT hand, with the single gold bangle on that wrist. The other hand is out of frame. Only Nesrin.
+
+B4-07 · KADIKOY FLAT, SALON. Medium shot of Ali Riza seated in an old armchair facing us, back straight, looking steadily past the viewer with an inspector’s calm, sad gaze, hands resting on the armrests. Only Ali Riza.
+
+B4-08 · KADIKOY FLAT. Over-the-shoulder shot: in the blurred foreground the back of Ali Riza’s grey head and shoulder; beyond him Lara stands in the hallway arch facing us, coat now on and open over the burgundy dress, hurt but firm, arms straight at her sides. Exactly two people.
+
+B4-09 · KADIKOY FLAT. Wide three-person shot: Ali Riza in the armchair on the left with his head lowered, Nesrin standing in the middle with one hand raised slightly in a pleading "enough" gesture, Lara on the right in her black coat already turning towards the front door. Exactly three people.
+
+B4-10 · KADIKOY FLAT, HALLWAY at the open front door. Close-up detail of Lara’s RIGHT hand sliding into the side pocket of her black wool coat: fingers half inside the pocket, crimson nails and the thin snake ring clearly visible. Only her coat, forearm and this one hand; no face.
+
+HOW TO WORK
+- Generate the images in order, starting with B4-01, each one as its own separate image. Before each image write only its code (for example "B4-01") as chat text, never inside the picture.
+- Keep faces, hair, clothes, rings and places identical in all 10 images.
+- If you cannot make all 10 in one reply, make as many as you can and stop. When I write "devam", continue with the next code in the list. Do not skip or repeat any.
+- Do not ask questions. Start now with B4-01.
