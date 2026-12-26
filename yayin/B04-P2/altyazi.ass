@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,1,1,0,0,100,100,0,0,1,5,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:03.75,Sub,,0,0,110,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Salı günü neredeyse her şeyi mahvediyordun, Kenan.
+Dialogue: 0,0:00:03.91,0:00:07.08,Nar,,0,0,0,,Boğaz kıyısında sessiz, loş bir restoran.
+Dialogue: 0,0:00:07.08,0:00:09.02,Nar,,0,0,0,,Dışarıda poyraz, ıslak kaldırıma
+Dialogue: 0,0:00:09.02,0:00:11.66,Nar,,0,0,0,,sarı çınar yaprakları savuruyor.
+Dialogue: 0,0:00:11.93,0:00:14.96,Nar,,0,0,130,,Cam kenarındaki masada Kenan ayağa kalkıyor.
+Dialogue: 0,0:00:14.96,0:00:16.61,Nar,,0,0,130,,Lara'nın paltosunu alırken
+Dialogue: 0,0:00:16.61,0:00:18.82,Nar,,0,0,130,,eli omzunda bir an duruyor.
+Dialogue: 0,0:00:19.09,0:00:20.15,Sub,,0,0,130,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Üşümüşsün.
+Dialogue: 0,0:00:20.15,0:00:22.67,Sub,,0,0,130,,Kasım akşamı Boğaz'da şaka yapmaz.
+Dialogue: 0,0:00:22.69,0:00:24.73,Sub,,0,0,110,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Evde hava daha soğuktu.
+Dialogue: 0,0:00:24.73,0:00:28.32,Sub,,0,0,110,,Salı günü neredeyse her şeyi mahvediyordun, Kenan.
+Dialogue: 0,0:00:28.34,0:00:30.34,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Neyi?
+Dialogue: 0,0:00:30.36,0:00:31.97,Sub,,0,0,110,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Kimse bizi tanıştırmadı.
+Dialogue: 0,0:00:31.97,0:00:34.35,Sub,,0,0,110,,Sen dönüp bana adımla seslendin.
+Dialogue: 0,0:00:34.37,0:00:36.58,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Aylardır karşında oturuyorum, Lara.
+Dialogue: 0,0:00:36.58,0:00:39.22,Sub,,0,0,0,,O kapıda yabancıymışsın gibi davranamadım.
+Dialogue: 0,0:00:39.24,0:00:40.49,Sub,,0,0,110,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Babam bugün sordu.
+Dialogue: 0,0:00:40.49,0:00:43.04,Sub,,0,0,110,,Emre'nin çağırmadığını anlamış.
+Dialogue: 0,0:00:43.06,0:00:46.11,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Eski başmüfettiş. Gözünden bir şey kaçmaz.
+Dialogue: 0,0:00:46.11,0:00:48.28,Sub,,0,0,0,,Ama benden şüphelenmiyor, değil mi?
+Dialogue: 0,0:00:48.30,0:00:49.85,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Şimdilik hayır.
+Dialogue: 0,0:00:50.12,0:00:52.06,Nar,,0,0,1500,,Kenan masanın üstünden uzanıp
+Dialogue: 0,0:00:52.06,0:00:53.61,Nar,,0,0,1500,,Lara'nın elini tutuyor.
+Dialogue: 0,0:00:53.61,0:00:56.67,Nar,,0,0,1500,,Kalın altın yüzük mum ışığında parlıyor.
+Dialogue: 0,0:00:56.94,0:00:59.14,Sub,,0,0,1500,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Dinle beni. Seninle oyun oynamıyorum.
+Dialogue: 0,0:00:59.14,0:01:00.21,Sub,,0,0,1500,,Babanla da.
+Dialogue: 0,0:01:00.23,0:01:02.91,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} O zaman neden bizim sokağa bu kadar takıldın?
+Dialogue: 0,0:01:02.93,0:01:05.31,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Seni tanımadan önce de o adayı topluyordum.
+Dialogue: 0,0:01:05.31,0:01:06.44,Sub,,0,0,0,,Bunu biliyorsun.
+Dialogue: 0,0:01:06.46,0:01:08.86,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Sizin parsel tek başına bir işe yaramaz.
+Dialogue: 0,0:01:08.86,0:01:10.73,Sub,,0,0,0,,Komşularla birleşirse yarar.
+Dialogue: 0,0:01:10.73,0:01:12.90,Sub,,0,0,0,,Birleşmezse proje daralır.
+Dialogue: 0,0:01:12.92,0:01:14.81,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Altmış milyon o yüzden mi?
+Dialogue: 0,0:01:14.83,0:01:16.34,Sub,,0,0,480,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Piyasanın üstünde veriyorum.
+Dialogue: 0,0:01:16.34,0:01:17.57,Sub,,0,0,480,,Şantiye beklemez.
+Dialogue: 0,0:01:17.57,0:01:19.25,Sub,,0,0,480,,Hem o paranın yabancıya değil,
+Dialogue: 0,0:01:19.25,0:01:21.12,Sub,,0,0,480,,ailene gitmesini isterim.
+Dialogue: 0,0:01:21.14,0:01:22.89,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Babam paraya bakmıyor, Kenan.
+Dialogue: 0,0:01:22.89,0:01:25.07,Sub,,0,0,0,,O ev dedelerinden kalmış.
+Dialogue: 0,0:01:25.09,0:01:26.94,Sub,,0,0,480,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Babanın gururuna saygı duyuyorum.
+Dialogue: 0,0:01:26.94,0:01:29.49,Sub,,0,0,480,,Ama gurur çürüyen duvarı tutmuyor.
+Dialogue: 0,0:01:29.51,0:01:32.25,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Eski miras tapularında işler çabuk kilitlenir.
+Dialogue: 0,0:01:32.25,0:01:34.42,Sub,,0,0,0,,İntikal, rıza, imza...
+Dialogue: 0,0:01:34.42,0:01:35.90,Sub,,0,0,480,,Baban bugün masaya oturmazsa
+Dialogue: 0,0:01:35.90,0:01:38.69,Sub,,0,0,480,,yarın belediye de gelir, mahkeme de.
+Dialogue: 0,0:01:38.96,0:01:41.21,Nar,,0,0,160,,Camın dışından sarı bir çınar yaprağı
+Dialogue: 0,0:01:41.21,0:01:43.50,Nar,,0,0,160,,rüzgârla karanlık suya düşüyor.
+Dialogue: 0,0:01:43.77,0:01:45.46,Sub,,0,0,480,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Ben kötü adam değilim, Lara.
+Dialogue: 0,0:01:45.46,0:01:48.36,Sub,,0,0,0,,Ama beş gün sonra aynı rakam olmayacak.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}4. Bölüm · Boğaz (2/3)

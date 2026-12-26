@@ -1,0 +1,428 @@
+{
+  "P1": [
+    {
+      "replik": 1,
+      "kare": "B4-03",
+      "bas": 0.0,
+      "hareket": "in",
+      "neden": "Lara’nın donuk bakışı gerilimi hemen kuruyor"
+    },
+    {
+      "replik": 1,
+      "kare": "B4-01",
+      "bas": 2.15,
+      "hareket": "out",
+      "neden": "Mumlu masadan karanlık Boğaz’a açılıyoruz"
+    },
+    {
+      "replik": 2,
+      "kare": "B4-02",
+      "bas": 6.288,
+      "hareket": "in",
+      "neden": "Kenan babayı ikna edecek kişiyi seçiyor"
+    },
+    {
+      "replik": 3,
+      "kare": "B4-03",
+      "bas": 9.783,
+      "hareket": "left",
+      "neden": "Lara isteğin ağırlığını tartıyor"
+    },
+    {
+      "replik": 4,
+      "kare": "B4-02",
+      "bas": 12.479,
+      "hareket": "in",
+      "neden": "Kenan ortak gelecek vaadini öne sürüyor"
+    },
+    {
+      "replik": 5,
+      "kare": "B4-04",
+      "bas": 16.897,
+      "hareket": "down",
+      "neden": "Boş salon iki saat öncesine taşıyor"
+    },
+    {
+      "replik": 6,
+      "kare": "B4-05",
+      "bas": 23.378,
+      "hareket": "down",
+      "neden": "Lara paltosunu almış, ayakkabısını giyiyor"
+    },
+    {
+      "replik": 7,
+      "kare": "B4-06",
+      "bas": 28.215,
+      "hareket": "in",
+      "neden": "Nesrin’in kaygısı yüzünde okunuyor"
+    },
+    {
+      "replik": 8,
+      "kare": "B4-05",
+      "bas": 32.539,
+      "hareket": "right",
+      "neden": "Lara annesine çıkışını açıklıyor"
+    },
+    {
+      "replik": 9,
+      "kare": "B4-06",
+      "bas": 35.681,
+      "hareket": "in",
+      "neden": "Nesrin Defne’ye ulaşamadığını anlatıyor"
+    },
+    {
+      "replik": 9,
+      "kare": "B4-05",
+      "bas": 41.05,
+      "hareket": "out",
+      "neden": "Nesrin ailedeki kopukluğu kızına anlatıyor"
+    },
+    {
+      "replik": 10,
+      "kare": "B4-07",
+      "bas": 43.748,
+      "hareket": "in",
+      "neden": "Ali Rıza sorguya başlıyor"
+    },
+    {
+      "replik": 11,
+      "kare": "B4-08",
+      "bas": 46.882,
+      "hareket": "in",
+      "neden": "Lara babasının itirazı karşısında kendini savunuyor"
+    },
+    {
+      "replik": 14,
+      "kare": "B4-07",
+      "bas": 55.193,
+      "hareket": "right",
+      "neden": "Baba kırgınlığını dile getiriyor"
+    },
+    {
+      "replik": 15,
+      "kare": "B4-08",
+      "bas": 59.677,
+      "hareket": "in",
+      "neden": "Lara teklifin süresini hatırlatıyor"
+    },
+    {
+      "replik": 16,
+      "kare": "B4-07",
+      "bas": 66.917,
+      "hareket": "in",
+      "neden": "Ali Rıza parayı reddediyor"
+    },
+    {
+      "replik": 17,
+      "kare": "B4-09",
+      "bas": 70.517,
+      "hareket": "left",
+      "neden": "Lara annesinin geçim derdini açıyor"
+    },
+    {
+      "replik": 18,
+      "kare": "B4-06",
+      "bas": 76.13,
+      "hareket": "in",
+      "neden": "Nesrin kızını durdurmaya çalışıyor"
+    },
+    {
+      "replik": 19,
+      "kare": "B4-09",
+      "bas": 77.761,
+      "hareket": "out",
+      "neden": "Vedada babanın eğik omuzları kadrajda kalıyor"
+    },
+    {
+      "replik": 22,
+      "kare": "B4-10",
+      "bas": 87.558,
+      "hareket": "down",
+      "neden": "Yılan yüzüklü el palto cebine giriyor"
+    }
+  ],
+  "P2": [
+    {
+      "replik": 1,
+      "kare": "B4-15",
+      "bas": 0.0,
+      "hareket": "in",
+      "neden": "Sessiz masayı Boğaz manzarasıyla açıyoruz"
+    },
+    {
+      "replik": 1,
+      "kare": "B4-11",
+      "bas": 2.95,
+      "hareket": "down",
+      "neden": "Poyraz yaprakları ıslak kaldırıma savuruyor"
+    },
+    {
+      "replik": 2,
+      "kare": "B4-12",
+      "bas": 7.871,
+      "hareket": "in",
+      "neden": "Kenan paltoyu alırken Lara’nın omzuna dokunuyor"
+    },
+    {
+      "replik": 4,
+      "kare": "B4-13",
+      "bas": 18.632,
+      "hareket": "in",
+      "neden": "Lara salı gününün hesabını soruyor"
+    },
+    {
+      "replik": 5,
+      "kare": "B4-14",
+      "bas": 24.279,
+      "hareket": "right",
+      "neden": "Kenan şaşkınlığını kısa bir soruyla gösteriyor"
+    },
+    {
+      "replik": 6,
+      "kare": "B4-13",
+      "bas": 26.3,
+      "hareket": "left",
+      "neden": "Lara adını söylemesini sorguluyor"
+    },
+    {
+      "replik": 7,
+      "kare": "B4-14",
+      "bas": 30.317,
+      "hareket": "in",
+      "neden": "Kenan gülümseyerek yakınlıklarını hatırlatıyor"
+    },
+    {
+      "replik": 8,
+      "kare": "B4-13",
+      "bas": 35.187,
+      "hareket": "in",
+      "neden": "Lara babasının şüphesini açıklıyor"
+    },
+    {
+      "replik": 9,
+      "kare": "B4-14",
+      "bas": 39.008,
+      "hareket": "in",
+      "neden": "Kenan şakayla başlayıp güvence arıyor"
+    },
+    {
+      "replik": 10,
+      "kare": "B4-15",
+      "bas": 44.248,
+      "hareket": "down",
+      "neden": "Kısa cevap sonrası eller masada yakınlaşıyor"
+    },
+    {
+      "replik": 11,
+      "kare": "B4-16",
+      "bas": 46.064,
+      "hareket": "in",
+      "neden": "Kenan’ın altın yüzüğü el temasında parlıyor"
+    },
+    {
+      "replik": 13,
+      "kare": "B4-15",
+      "bas": 56.173,
+      "hareket": "out",
+      "neden": "Lara sözü sokağa getiriyor"
+    },
+    {
+      "replik": 14,
+      "kare": "B4-17",
+      "bas": 58.872,
+      "hareket": "down",
+      "neden": "Vinçlerden arada kalan eski eve iniyoruz"
+    },
+    {
+      "replik": 16,
+      "kare": "B4-19",
+      "bas": 68.867,
+      "hareket": "in",
+      "neden": "Lara teklifin sebebini sorguluyor"
+    },
+    {
+      "replik": 17,
+      "kare": "B4-18",
+      "bas": 70.771,
+      "hareket": "in",
+      "neden": "Kenan fiyatı savunuyor"
+    },
+    {
+      "replik": 18,
+      "kare": "B4-19",
+      "bas": 77.081,
+      "hareket": "down",
+      "neden": "Lara aile mirasını düşünürken gözlerini indiriyor"
+    },
+    {
+      "replik": 19,
+      "kare": "B4-18",
+      "bas": 81.035,
+      "hareket": "left",
+      "neden": "Kenan babanın gururunu tartışmaya açıyor"
+    },
+    {
+      "replik": 20,
+      "kare": "B4-17",
+      "bas": 85.457,
+      "hareket": "in",
+      "neden": "Miras çıkmazını eski evde görüyoruz"
+    },
+    {
+      "replik": 20,
+      "kare": "B4-18",
+      "bas": 90.05,
+      "hareket": "in",
+      "neden": "Belediye ve mahkeme uyarısı Kenan’ın yüzünde"
+    },
+    {
+      "replik": 21,
+      "kare": "B4-20",
+      "bas": 94.902,
+      "hareket": "down",
+      "neden": "Yaprak suya düşerken çift cam ardında kalıyor"
+    },
+    {
+      "replik": 22,
+      "kare": "B4-19",
+      "bas": 99.714,
+      "hareket": "in",
+      "neden": "Süre uyarısının Lara’daki etkisini görüyoruz"
+    }
+  ],
+  "P3": [
+    {
+      "replik": 1,
+      "kare": "B4-23",
+      "bas": 0.0,
+      "hareket": "in",
+      "neden": "Masadaki sessizliği iki kişinin duruşu kuruyor"
+    },
+    {
+      "replik": 1,
+      "kare": "B4-21",
+      "bas": 1.8,
+      "hareket": "right",
+      "neden": "Mumun camdaki yansımasından Lara’ya geçiyoruz"
+    },
+    {
+      "replik": 3,
+      "kare": "B4-22",
+      "bas": 10.09,
+      "hareket": "in",
+      "neden": "Kenan bakışını kaçırmadan cevap veriyor"
+    },
+    {
+      "replik": 4,
+      "kare": "B4-21",
+      "bas": 14.672,
+      "hareket": "in",
+      "neden": "Lara gelecek vaadini dinliyor"
+    },
+    {
+      "replik": 5,
+      "kare": "B4-23",
+      "bas": 19.967,
+      "hareket": "out",
+      "neden": "Lara babasının tepkisini düşünerek masaya bakıyor"
+    },
+    {
+      "replik": 6,
+      "kare": "B4-22",
+      "bas": 23.68,
+      "hareket": "in",
+      "neden": "Kenan anlaşmanın kavgayı önleyeceğini savunuyor"
+    },
+    {
+      "replik": 6,
+      "kare": "B4-21",
+      "bas": 28.55,
+      "hareket": "down",
+      "neden": "Para vurgusunda Lara’nın tepkisini görüyoruz"
+    },
+    {
+      "replik": 7,
+      "kare": "B4-24",
+      "bas": 31.036,
+      "hareket": "down",
+      "neden": "Nesrin’in yorgun yüzünden bozuk paralara iniyoruz"
+    },
+    {
+      "replik": 8,
+      "kare": "B4-25",
+      "bas": 37.473,
+      "hareket": "in",
+      "neden": "Kenan yardım isterken göz göze geliyorlar"
+    },
+    {
+      "replik": 10,
+      "kare": "B4-27",
+      "bas": 42.425,
+      "hareket": "in",
+      "neden": "Lara Kenan’ın karşısında isteği açıkça soruyor"
+    },
+    {
+      "replik": 11,
+      "kare": "B4-22",
+      "bas": 45.121,
+      "hareket": "in",
+      "neden": "Açılıştaki gelecek vaadi Kenan’ın yüzünde tekrarlanıyor"
+    },
+    {
+      "replik": 12,
+      "kare": "B4-26",
+      "bas": 48.939,
+      "hareket": "down",
+      "neden": "Kadeh inerken kırmızı ojeli parmakları izliyoruz"
+    },
+    {
+      "replik": 14,
+      "kare": "B4-25",
+      "bas": 55.262,
+      "hareket": "right",
+      "neden": "Kenan son tarihi Lara’ya hatırlatıyor"
+    },
+    {
+      "replik": 15,
+      "kare": "B4-27",
+      "bas": 58.91,
+      "hareket": "in",
+      "neden": "Lara gizlilik şartını doğrudan söylüyor"
+    },
+    {
+      "replik": 17,
+      "kare": "B4-28",
+      "bas": 66.517,
+      "hareket": "out",
+      "neden": "Rıhtımda çiftin arasındaki mesafe açığa çıkıyor"
+    },
+    {
+      "replik": 21,
+      "kare": "B4-29",
+      "bas": 81.375,
+      "hareket": "down",
+      "neden": "Uzaklaşan Kenan’dan Lara’nın önündeki yaprağa iniyoruz"
+    },
+    {
+      "replik": 22,
+      "kare": "B4-30",
+      "bas": 87.404,
+      "hareket": "in",
+      "neden": "Lara korkulukta karanlık suya bakıyor"
+    },
+    {
+      "replik": 22,
+      "kare": "B4-17",
+      "bas": 89.65,
+      "hareket": "in",
+      "neden": "Babasının yüz yıllık evi gözümüzde canlanıyor"
+    },
+    {
+      "replik": 22,
+      "kare": "B4-30",
+      "bas": 93.55,
+      "hareket": "out",
+      "neden": "Son soruyla Lara’yı kıyıda yalnız bırakıyoruz"
+    }
+  ]
+}

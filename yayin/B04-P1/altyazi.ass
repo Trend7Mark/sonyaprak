@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,1,1,0,0,100,100,0,0,1,5,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.10,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Baban beni dinlemiyor, Lara.
+Dialogue: 0,0:00:02.10,0:00:03.63,Sub,,0,0,0,,Ama seni dinler.
+Dialogue: 0,0:00:03.81,0:00:06.48,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Benden babamı ikna etmemi mi istiyorsun?
+Dialogue: 0,0:00:06.66,0:00:08.66,Sub,,0,0,0,,{\c&H7FC8F0&}KENAN:{\c&HFFFFFF&} Senden sadece ikimizin geleceğini
+Dialogue: 0,0:00:08.66,0:00:10.21,Sub,,0,0,0,,korumanı istiyorum.
+Dialogue: 0,0:00:10.39,0:00:12.36,Nar,,0,0,0,,Boğaz kıyısında mum ışığı.
+Dialogue: 0,0:00:12.36,0:00:13.85,Nar,,0,0,0,,Karanlık suyun üstünde
+Dialogue: 0,0:00:13.85,0:00:16.56,Nar,,0,0,0,,kasım akşamının soğuk parıltısı.
+Dialogue: 0,0:00:17.60,0:00:19.82,Nar,,0,0,0,,İki saat önce. Kadıköy.
+Dialogue: 0,0:00:19.82,0:00:23.81,Nar,,0,0,0,,Gün erken batmış, pencerelere sonbahar inmiş.
+Dialogue: 0,0:00:24.08,0:00:26.26,Nar,,0,0,0,,Lara siyah paltosunu koluna almış,
+Dialogue: 0,0:00:26.26,0:00:28.64,Nar,,0,0,0,,koridorda ayakkabısını giyiyor.
+Dialogue: 0,0:00:28.91,0:00:30.76,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Yine mi çıkıyorsun, Lara?
+Dialogue: 0,0:00:30.76,0:00:33.22,Sub,,0,0,0,,Hava buz gibi, poyraz çıktı.
+Dialogue: 0,0:00:33.24,0:00:35.35,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Bir arkadaşımla yemek yiyeceğim, anne.
+Dialogue: 0,0:00:35.35,0:00:36.36,Sub,,0,0,0,,Geç kalmam.
+Dialogue: 0,0:00:36.38,0:00:39.58,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Saat ikide Defne'yi aradım, telefonu kapalıydı.
+Dialogue: 0,0:00:39.58,0:00:41.94,Sub,,0,0,0,,Yarınki davetin peşindedir herhalde.
+Dialogue: 0,0:00:41.94,0:00:44.43,Sub,,0,0,0,,Evde kimse kimseyi görmüyor artık.
+Dialogue: 0,0:00:44.45,0:00:47.56,Sub,,0,0,150,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Salı günü Dolap Sokağı'na neden geldin, Lara?
+Dialogue: 0,0:00:47.58,0:00:49.78,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Emre haber verdi dedim ya, baba.
+Dialogue: 0,0:00:49.80,0:00:52.50,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Emre söylemedi. Yüzünden belliydi.
+Dialogue: 0,0:00:52.52,0:00:53.97,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Ailenin evi konuşuluyor, baba.
+Dialogue: 0,0:00:53.97,0:00:55.87,Sub,,0,0,0,,Ben bu evin çocuğu değil miyim?
+Dialogue: 0,0:00:55.89,0:00:56.83,Sub,,0,0,150,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Öylesin.
+Dialogue: 0,0:00:56.83,0:00:58.06,Sub,,0,0,150,,O yüzden o adamın önünde
+Dialogue: 0,0:00:58.06,0:01:00.36,Sub,,0,0,150,,bana karşı çıkmana şaşırdım.
+Dialogue: 0,0:01:00.38,0:01:01.86,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Sana karşı çıkmadım.
+Dialogue: 0,0:01:01.86,0:01:03.35,Sub,,0,0,0,,Çatısı akan, boş bir ev için
+Dialogue: 0,0:01:03.35,0:01:05.33,Sub,,0,0,0,,altmış milyon teklif ettiler.
+Dialogue: 0,0:01:05.33,0:01:07.60,Sub,,0,0,0,,Beş gün sonra o rakam da gidecek.
+Dialogue: 0,0:01:07.62,0:01:08.33,Sub,,0,0,150,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Gitsin.
+Dialogue: 0,0:01:08.33,0:01:11.20,Sub,,0,0,150,,Biz bugüne kadar o evin parasıyla yaşamadık.
+Dialogue: 0,0:01:11.22,0:01:14.08,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Yaşamadık, baba. Sadece idare ettik.
+Dialogue: 0,0:01:14.08,0:01:16.81,Sub,,0,0,130,,Annem hâlâ mutfakta kuruş hesabı yapıyor.
+Dialogue: 0,0:01:16.83,0:01:18.44,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Lara, yeter kızım.
+Dialogue: 0,0:01:18.46,0:01:21.19,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Yalan mı, anne? Hepimiz yorulduk.
+Dialogue: 0,0:01:21.21,0:01:23.67,Sub,,0,0,150,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} İyi akşamlar kızım. Dikkatli ol.
+Dialogue: 0,0:01:23.94,0:01:25.90,Nar,,0,0,0,,Lara kapıda bir an duruyor.
+Dialogue: 0,0:01:25.90,0:01:27.99,Nar,,0,0,0,,Babasının omuzlarına bakıyor.
+Dialogue: 0,0:01:28.26,0:01:30.62,Nar,,0,0,0,,Yılan yüzüklü sağ elini paltosunun cebine
+Dialogue: 0,0:01:30.62,0:01:32.40,Nar,,0,0,0,,saklayıp dışarı çıkıyor.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}4. Bölüm · Boğaz (1/3)
