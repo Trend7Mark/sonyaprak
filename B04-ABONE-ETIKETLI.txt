@@ -1,0 +1,92 @@
+SON YAPRAK · 4. BÖLÜM · "BOĞAZ" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v1 (Neon, onay bekliyor)
+ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
+Zaman: 3. bölümün ertesi günü (Perşembe 17.45 Kadıköy dairesi → 18.45–20.00 Boğaz'da restoran ve kıyı). Yeni gün = yeni kıyafet (ALI-03, NES-03, LAR-02, KEN-02).
+Açılış kalıbı: S (sondan bir an). Son soru: Lara, babasını bir adam için satacak mı?
+
+SESLER · 4. BÖLÜM
+ANLATICI  Tarkan – Deep, Expressive and Cinematic    [softly]
+LARA      Ece – Soft and Soulful                     [cold]
+KENAN     Ahmet – Steady, Confident and Deep         [confident]
+ALİ RIZA  Seyfullah Kartal – Deep and Muffled        [quietly]     (kısa, Parça 1)
+NESRİN    Mimoza                                     [worried]     (kısa, Parça 1)
+
+====================================================================
+PARÇA 1 · SAHNE 1–2 · Boğaz'da restoran (açılış: sondan bir an) + Kadıköy dairesi, Perşembe akşamüstü · 5 ses (ANLATICI, KENAN, LARA, NESRİN, ALİ RIZA)
+====================================================================
+
+[ANLATICI] [softly] Boğaz kıyısında mum ışığı. Karanlık suyun üstünde kasım akşamının soğuk parıltısı.
+[KENAN] [calm] Baban beni dinlemiyor, Lara. Ama seni dinler.
+[LARA] [cold] Benden babamı ikna etmemi mi istiyorsun?
+[KENAN] [confident] Senden sadece ikimizin geleceğini korumanı istiyorum.
+[ANLATICI] [softly] [pause] İki saat önce. Kadıköy. Gün erken batmış, pencerelere sonbahar grisi inmiş.
+[ANLATICI] [softly] Lara siyah paltosunu koluna almış, koridorda ayakkabısını giyiyor.
+[NESRİN] [worried] Yine mi çıkıyorsun, Lara? Hava buz gibi, poyraz çıktı.
+[LARA] [calm] Bir arkadaşımla yemek yiyeceğim, anne. Geç kalmam.
+[NESRİN] [tired] Saat ikide Defne'yi aradım, telefonu kapalıydı. Yarınki davetin peşindedir herhalde. Evde kimse kimseyi görmüyor artık.
+[ALİ RIZA] [quietly] Salı günü Dolap Sokağı'na neden geldin, Lara?
+[LARA] [cold] Emre haber verdi dedim ya, baba.
+[ALİ RIZA] [firm] Emre söylemedi. Yüzünden belliydi.
+[LARA] [hurt] Ailenin evi konuşuluyor, baba. Ben bu evin çocuğu değil miyim?
+[ALİ RIZA] [quietly] Öylesin. O yüzden o adamın önünde bana karşı çıkmana şaşırdım.
+[LARA] [firm] Sana karşı çıkmadım. Çatısı akan, boş bir ev için altmış milyon teklif ettiler. Beş gün sonra o rakam da gidecek.
+[ALİ RIZA] [cold] Gitsin. Biz bugüne kadar o evin parasıyla yaşamadık.
+[LARA] [bitter] Yaşamadık, baba. Sadece idare ettik. Annem hâlâ mutfakta kuruş hesabı yapıyor.
+[NESRİN] [hurt] Lara, yeter kızım.
+[LARA] [quietly] Yalan mı, anne? Hepimiz yorulduk.
+[ALİ RIZA] [tired] İyi akşamlar kızım. Dikkatli ol.
+[ANLATICI] [softly] Lara kapıda bir an duruyor. Babasının omuzlarına bakıyor.
+[ANLATICI] [softly] Sağ elindeki ince yılan yüzüğü paltonun cebine saklayıp dışarı çıkıyor.
+
+====================================================================
+PARÇA 2 · SAHNE 3 · Boğaz'da restoran (Mekân 07), Perşembe akşamı · 3 ses (ANLATICI, LARA, KENAN)
+====================================================================
+
+[ANLATICI] [softly] Boğaz kıyısında sessiz, loş bir restoran. Dışarıda poyraz, ıslak kaldırıma sarı çınar yaprakları savuruyor.
+[ANLATICI] [softly] Cam kenarındaki masada Kenan ayağa kalkıyor. Lara'nın paltosunu alırken eli omzunda bir an duruyor.
+[KENAN] [calm] Üşümüşsün. Kasım akşamı Boğaz'da şaka yapmaz.
+[LARA] [cold] Evde hava daha soğuktu. [pause] Salı günü neredeyse her şeyi mahvediyordun, Kenan.
+[KENAN] [chuckles] Neyi?
+[LARA] [firm] Kimse bizi tanıştırmadı. Sen dönüp bana adımla seslendin.
+[KENAN] [softly] Aylardır karşında oturuyorum, Lara. O kapıda yabancıymışsın gibi davranamadım.
+[LARA] [nervous] Babam bugün sordu. Emre'nin çağırmadığını anlamış.
+[KENAN] [calm] Eski başmüfettiş. Gözünden bir şey kaçmaz. Ama benden şüphelenmiyor, değil mi?
+[LARA] [quietly] Şimdilik hayır.
+[ANLATICI] [softly] Kenan masanın üstünden uzanıp Lara'nın elini tutuyor. Sağ elindeki kalın altın yüzük mum ışığında parlıyor.
+[KENAN] [confident] Dinle beni. Seninle oyun oynamıyorum. Babanla da.
+[LARA] [suspicious] O zaman neden bizim sokağa bu kadar takıldın?
+[KENAN] [calm] Seni tanımadan önce de o adayı topluyordum. Bunu biliyorsun.
+[KENAN] [calm] Üsküdar'da o küçük parsel tek başına etmez. Komşu parsellerle tevhit, yani birleştirme lazım. Yoksa proje daralır.
+[LARA] [quietly] Altmış milyon o yüzden mi?
+[KENAN] [confident] Piyasanın üstünde veriyorum. Şantiye beklemez. Hem o paranın yabancıya değil, ailene gitmesini isterim.
+[LARA] [bitter] Babam paraya bakmıyor, Kenan. O ev dedelerinden kalmış.
+[KENAN] [calm] Babanın gururuna saygı duyuyorum. Ama gurur çürüyen duvarı tutmuyor.
+[KENAN] [calm] Eski miras tapularında işler çabuk kilitlenir. İntikal, rıza, imza... Baban bugün masaya oturmazsa yarın belediye de gelir, mahkeme de.
+[ANLATICI] [softly] Camın dışından sarı bir çınar yaprağı rüzgârla karanlık suya düşüyor.
+[KENAN] [confident] Ben kötü adam değilim, Lara. Ama beş gün sonra aynı rakam olmayacak.
+
+====================================================================
+PARÇA 3 · SAHNE 4–5 · Boğaz'da restoran ve kıyı çıkışı, Perşembe gecesi · 3 ses (ANLATICI, LARA, KENAN)
+====================================================================
+
+[ANLATICI] [softly] Masa sessiz. Mum alevi penceredeki karanlık yansımada titriyor.
+[LARA] [firm] Dürüst ol, Kenan. Bu akşam beni görmek için mi geldin, babamın imzası için mi?
+[KENAN] [calm] İkisini ayırmıyorum. Seninle köşe bucak saklanmak istemiyorum, Lara.
+[KENAN] [softly] Baban bu işi bitirsin. Ailen rahatlasın. Sonra karşısına çıkıp elini tutayım.
+[LARA] [bitter] Babam seni kapıda görünce elimi tutmana izin verir mi sanıyorsun?
+[KENAN] [confident] Rızasıyla anlaşırsa kavga büyümeden biter. Salı günü Emre bile nefes alamıyordu. Hepinizin bu paraya ihtiyacı var.
+[LARA] [quietly] Emre'nin derdi ne bilmiyorum. Ama annem yorgun. Ben de dar hesaplarla tüketmek istemiyorum ömrümü.
+[KENAN] [calm] O hâlde yardım et.
+[KENAN] [calm] Baban beni dinlemiyor, Lara. Ama seni dinler.
+[LARA] [cold] Benden babamı ikna etmemi mi istiyorsun?
+[KENAN] [confident] Senden sadece ikimizin geleceğini korumanı istiyorum.
+[ANLATICI] [softly] Lara kadehini masaya bırakıyor. Kırmızı ojeli parmakları örtüye değiyor.
+[LARA] [quietly] Beş gün.
+[KENAN] [calm] Salı akşamına kadar. Miras kalan eski tapuda satış için herkesin rızası ve imzası gerekir. O kapıyı açacak tek kişi baban.
+[LARA] [firm] Bir şartla. Bu iş bitene kadar kimse bizi bilmeyecek. Ne babam, ne Emre.
+[KENAN] [chuckles] Söz.
+[ANLATICI] [softly] Restorandan çıkıyorlar. Rıhtımda kasım poyrazı yüzlerine vuruyor.
+[ANLATICI] [softly] Kenan dışarı çıkınca iki adım geri çekiliyor. Kıyı lambalarının altında yine iki yabancılar.
+[KENAN] [calm] Yarın akşam konuşur musun onunla?
+[LARA] [quietly] Deneyeceğim.
+[ANLATICI] [softly] Kenan arabasına yürürken rüzgâr sarı bir çınar yaprağını Lara'nın ayak ucuna bırakıyor.
+[ANLATICI] [softly] [slowly] Lara karanlık suya bakıyor. Bir yanda babasının yüz yıllık evi, bir yanda yeni bir hayat. [pause] Lara, babasını bir adam için satacak mı?
