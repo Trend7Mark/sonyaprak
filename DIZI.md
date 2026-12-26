@@ -198,3 +198,6 @@ Neon = Antigravity CLI (`agy`, Gemini 4 Neon), bulut oturumunda Google girişiyl
 4. **Son düzeltmeler, render ve teslim:** Claude.
 5. **Astra ikinci kontrol (kullanıcı kararı, 16 Ara 2026):** Neon'dan sonra Astra (ChatGPT CLI `codex exec`, ChatGPT hesabıyla) da dinler ve izler. Ses dosyasını doğrudan duyamadığı için Claude her parça için `neon/B0X-PN-dinleme.txt` hazırlar (replik zamanı, seviye, senaryo metni, whisper dökümü); kareleri `-i` ile görüntü olarak, videoyu replik başlarından alınmış karelerle görür. Rapor: `neon/*-astra.md`. Not: Codex girişi de oturuma bağlı; yeni oturumda `codex login --device-auth` kodu kullanıcıya verilir.
 Not: Neon girişi yalnızca o bulut oturumunda geçerli; yeni oturumda giriş bağlantısı yeniden açılır, kullanıcı kodu sohbete yapıştırır.
+
+## Instagram yayını (26 Ara 2026)
+Hesap: @sonyaprak.dizi. Claude `yayin/instagram.py` ile paylaşır: `onizle` → `yukle` (paylaşmaz) → kullanıcı onayı → `yayinla`. Her paylaşımdan önce onay şart. Anahtar ortamın ağ sırlarında. B01–B03 (9 parça) kullanıcı tarafından paylaşıldı; kayıt `yayin/instagram-kayit.json`. Yorumu sabitleme, öne çıkanlar ve konum elle yapılır.

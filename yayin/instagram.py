@@ -8,13 +8,14 @@
     python3 yayin/instagram.py sayilar [n]          son n paylaşımın sayıları
 
 Hesap adı yayin/instagram-hesap.txt dosyasından okunur. Anahtar burada tutulmaz; ortamın ağ sırları ekler.
-Kapak, herkese açık GitHub deposundaki JPG'den alınır: önce commit + push gerekir.
+Video ve kapak, herkese açık GitHub deposundan çekilir: önce commit + push gerekir (depo özel olursa çalışmaz).
 """
 import datetime, json, os, re, subprocess, sys, time
 V = "v27.0"; API = f"https://graph.facebook.com/{V}"
 Y = os.path.dirname(os.path.abspath(__file__)); KOK = os.path.dirname(Y)
 KAYIT = Y + "/instagram-kayit.json"
-HAM = "https://raw.githubusercontent.com/Trend7Mark/sonyaprak/main/kapaklar/instagram/"
+HAM = "https://raw.githubusercontent.com/Trend7Mark/sonyaprak/main/"
+YZ = "true"   # "yapay zekâ ile üretildi" etiketi
 YASAK = r"yaprak\s*dökümü|yaprakdökümü|reşat\s*nuri|reşatnuri|güntekin"   # 1 Ocak 2027'ye kadar
 
 
@@ -58,23 +59,19 @@ def onizle(kod):
     s = v["streams"][0]; sn = float(v["format"]["duration"])
     if s["pix_fmt"] != "yuv420p" or (s["width"], s["height"]) != (1080, 1920) or sn > 180: sys.exit("video uygun değil: " + str(s))
     if not os.path.exists(f"{KOK}/kapaklar/instagram/{p['kapak']}"): sys.exit("kapak yok: " + p["kapak"])
-    print(f"{kod} | {sn:.0f} sn | {os.path.getsize(p['video'])/1e6:.1f} MB | kapak {p['kapak']}\n---\n{p['aciklama']}\n--- ilk yorum\n{p['yorum']}\n---")
+    print(f"{kod} | {sn:.0f} sn | {os.path.getsize(p['video'])/1e6:.1f} MB | kapak {p['kapak']} | yapay zekâ etiketi {YZ}\n---\n{p['aciklama']}\n--- ilk yorum\n{p['yorum']}\n---")
     return p
 
 
 def yukle(kod):
     if kod in kayit(): sys.exit("zaten paylaşılmış: " + kayit()[kod])
-    p = onizle(kod); h = hesap(); k = HAM + p["kapak"]
-    if subprocess.run(["curl", "-sfIL", "-m", "30", "-o", "/dev/null", k]).returncode: sys.exit("kapak GitHub'da görünmüyor: " + k)
-    c = ok(curl("-X", "POST", f"{API}/{h}/media", "--form-string", "upload_type=resumable", "--form-string", "media_type=REELS", "--form-string", "share_to_feed=true",
-                "--form-string", "cover_url=" + k, "--form-string", "caption=" + p["aciklama"]))["id"]
+    p = onizle(kod); h = hesap(); k = HAM + "kapaklar/instagram/" + p["kapak"]; v = HAM + os.path.relpath(p["video"], KOK)
+    for u in (k, v):   # Meta ikisini de buradan çeker; GitHub'daki dosya yereldekiyle aynı boyda olmalı
+        r = subprocess.run(["curl", "-sfIL", "-m", "30", u], capture_output=True, text=True).stdout.lower()
+        if f"content-length: {os.path.getsize(KOK + '/' + u[len(HAM):])}" not in r: sys.exit("GitHub'daki dosya yok ya da eski, önce push: " + u)
+    c = ok(curl("-X", "POST", f"{API}/{h}/media", "--form-string", "media_type=REELS", "--form-string", "share_to_feed=true", "--form-string", "is_ai_generated=" + YZ,
+                "--form-string", "video_url=" + v, "--form-string", "cover_url=" + k, "--form-string", "caption=" + p["aciklama"]))["id"]
     print("kap", c, flush=True)
-    for n in range(1, 6):   # ilk gönderim çoğu kez reddediliyor; aynı kaba yeniden göndermek yeterli (paylaşım yapmaz)
-        r = curl("-X", "POST", f"https://rupload.facebook.com/ig-api-upload/{V}/{c}", "-H", "offset: 0", "-H", f"file_size: {os.path.getsize(p['video'])}",
-                 "-H", "Content-Type: application/octet-stream", "--data-binary", "@" + p["video"], limit=300)
-        print(f"gönderim {n}:", json.dumps(r)[:160], flush=True)
-        if r.get("success"): break
-        time.sleep(8)
     for _ in range(50):
         s = durum(c)
         if s["status_code"] != "IN_PROGRESS": break
