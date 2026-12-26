@@ -8,6 +8,16 @@ def quiet(s,a,b,win=0.03):
     a=max(0,a); b=min(len(s)/SR,b)
     if b-a<win*2: return (a+b)/2
     n=int(win*SR); i0=int(a*SR); e=np.convolve(s[i0:int(b*SR)]**2,np.ones(n),'valid'); return (i0+int(np.argmin(e))+n//2)/SR
+def artik(c,win=0.01,thr=0.006,ada=0.09,bos=0.15):
+    # uçtaki kısa ses adası (komşu replikten sızan harf) atılır
+    n=int(win*SR); e=np.array([np.abs(c[i:i+n]).max()>thr for i in range(0,len(c),n)]); k=len(e)
+    while k and not e[k-1]: k-=1
+    j=k
+    while j and e[j-1]: j-=1
+    q=j
+    while q and not e[q-1]: q-=1
+    if q and (k-j)*win<=ada and (j-q)*win>=bos: print('  artık atıldı',round((k-j)*win,2),'sn'); return c[:(q+6)*n]
+    return c
 def tight(s,a,b,pad=0.06,thr=0.006):
     i0=int(a*SR); idx=np.where(np.abs(s[i0:int(b*SR)])>thr)[0]
     return (max(a,(i0+idx[0])/SR-pad),min(b,(i0+idx[-1])/SR+pad)) if len(idx) else (a,b)
@@ -32,8 +42,8 @@ for n,L in P.items():
         for i,(a,b) in enumerate(T):
             A=quiet(s,T[i-1][1]-0.05,a+0.03) if i else 0.0
             B=quiet(s,b-0.03,T[i+1][0]+0.05) if i+1<len(T) else len(s)/SR
-            A,B=tight(s,A,B); c=s[int(A*SR):int(B*SR)]
-            g=np.clip(20*np.log10(0.12/rms(c))*0.65,-3,7)      # çok kısık fısıltılar duyulsun (fark kısmen korunur)
+            A,B=tight(s,A,B); c=artik(s[int(A*SR):int(B*SR)])
+            g=np.clip(20*np.log10(0.12/rms(c))*0.8,-3,10)      # çok kısık fısıltılar duyulsun (fark kısmen korunur)
             cache[(spk,mine[i])]=np.clip(c*10**(g/20),-1,1)
     json.dump(tab,open(d+'/tablo.json','w'),ensure_ascii=False)
     out=[];tim=[];t=0
