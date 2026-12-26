@@ -21,16 +21,28 @@ def artik(c,win=0.01,thr=0.006,ada=0.09,bos=0.15):
 def tight(s,a,b,pad=0.06,thr=0.006):
     i0=int(a*SR); idx=np.where(np.abs(s[i0:int(b*SR)])>thr)[0]
     return (max(a,(i0+idx[0])/SR-pad),min(b,(i0+idx[-1])/SR+pad)) if len(idx) else (a,b)
+# bozuk okunan iki kelime kurguda çıkarıldı: (onaylı kayıt metni) -> (yeni metin)
+YENI={'pencerelere sonbahar grisi inmiş.':'pencerelere sonbahar inmiş.','Sağ elindeki kalın altın yüzük':'Kalın altın yüzük'}
+def degis(t,geri=False):
+    for a,b in YENI.items():
+        if geri and a not in t: t=t.replace(b,a)
+        elif not geri: t=t.replace(a,b)
+    return t
 P={1:[],2:[],3:[]}; part=0
 for l in open('../B04-ABONE-ETIKETLI.txt'):
     if l.startswith('PARÇA'): part+=1
     m=re.match(r'\[([A-ZİĞÜŞÖÇ ]+)\] (.*)',l)
-    if part and m: P[part].append((m[1],re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip()))
+    if part and m: P[part].append((m[1],degis(re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip(),True)))
 cache={}
 # anlatıcının dört hatalı repliği yeniden kaydedildi (grisi, paltosunun, restoran, elindeki)
-ds=load('B04-P1/anlatici-duzeltme.mp3'); ds=np.clip(ds*(0.12/rms(ds)),-1,1); DUZ={}
+ds=load('B04-P1/anlatici-duzeltme.mp3'); ds=np.clip(ds*(0.12/rms(ds)),-1,1); DUZ={}; CD=ds.copy()
+def cikar(a0,a1,b0,b1):   # [a0,a1] ile [b0,b1] arasındaki en sessiz noktalardan keser, kısa geçişle birleştirir
+    x,y=quiet(ds,a0,a1,0.012),quiet(ds,b0,b1,0.012); f=int(0.012*SR); i,j=int(x*SR),int(y*SR); r=np.linspace(0,1,f); CD[i-f:i]=ds[i-f:i]*(1-r)+ds[j-f:j]*r; print('  çıkarıldı',round(x,2),round(y,2)); return i,j
+KES=[cikar(5.485,5.495,5.925,5.935),cikar(22.3,22.57,23.26,23.38)]
 for bas,a,b in (('İki saat önce',0,6.4),('Yılan yüzüklü',6.88,10.8),('Boğaz kıyısında sessiz',11.12,18.4),('Kenan masanın',18.88,26.08)):
-    A,B=quiet(ds,a-0.4,a+0.03) if a else 0.0,min(len(ds)/SR,b+0.25); A,B=tight(ds,A,B); DUZ[bas]=artik(ds[int(A*SR):int(B*SR)])
+    A,B=quiet(ds,a-0.4,a+0.03) if a else 0.0,min(len(ds)/SR,b+0.25); A,B=tight(ds,A,B); i,j=int(A*SR),int(B*SR); k=next((q for q in KES if i<q[0]<j),None)
+    c=np.concatenate([CD[i:k[0]],CD[k[1]:j]]) if k else CD[i:j]
+    DUZ[bas]=artik(c*(1.12 if bas.startswith('Yılan') else 1))
 for n,L in P.items():
     d=f'B04-P{n}'; tab={}
     for spk in dict.fromkeys(s for s,_ in L):
@@ -58,7 +70,7 @@ for n,L in P.items():
             if x.startswith('İki saat önce') or x.startswith('Restorandan çıkıyorlar'): g=1.2
             out.append(np.zeros(int(g*SR),np.float32)); t+=g
         f=min(int(0.01*SR),len(c)//2); c[:f]*=np.linspace(0,1,f); c[-f:]*=np.linspace(1,0,f)
-        out.append(c); tim.append([s,round(t,3),round(t+len(c)/SR,3),x]); t+=len(c)/SR
+        out.append(c); tim.append([s,round(t,3),round(t+len(c)/SR,3),degis(x)]); t+=len(c)/SR
         r=len(x)/(len(c)/SR)
         if r<8 or r>20: print('  hız?',n,i+1,s,round(r,1),x[:40])
     sig=np.concatenate(out)

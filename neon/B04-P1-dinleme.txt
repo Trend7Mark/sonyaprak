@@ -9,58 +9,58 @@
   DUYULAN: Benden babamı ikna etmemi mi istiyorsun?
   12.63-  15.85 | KENAN | -15.5 dBFS
   METİN : Senden sadece ikimizin geleceğini korumanı istiyorum.
-  DUYULAN: Senden sadece ikimizin geleceğini korumane istiyorum.
-  17.05-  23.37 | ANLATICI | -17.0 dBFS
-  METİN : İki saat önce. Kadıköy. Gün erken batmış, pencerelere sonbahar grisi inmiş.
-  DUYULAN: saat önce Kadıköy gün erken batmış, pencerelere son bahar gurisi inmiş.
-  23.97-  28.20 | ANLATICI | -15.800000190734863 dBFS
+  DUYULAN: Senden sadece ikimizin geleceğini korumanı istiyorum.
+  17.05-  22.93 | ANLATICI | -16.799999237060547 dBFS
+  METİN : İki saat önce. Kadıköy. Gün erken batmış, pencerelere sonbahar inmiş.
+  DUYULAN: saat önce Kadıköy gün erken batmış, pencerelere son bahar inmiş.
+  23.53-  27.77 | ANLATICI | -15.899999618530273 dBFS
   METİN : Lara siyah paltosunu koluna almış, koridorda ayakkabısını giyiyor.
-  DUYULAN: Lara siyah paltosunu koluna almış, koridorda ayakkabısını giyiyor.
-  28.80-  32.78 | NESRİN | -15.600000381469727 dBFS
+  DUYULAN: Lara siyah paltosunu koluna almış koridorda ayakkabısını giyiyor.
+  28.36-  32.34 | NESRİN | -15.699999809265137 dBFS
   METİN : Yine mi çıkıyorsun, Lara? Hava buz gibi, poyraz çıktı.
   DUYULAN: Yine mi çıkıyorsun Lara? Havuk buz gibi, poyraz çıktı.
-  33.13-  35.92 | LARA | -16.399999618530273 dBFS
+  32.69-  35.48 | LARA | -16.399999618530273 dBFS
   METİN : Bir arkadaşımla yemek yiyeceğim, anne. Geç kalmam.
   DUYULAN: Bir arkadaşımla yemek yiyeceğim anne. Geç kalmam.
-  36.27-  43.99 | NESRİN | -17.399999618530273 dBFS
+  35.83-  43.55 | NESRİN | -17.399999618530273 dBFS
   METİN : Saat ikide Defne'yi aradım, telefonu kapalıydı. Yarınki davetin peşindedir herhalde. Evde kimse kimseyi görmüyor artık.
   DUYULAN: Saat 2'de defneyi aradım. Telefonu kapalıydı. Yarınki davetin peşindedir herhalde. Evde kimse kimseyi görmüyor artık.
-  44.34-  47.12 | ALİ RIZA | -16.299999237060547 dBFS
+  43.90-  46.68 | ALİ RIZA | -16.399999618530273 dBFS
   METİN : Salı günü Dolap Sokağı'na neden geldin, Lara?
   DUYULAN: Salı günü dolap sokağına neden geldin Lara?
-  47.47-  49.34 | LARA | -15.5 dBFS
+  47.03-  48.90 | LARA | -15.600000381469727 dBFS
   METİN : Emre haber verdi dedim ya, baba.
   DUYULAN: Emre haber verdi dedim ya baba.
-  49.69-  52.06 | ALİ RIZA | -16.100000381469727 dBFS
+  49.25-  51.62 | ALİ RIZA | -16.100000381469727 dBFS
   METİN : Emre söylemedi. Yüzünden belliydi.
   DUYULAN: Emre söylemedi. Yüzünden belliydi.
-  52.41-  55.43 | LARA | -16.100000381469727 dBFS
+  51.98-  54.99 | LARA | -16.100000381469727 dBFS
   METİN : Ailenin evi konuşuluyor, baba. Ben bu evin çocuğu değil miyim?
   DUYULAN: Ailenin evi konuşuluyor baba. Ben bu evin çocuğu değil miyim? Öylesin.
-  55.78-  59.92 | ALİ RIZA | -16.899999618530273 dBFS
+  55.34-  59.48 | ALİ RIZA | -17.0 dBFS
   METİN : Öylesin. O yüzden o adamın önünde bana karşı çıkmana şaşırdım.
   DUYULAN: O yüzden o adamın önünde bana karşı çıkmana şaşırdım.
-  60.27-  67.16 | LARA | -17.700000762939453 dBFS
+  59.83-  66.72 | LARA | -17.700000762939453 dBFS
   METİN : Sana karşı çıkmadım. Çatısı akan, boş bir ev için altmış milyon teklif ettiler. Beş gün sonra o rakam da gidecek.
   DUYULAN: Sana karşı çıkmadım. Çatısı akan boş bir ev için 60 milyon teklif ettiler. Beş gün sonra o rakam da gidecek.
-  67.51-  70.76 | ALİ RIZA | -15.800000190734863 dBFS
+  67.07-  70.32 | ALİ RIZA | -15.899999618530273 dBFS
   METİN : Gitsin. Biz bugüne kadar o evin parasıyla yaşamadık.
   DUYULAN: Gitsin. Biz bugüne kadar o evin parasıyla yaşamadık.
-  71.11-  76.37 | LARA | -17.299999237060547 dBFS
+  70.67-  75.93 | LARA | -17.299999237060547 dBFS
   METİN : Yaşamadık, baba. Sadece idare ettik. Annem hâlâ mutfakta kuruş hesabı yapıyor.
   DUYULAN: Yaşamadık baba. Sadece idare ettik. Annem hala mutfakta kuruş hesabı yapıyor.
-  76.72-  78.00 | NESRİN | -16.200000762939453 dBFS
+  76.28-  77.56 | NESRİN | -16.200000762939453 dBFS
   METİN : Lara, yeter kızım.
   DUYULAN: Lara yeter kızım.
-  78.35-  80.75 | LARA | -18.5 dBFS
+  77.91-  80.31 | LARA | -18.600000381469727 dBFS
   METİN : Yalan mı, anne? Hepimiz yorulduk.
   DUYULAN: Yalan mı anne? Hepimiz yorulduk.
-  81.10-  83.23 | ALİ RIZA | -18.100000381469727 dBFS
+  80.66-  82.80 | ALİ RIZA | -18.0 dBFS
   METİN : İyi akşamlar kızım. Dikkatli ol.
   DUYULAN: İyi akşamlar kızım. Dikkatli ol.
-  83.83-  87.55 | ANLATICI | -16.200000762939453 dBFS
+  83.39-  87.11 | ANLATICI | -16.299999237060547 dBFS
   METİN : Lara kapıda bir an duruyor. Babasının omuzlarına bakıyor.
   DUYULAN: kapıda bir an duruyor. Babasının omuzlarına bakıyor.
-  88.15-  91.96 | ANLATICI | -17.899999618530273 dBFS
+  87.71-  91.52 | ANLATICI | -17.0 dBFS
   METİN : Yılan yüzüklü sağ elini paltosunun cebine saklayıp dışarı çıkıyor.
   DUYULAN: Yılan yüzüklü sağ elini paltosunun cebine saklayıp dışarı çıkıyor.

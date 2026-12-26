@@ -21,46 +21,46 @@
   DUYULAN: Aylardır karşında oturuyorum Lara. O kapıda yabancıymışsın gibi davranamadım.
   35.34-  38.81 | LARA | -15.800000190734863 dBFS
   METİN : Babam bugün sordu. Emre'nin çağırmadığını anlamış.
-  DUYULAN: Babam bugün sordu, Emre 'nin çağırmadığını anlamış.
+  DUYULAN: Babam bugün sordu. Emre 'nin çağırmadığını anlamış.
   39.16-  44.05 | KENAN | -16.600000381469727 dBFS
   METİN : Eski başmüfettiş. Gözünden bir şey kaçmaz. Ama benden şüphelenmiyor, değil mi?
   DUYULAN: Eski baş müfettiş. Gözünden bir şey kaçmaz. Ama benden şüphelenmiyor değil mi?
   44.40-  45.61 | LARA | -17.899999618530273 dBFS
   METİN : Şimdilik hayır.
   DUYULAN: Şimdilik hayır.
-  46.21-  53.36 | ANLATICI | -16.200000762939453 dBFS
-  METİN : Kenan masanın üstünden uzanıp Lara'nın elini tutuyor. Sağ elindeki kalın altın yüzük mum ışığında parlıyor.
-  DUYULAN: Kenan masanın üstünden uzanıp Lara 'nın elini tutuyor. Sahirindeki kalın altın yüzük mum ışığında parlıyor.
-  53.96-  56.90 | KENAN | -16.0 dBFS
+  46.21-  52.44 | ANLATICI | -16.200000762939453 dBFS
+  METİN : Kenan masanın üstünden uzanıp Lara'nın elini tutuyor. Kalın altın yüzük mum ışığında parlıyor.
+  DUYULAN: Kenan masanın üstünden uzanıp Lara 'nın elini tutuyor. Kalın altın yüzük mum ışığında parlıyor.
+  53.03-  55.97 | KENAN | -16.0 dBFS
   METİN : Dinle beni. Seninle oyun oynamıyorum. Babanla da.
   DUYULAN: Dinle beni. Seninle oyun oynamıyorum. Babanla da.
-  57.25-  59.60 | LARA | -16.5 dBFS
+  56.32-  58.67 | LARA | -16.5 dBFS
   METİN : O zaman neden bizim sokağa bu kadar takıldın?
   DUYULAN: O zaman neden bizim sokağa bu kadar takıldın?
-  59.95-  63.13 | KENAN | -15.899999618530273 dBFS
+  59.02-  62.20 | KENAN | -15.899999618530273 dBFS
   METİN : Seni tanımadan önce de o adayı topluyordum. Bunu biliyorsun.
   DUYULAN: Seni tanımadan önce de o adayı topluyordum. Bunu biliyorsun.
-  63.48-  69.59 | KENAN | -15.600000381469727 dBFS
+  62.55-  68.67 | KENAN | -15.600000381469727 dBFS
   METİN : Sizin parsel tek başına bir işe yaramaz. Komşularla birleşirse yarar. Birleşmezse proje daralır.
   DUYULAN: Sizin parsel tek başına bir işe yaramaz. Komşularla birleşirse yarar. Birleşmezse proje daralır.
-  69.94-  71.50 | LARA | -17.100000381469727 dBFS
+  69.02-  70.57 | LARA | -17.100000381469727 dBFS
   METİN : Altmış milyon o yüzden mi?
   DUYULAN: 60 milyon o yüzden mi?
-  71.85-  77.81 | KENAN | -16.0 dBFS
+  70.92-  76.88 | KENAN | -16.0 dBFS
   METİN : Piyasanın üstünde veriyorum. Şantiye beklemez. Hem o paranın yabancıya değil, ailene gitmesini isterim.
-  DUYULAN: Piyasanın üstünde veriyorum. Şantiye beklemez. Hem o paranın yabancıya değil, ailene gitmesini isterim.
-  78.16-  81.76 | LARA | -17.0 dBFS
+  DUYULAN: Piyasanın üstünde veriyorum. Şantiye beklemez. Hem o paranın yabancıya değil ailene gitmesini isterim.
+  77.23-  80.83 | LARA | -17.0 dBFS
   METİN : Babam paraya bakmıyor, Kenan. O ev dedelerinden kalmış.
   DUYULAN: Baban paraya bakmıyor Kenan. O ev dedelerinden kalmış.
-  82.11-  86.18 | KENAN | -16.200000762939453 dBFS
+  81.19-  85.26 | KENAN | -16.200000762939453 dBFS
   METİN : Babanın gururuna saygı duyuyorum. Ama gurur çürüyen duvarı tutmuyor.
   DUYULAN: Babanın gururuna saygı duyuyorum. Ama gurur çürüyen duvarı tutmuyor.
-  86.53-  95.38 | KENAN | -15.899999618530273 dBFS
+  85.61-  94.45 | KENAN | -15.899999618530273 dBFS
   METİN : Eski miras tapularında işler çabuk kilitlenir. İntikal, rıza, imza... Baban bugün masaya oturmazsa yarın belediye de gelir, mahkeme de.
-  DUYULAN: Eski miras tapularında işler çabuk kilitlenir. İntikal, rıza, imza. Babam bugün masaya oturmazsa yarın belediye de gelir mahkemede.
-  95.98- 100.19 | ANLATICI | -15.399999618530273 dBFS
+  DUYULAN: Eski miras tapularında işler çabuk kilitlenir. İntikal, rıza, imza. Babam bugün masaya oturmazsa yarım belediye de gelir mahkemede.
+  95.05-  99.26 | ANLATICI | -15.399999618530273 dBFS
   METİN : Camın dışından sarı bir çınar yaprağı rüzgârla karanlık suya düşüyor.
   DUYULAN: Camın dışından sarı bir çınar yaprağı rüzgarla karanlık suya düşüyor.
- 100.79- 105.04 | KENAN | -16.5 dBFS
+  99.86- 104.12 | KENAN | -16.600000381469727 dBFS
   METİN : Ben kötü adam değilim, Lara. Ama beş gün sonra aynı rakam olmayacak.
-  DUYULAN: Ben kötü adam değilim Lara. Ama beş gün sonra aynı rakam olmayacak.
+  DUYULAN: Ben kötü adam değilim Lara. Ama 5 gün sonra aynı rakam olmayacak.

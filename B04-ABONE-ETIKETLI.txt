@@ -18,7 +18,7 @@ PARÇA 1 · SAHNE 1–2 · Boğaz'da restoran (açılış: sondan bir an) + Kad�
 [KENAN] [calm] Baban beni dinlemiyor, Lara. Ama seni dinler.
 [LARA] [cold] Benden babamı ikna etmemi mi istiyorsun?
 [KENAN] [confident] Senden sadece ikimizin geleceğini korumanı istiyorum.
-[ANLATICI] [softly] [pause] İki saat önce. Kadıköy. Gün erken batmış, pencerelere sonbahar grisi inmiş.
+[ANLATICI] [softly] [pause] İki saat önce. Kadıköy. Gün erken batmış, pencerelere sonbahar inmiş.
 [ANLATICI] [softly] Lara siyah paltosunu koluna almış, koridorda ayakkabısını giyiyor.
 [NESRİN] [worried] Yine mi çıkıyorsun, Lara? Hava buz gibi, poyraz çıktı.
 [LARA] [calm] Bir arkadaşımla yemek yiyeceğim, anne. Geç kalmam.
@@ -51,7 +51,7 @@ PARÇA 2 · SAHNE 3 · Boğaz'da restoran (Mekân 07), Perşembe akşamı · 3 s
 [LARA] [nervous] Babam bugün sordu. Emre'nin çağırmadığını anlamış.
 [KENAN] [calm] Eski başmüfettiş. Gözünden bir şey kaçmaz. Ama benden şüphelenmiyor, değil mi?
 [LARA] [quietly] Şimdilik hayır.
-[ANLATICI] [softly] Kenan masanın üstünden uzanıp Lara'nın elini tutuyor. Sağ elindeki kalın altın yüzük mum ışığında parlıyor.
+[ANLATICI] [softly] Kenan masanın üstünden uzanıp Lara'nın elini tutuyor. Kalın altın yüzük mum ışığında parlıyor.
 [KENAN] [confident] Dinle beni. Seninle oyun oynamıyorum. Babanla da.
 [LARA] [suspicious] O zaman neden bizim sokağa bu kadar takıldın?
 [KENAN] [calm] Seni tanımadan önce de o adayı topluyordum. Bunu biliyorsun.
