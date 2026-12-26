@@ -27,6 +27,10 @@ for l in open('../B04-ABONE-ETIKETLI.txt'):
     m=re.match(r'\[([A-ZİĞÜŞÖÇ ]+)\] (.*)',l)
     if part and m: P[part].append((m[1],re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip()))
 cache={}
+# anlatıcının dört hatalı repliği yeniden kaydedildi (grisi, paltosunun, restoran, elindeki)
+ds=load('B04-P1/anlatici-duzeltme.mp3'); ds=np.clip(ds*(0.12/rms(ds)),-1,1); DUZ={}
+for bas,a,b in (('İki saat önce',0,6.4),('Yılan yüzüklü',6.88,10.8),('Boğaz kıyısında sessiz',11.12,18.4),('Kenan masanın',18.88,26.08)):
+    A,B=quiet(ds,a-0.4,a+0.03) if a else 0.0,min(len(ds)/SR,b+0.25); A,B=tight(ds,A,B); DUZ[bas]=artik(ds[int(A*SR):int(B*SR)])
 for n,L in P.items():
     d=f'B04-P{n}'; tab={}
     for spk in dict.fromkeys(s for s,_ in L):
@@ -48,7 +52,7 @@ for n,L in P.items():
     json.dump(tab,open(d+'/tablo.json','w'),ensure_ascii=False)
     out=[];tim=[];t=0
     for i,(s,x) in enumerate(L):
-        c=cache[(s,x)].copy()
+        c=next((v for k,v in DUZ.items() if s=='ANLATICI' and x.startswith(k)),cache[(s,x)]).copy()
         if out:
             g=0.6 if 'ANLATICI' in (s,L[i-1][0]) else 0.35
             if x.startswith('İki saat önce') or x.startswith('Restorandan çıkıyorlar'): g=1.2

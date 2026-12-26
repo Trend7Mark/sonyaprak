@@ -1,66 +1,66 @@
    0.00-   4.60 | ANLATICI | -16.600000381469727 dBFS
   METİN : Masa sessiz. Mum alevi penceredeki karanlık yansımada titriyor.
   DUYULAN: Masa sessiz. Mumalevi penceredeki karanlık yansımada titriyor.
-   5.20-   9.89 | LARA | -16.100000381469727 dBFS
+   5.20-   9.89 | LARA | -16.600000381469727 dBFS
   METİN : Dürüst ol, Kenan. Bu akşam beni görmek için mi geldin, babamın imzası için mi?
   DUYULAN: Dürüst ol Kenan. Bu akşam beni görmek için mi geldin, babamın imzası için mi?
-  10.24-  14.47 | KENAN | -16.799999237060547 dBFS
+  10.24-  14.47 | KENAN | -16.600000381469727 dBFS
   METİN : İkisini ayırmıyorum. Seninle köşe bucak saklanmak istemiyorum, Lara.
   DUYULAN: İkisine ayırmıyorum. Seninle köşe bucak saklanmak istemiyorum Lara.
-  14.82-  19.77 | KENAN | -19.0 dBFS
+  14.82-  19.77 | KENAN | -18.100000381469727 dBFS
   METİN : Baban bu işi bitirsin. Ailen rahatlasın. Sonra karşısına çıkıp elini tutayım.
   DUYULAN: Babam bu işi bitirsin, ailen rahatlasın. Sonra karşısına çıkıp elini tutayım.
-  20.12-  23.48 | LARA | -15.300000190734863 dBFS
+  20.12-  23.48 | LARA | -15.699999809265137 dBFS
   METİN : Babam seni kapıda görünce elimi tutmana izin verir mi sanıyorsun?
   DUYULAN: Babam seni kapıda görünce elimi tutmana izin verir mi sanıyorsun?
-  23.83-  30.84 | KENAN | -15.199999809265137 dBFS
+  23.83-  30.84 | KENAN | -15.800000190734863 dBFS
   METİN : Rızasıyla anlaşırsa kavga büyümeden biter. Salı günü Emre bile nefes alamıyordu. Hepinizin bu paraya ihtiyacı var.
   DUYULAN: Rızası ile anlaşırsa kavga büyümeden biter. Salı günü Emre bile nefes alamıyordu. Hepinizin bu paraya ihtiyacı var.
-  31.19-  37.27 | LARA | -20.0 dBFS
+  31.19-  37.27 | LARA | -17.600000381469727 dBFS
   METİN : Emre'nin derdi ne bilmiyorum. Ama annem yorgun. Ben de dar hesaplarla tüketmek istemiyorum ömrümü.
   DUYULAN: Emre 'nin derdine bilmiyorum. Ama annem yorgun. Ben de dar hesaplarla tüketmek istemiyorum ömrümü.
-  37.62-  38.73 | KENAN | -15.5 dBFS
+  37.62-  38.73 | KENAN | -15.899999618530273 dBFS
   METİN : O hâlde yardım et.
   DUYULAN: O halde yardım et.
-  39.08-  42.23 | KENAN | -18.5 dBFS
+  39.08-  42.23 | KENAN | -17.100000381469727 dBFS
   METİN : Baban beni dinlemiyor, Lara. Ama seni dinler.
   DUYULAN: Baban beni dinlemiyor Lara. Ama seni dinler.
-  42.58-  44.92 | LARA | -15.800000190734863 dBFS
+  42.58-  44.92 | LARA | -15.899999618530273 dBFS
   METİN : Benden babamı ikna etmemi mi istiyorsun?
   DUYULAN: Benden babamı ikna etmemi mi istiyorsun?
-  45.27-  48.49 | KENAN | -14.699999809265137 dBFS
+  45.27-  48.49 | KENAN | -15.399999618530273 dBFS
   METİN : Senden sadece ikimizin geleceğini korumanı istiyorum.
   DUYULAN: Senden sadece ikimizin geleceğini korumanı istiyorum.
-  49.09-  53.80 | ANLATICI | -17.299999237060547 dBFS
+  49.09-  53.80 | ANLATICI | -16.700000762939453 dBFS
   METİN : Lara kadehini masaya bırakıyor. Kırmızı ojeli parmakları örtüye değiyor.
   DUYULAN: Lara kadehini masaya bırakıyor. Kırmızı ojeli parmakları örtüye değiyor.
-  54.40-  55.06 | LARA | -26.5 dBFS
+  54.40-  55.06 | LARA | -20.600000381469727 dBFS
   METİN : Beş gün.
   DUYULAN: Beş gün.
-  55.41-  58.71 | KENAN | -17.600000381469727 dBFS
+  55.41-  58.71 | KENAN | -17.399999618530273 dBFS
   METİN : Salı akşamına kadar. O kapıyı açacak tek kişi baban.
   DUYULAN: Salı akşamına kadar. O kapıyı açacak tek kişi baban.
   59.06-  63.96 | LARA | -17.799999237060547 dBFS
   METİN : Bir şartla. Bu iş bitene kadar kimse bizi bilmeyecek. Ne babam, ne Emre.
-  DUYULAN: Bir şartla. Bu iş bitene kadar kimse bizi bilmeyecek. Ne babam ne Emre.
-  64.31-  65.47 | KENAN | -22.299999237060547 dBFS
+  DUYULAN: şartla. Bu iş bitene kadar kimse bizi bilmeyecek. Ne babam ne Emre.
+  64.31-  65.47 | KENAN | -19.899999618530273 dBFS
   METİN : Söz.
   DUYULAN: Söz.
-  66.67-  70.96 | ANLATICI | -16.799999237060547 dBFS
+  66.67-  70.96 | ANLATICI | -16.299999237060547 dBFS
   METİN : Restorandan çıkıyorlar. Rıhtımda kasım poyrazı yüzlerine vuruyor.
   DUYULAN: Restorandan çıkıyorlar. Rıhtında kasım poyrazı yüzlerine vuruyor.
-  71.56-  77.47 | ANLATICI | -16.299999237060547 dBFS
+  71.56-  77.47 | ANLATICI | -16.0 dBFS
   METİN : Kenan dışarı çıkınca iki adım geri çekiliyor. Kıyı lambalarının altında yine iki yabancılar.
   DUYULAN: Kenan dışarı çıkınca iki adım geri çekiliyor. Kıyilambalarının altında yine iki yabancılar.
-  78.07-  79.88 | KENAN | -15.600000381469727 dBFS
+  78.07-  79.88 | KENAN | -15.699999809265137 dBFS
   METİN : Yarın akşam konuşur musun onunla?
   DUYULAN: Yarın akşam konuşur musun onunla?
-  80.23-  80.92 | LARA | -26.600000381469727 dBFS
+  80.23-  80.92 | LARA | -19.0 dBFS
   METİN : Deneyeceğim.
   DUYULAN: Deneyeceğim.
   81.53-  86.95 | ANLATICI | -15.5 dBFS
   METİN : Kenan arabasına yürürken rüzgâr sarı bir çınar yaprağını Lara'nın ayak ucuna bırakıyor.
   DUYULAN: Kenan arabasına yürürken rüzgar sarı biçınar yaprağını Lara 'nın ayak ucuna bırakıyor.
-  87.55-  97.07 | ANLATICI | -17.0 dBFS
+  87.55-  97.07 | ANLATICI | -16.5 dBFS
   METİN : Lara karanlık suya bakıyor. Bir yanda babasının yüz yıllık evi, bir yanda yeni bir hayat. Lara, babasını bir adam için satacak mı?
-  DUYULAN: karanlık suya bakıyor. Bir anda babasının yüz yıllık evi. Bir anda yeni bir hayat. Lara babasını bir adam için satacak mı?
+  DUYULAN: Lara karanlık suya bakıyor. Bir anda babasının yüz yıllık evi. Bir anda yeni bir hayat. Lara babasını bir adam için satacak mı?
