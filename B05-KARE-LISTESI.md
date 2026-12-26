@@ -53,11 +53,10 @@ Sararmış kalın karton. Ortada oturan sakallı baba, arkasında anne, bir oğu
 | B5-26 🟤 | 4 | Makas masaya bırakılmış; yaşlı el fotoğraftaki iki elin yanında duruyor |
 | B5-27 | 5–7 | Ada yakın: mektubu lambaya tutuyor (kâğıdın arkası bize dönük) |
 | B5-28 | 8 | Ada diz çökmüş, kutuyu yatağının altına itiyor |
-| B5-29 | 9, 11, 13 | Ada salonda, ayakta: çekingen ama kararlı |
-| B5-30 | 10, 12, 14, 16 | Ali Rıza koltukta başını kaldırmış, tedirgin |
-| B5-31 | 15, 20 | Zeynep elinde çay bardağıyla Ada'yı süzüyor |
+| B5-29 | 9, 11, 17 | Ada salonda, ayakta: çekingen ama kararlı |
+| B5-30 | 10, 12, 14 | Ali Rıza koltukta başını kaldırmış, tedirgin |
+| B5-31 | 13, 15–16, 20–21 | Zeynep elinde çay bardağıyla Ada'yı süzüyor |
 | B5-32 | 18–19 | Ali Rıza cep saatine bakıyor; arkada donup kalmış Ada |
 | B5-33 🍂 | 22 | Ada arkadan, odasının penceresinde; dışarıda tek sarı yaprak düşüyor |
 | B5-34 | 23–24 | Final: Ada fotoğrafı lambaya tutuyor, kesik boşluktan ışık sızıyor; sonra B5-02'ye yakınlaşma |
 
-Not: P3 17 ve 21. repliklerde B5-29 yakınlaştırılmış kırpımla kullanılır (Ada yakın).
