@@ -55,6 +55,9 @@
 - **Ada'nın fotoğraf makinesi:** Her perdede en az bir kez çeker; B16 ve B20'de karşılığı gelir.
 - **Dökülen yaprak:** Her bölümde en az bir karede.
 
+- **Ali Rıza'nın saati = yalan (B1, B5):** B5'te "Görmedim" derken saatine bakar; Ada, babasının kesik fotoğraftaki kızı bildiğini anlar. **B8'de karşılığı verilmeli:** Ali Rıza bunu neden sakladı? (kullanıcı onayı, 26 Ara 2026)
+- **Mektubun ilk satırı (B5):** "Kızımı fotoğraftan ben kestim. Kendi elimle." Ada kutuyu yatağının altında saklıyor; Zeynep ondan şüpheleniyor.
+
 ## İlk 3 bölüm (pilot) için gerekenler
 
 | Tür | Gerekenler | Durum |

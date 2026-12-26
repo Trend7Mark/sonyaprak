@@ -15,3 +15,10 @@
 | **Zeynep** 37 (sakin, yorgun) | Tomris (hafif derin, sakin) · `bqaNYmxFgK1TN7CL95PZ` | Buket – Calm · `FDs1ZX5J4e4f2c2erxtW` | Nazlı (sıcak) · `o9DOmAyPjfFu8AfoFAnM` | |
 | **Defne** 30 (neşeli fenomen) | Gökçe Deniz (enerjik) · `oPC5I9GKjMReiaM29gjY` | Elif Özder · `i50A6Mcx7A7vVwCVZVeZ` | Gülsu Çağıran · `bGmbiluBMaeupKCFxoOk` | |
 | **Ada** 14 | Betül Tuna (çocuk içeriğe uygun) · `6GYyziau4Hk8qdg7od5c` | Gözde Arıkan (genç kız, yumuşak) · `aEJD8mYP0nuof1XHShVY` | Beyda (genç kız) · `dOQlT8TikdF47jfPQXpe` | Kütüphanede Türkçe çocuk sesi yok; repliğiyle denemek şart |
+
+## Ali Rıza Bey (geçmiş, yalnız mektup) · B05 · 26 Ara 2026
+| Aday | Kimlik | Not |
+|---|---|---|
+| Dede Hasan | `V6jwrhELTameIoMZ1qOx` | Yaşlı, masal anlatan dede; sıcak, yavaş (öneri) |
+| Nihat – The Timeless Voice | `MuOq11XzQTthwLhmGZ2V` | Derin bariton; anlatıcıya yakın düşebilir |
+| Ergun Kalbak | `0DihkedLJYKoWg7H1u4d` | 60 yaş, derin; tanıtımında "haber" geçiyor |
