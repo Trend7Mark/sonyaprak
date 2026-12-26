@@ -1,0 +1,66 @@
+   0.00-   5.84 | ANLATICI | -17.200000762939453 dBFS
+  METİN : Boğaz kıyısında mum ışığı. Karanlık suyun üstünde kasım akşamının soğuk parıltısı.
+  DUYULAN: Boğaz kıyısından mum ışığı, karanlık suyun üstünde kasım akşamanın soğuk parıltısı.
+   6.44-   9.58 | KENAN | -17.299999237060547 dBFS
+  METİN : Baban beni dinlemiyor, Lara. Ama seni dinler.
+  DUYULAN: Baban beni dinlemiyor Lara. Ama seni dinler.
+   9.93-  12.28 | LARA | -15.100000381469727 dBFS
+  METİN : Benden babamı ikna etmemi mi istiyorsun?
+  DUYULAN: Benden babamı ikna etmemi mi istiyorsun?
+  12.63-  15.85 | KENAN | -14.300000190734863 dBFS
+  METİN : Senden sadece ikimizin geleceğini korumanı istiyorum.
+  DUYULAN: Senden sadece ikimizin geleceğini korumana istiyorum.
+  17.05-  23.00 | ANLATICI | -17.100000381469727 dBFS
+  METİN : İki saat önce. Kadıköy. Gün erken batmış, pencerelere sonbahar grisi inmiş.
+  DUYULAN: saat önce Kadıköy gün erken batmış, pencerelere son bahar gürüysi inmiş.
+  23.60-  27.84 | ANLATICI | -15.600000381469727 dBFS
+  METİN : Lara siyah paltosunu koluna almış, koridorda ayakkabısını giyiyor.
+  DUYULAN: Lara siyah paltosunu koluna almış, koridorda ayakkabısını giyiyor.
+  28.44-  32.41 | NESRİN | -14.899999618530273 dBFS
+  METİN : Yine mi çıkıyorsun, Lara? Hava buz gibi, poyraz çıktı.
+  DUYULAN: Yine mi çıkıyorsun Lara? Hava buz gibi, poyraz çıktı.
+  32.76-  35.55 | LARA | -17.799999237060547 dBFS
+  METİN : Bir arkadaşımla yemek yiyeceğim, anne. Geç kalmam.
+  DUYULAN: Bir arkadaşımla yemek yiyeceğim anne, geç kalmam.
+  35.90-  43.62 | NESRİN | -18.0 dBFS
+  METİN : Saat ikide Defne'yi aradım, telefonu kapalıydı. Yarınki davetin peşindedir herhalde. Evde kimse kimseyi görmüyor artık.
+  DUYULAN: Saat 2'de defneyi aradım, telefonu kapalıydı. Yarınki davetin peşindedir herhalde. Evde kimse kimseyi görmüyor artık.
+  43.97-  46.75 | ALİ RIZA | -18.5 dBFS
+  METİN : Salı günü Dolap Sokağı'na neden geldin, Lara?
+  DUYULAN: Salı günü dolap sokağına neden geldin Lara?
+  47.10-  48.97 | LARA | -14.699999809265137 dBFS
+  METİN : Emre haber verdi dedim ya, baba.
+  DUYULAN: Emre haber verdi, dedim ya baba.
+  49.32-  51.70 | ALİ RIZA | -15.300000190734863 dBFS
+  METİN : Emre söylemedi. Yüzünden belliydi.
+  DUYULAN: Emre söylemedi, yüzünden belliydi.
+  52.05-  55.06 | LARA | -15.600000381469727 dBFS
+  METİN : Ailenin evi konuşuluyor, baba. Ben bu evin çocuğu değil miyim?
+  DUYULAN: Ailenin evi konuşuluyor baba, ben bu evin çocuğu değil miyim? Öylesin.
+  55.41-  59.55 | ALİ RIZA | -18.600000381469727 dBFS
+  METİN : Öylesin. O yüzden o adamın önünde bana karşı çıkmana şaşırdım.
+  DUYULAN: O yüzden o adamın önünde bana karşı çıkmana şaşırdım.
+  59.90-  66.79 | LARA | -17.700000762939453 dBFS
+  METİN : Sana karşı çıkmadım. Çatısı akan, boş bir ev için altmış milyon teklif ettiler. Beş gün sonra o rakam da gidecek.
+  DUYULAN: Sana karşı çıkmadım. Çatısı akan boş bir ev için 60 milyon teklif ettiler. Beş gün sonra o rakam da gidecek.
+  67.14-  70.39 | ALİ RIZA | -14.800000190734863 dBFS
+  METİN : Gitsin. Biz bugüne kadar o evin parasıyla yaşamadık.
+  DUYULAN: Gitsin, biz bugüne kadar o evin parasıyla yaşamadık.
+  70.74-  76.00 | LARA | -17.700000762939453 dBFS
+  METİN : Yaşamadık, baba. Sadece idare ettik. Annem hâlâ mutfakta kuruş hesabı yapıyor.
+  DUYULAN: Yaşamadık baba, sadece idare ettik. Annem hala mutfakta kuruş hesabı yapıyor.
+  76.35-  77.63 | NESRİN | -15.800000190734863 dBFS
+  METİN : Lara, yeter kızım.
+  DUYULAN: Lara, yeter kızım.
+  77.98-  80.38 | LARA | -22.0 dBFS
+  METİN : Yalan mı, anne? Hepimiz yorulduk.
+  DUYULAN: Yalan mı anne? Hepimiz yorulduk.
+  80.73-  82.87 | ALİ RIZA | -19.399999618530273 dBFS
+  METİN : İyi akşamlar kızım. Dikkatli ol.
+  DUYULAN: İyi akşamlar kızım, dikkatli ol.
+  83.47-  87.18 | ANLATICI | -16.700000762939453 dBFS
+  METİN : Lara kapıda bir an duruyor. Babasının omuzlarına bakıyor.
+  DUYULAN: kapıda bir an duruyor, babasının omuzlarına bakıyor.
+  87.78-  91.87 | ANLATICI | -16.200000762939453 dBFS
+  METİN : Yılan yüzüklü sağ elini paltosunun cebine saklayıp dışarı çıkıyor.
+  DUYULAN: Yılan yüzüklü sahilini Paltosu 'nun cebine saklayıp dışarı çıkıyor.
