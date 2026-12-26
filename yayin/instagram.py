@@ -91,7 +91,7 @@ def yayinla(kod, c):
     p = paket(kod); m = ok(curl("-X", "POST", f"{API}/{hesap()}/media_publish", "--form-string", "creation_id=" + c, limit=120))["id"]
     k[kod] = m; json.dump(k, open(KAYIT, "w"), indent=1)   # önce kaydet: ikinci kez paylaşılmasın
     print("yorum:", curl("-X", "POST", f"{API}/{m}/comments", "--form-string", "message=" + p["yorum"]))
-    print("paylaşıldı:", curl(f"{API}/{m}?fields=permalink").get("permalink"))
+    l = curl(f"{API}/{m}?fields=permalink").get("permalink"); k[kod] = l or m; json.dump(k, open(KAYIT, "w"), indent=1); print("paylaşıldı:", l)
 
 
 def sayilar(n=12):

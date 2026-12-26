@@ -34,7 +34,9 @@ for k in SIRA:
         a, b, ad, tx = r[1] + .8 + int(np.argmin(e)) * .02 + .05, r[2], r[0], r[3].split('. ', 1)[1]
     c = dilim(a - .02, b + .04); q = int(.015 * SR); c[:q] *= np.linspace(0, 1, q); c[-q:] *= np.linspace(1, 0, q)
     par += [c, sus(.45)]; yeni.append([ad, t + .02, t + .02 + b - a, tx, k]); t += len(c) / SR + .45
-son = max(SIRA); ks = RZ[son][1] - .5 if son else 0; kay = t - ks - (0 if N_ != '1' else -.4)
+son = max(SIRA); ks = max(RZ[son][1] - .5, RZ[son - 1][2] + .08 if son else 0) if son else 0   # önceki repliğin sonu sızmasın
+if N_ == '2': par.append(sus(.45)); t += .45   # kancadan sonra nefes
+ks = ks; kay = t - ks - (0 if N_ != '1' else -.4)
 if N_ == '1': par.append(sus(.4))
 par.append(dilim(ks, len(voice) / SR)); voice = np.concatenate(par)
 RZ = yeni + [[r[0], r[1] + kay, r[2] + kay, r[3], r[4]] for r in RZ[son:]]
@@ -97,7 +99,7 @@ def bas(r, m=None):
 PL = {'1': [(2, '02', 'in'), (3, '03', 'left'), (4, '02', 'in'), (1, '01', 'out', (.2, .13, .66)), (5, '04', 'down'), (6, '05', 'down'), (7, '06', 'in'),
             (8, '05', 'right'), (9, '06', 'in'), (9, '05', 'out', None, 'Evde kimse'), (10, '07', 'in'), (11, '08', 'in'), (14, '07', 'right'), (15, '08', 'in'),
             (16, '07', 'in'), (17, '09', 'left'), (17, '24', 'in', None, 'Annem'), (18, '06', 'in'), (19, '09', 'out'), (20, '07', 'in'), (21, '08', 'in'), (22, '10', 'down')],
-      '2': [(0, '13', 'in'), (1, '14', 'right'), (1, '11', 'down', None, 'Dışarıda'), (2, '12', 'derin'), (4, '13', 'in'), (5, '14', 'right'), (6, '13', 'left'),
+      '2': [(0, '13', 'in'), (1, '11', 'derin'), (2, '12', 'derin'), (4, '13', 'in'), (5, '14', 'right'), (6, '13', 'left'),
             (7, '14', 'in'), (8, '13', 'in'), (9, '14', 'in'), (10, '15', 'down'), (11, '16', 'in'), (13, '15', 'out'), (14, '17', 'derin'), (16, '19', 'in'),
             (17, '18', 'in'), (18, '19', 'down'), (19, '18', 'left'), (20, '17', 'in'), (20, '18', 'in', None, 'Baban bugün'), (21, '20', 'down'), (22, '18', 'in'), (22, '19', 'in', None, 'Ama beş')],
       '3': [(2, '21', 'in'), (1, '23', 'in'), (3, '22', 'in'), (4, '21', 'in', None, 'Sonra'), (5, '23', 'out'), (6, '22', 'in'), (6, '21', 'down', None, 'Hepinizin'),
@@ -179,7 +181,7 @@ for k, (a, b, im) in enumerate(shots):
     d = b - a + (xf(k) if k + 1 < len(shots) else 0)
     n = int(round(d * FPS))
     e = f"(on/{n})"; cx, cy = "'iw/2-(iw/zoom/2)'", "'ih/2-(ih/zoom/2)'"
-    z, x, y = {'derin': (f"'1+0.38*{e}'", cx, f"'(ih-ih/zoom)*{ {'B4-12': .22, 'B4-17': .62, 'B4-28': .7}.get(im, .5) }'"),
+    z, x, y = {'derin': (f"'1+0.38*{e}'", cx, f"'(ih-ih/zoom)*{ {'B4-11': .55, 'B4-12': .22, 'B4-17': .62, 'B4-28': .7}.get(im, .5) }'"),
                'in': (f"'1+0.09*{e}'", cx, cy), 'out': (f"'1.09-0.09*{e}'", cx, cy),
                'right': ("'1.07'", f"'(iw-iw/zoom)*{e}'", cy), 'left': ("'1.07'", f"'(iw-iw/zoom)*(1-{e})'", cy),
                'down': ("'1.07'", cx, f"'(ih-ih/zoom)*{e}'"), 'up': ("'1.07'", cx, f"'(ih-ih/zoom)*(1-{e})'")}[HAR[k]]
