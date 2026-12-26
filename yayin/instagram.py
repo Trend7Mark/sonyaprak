@@ -6,6 +6,9 @@
     python3 yayin/instagram.py durum   <kap>
     python3 yayin/instagram.py yayinla B04-P1 <kap> PAYLAŞIR + ilk yorumu yazar: yalnızca kullanıcı onayından sonra
     python3 yayin/instagram.py sayilar [n]          son n paylaşımın sayıları
+    python3 yayin/instagram.py yorumlar             yanıtlanmamış izleyici yorumlarını listeler (yalnızca okur)
+    python3 yayin/instagram.py yanitla <yorum> "metin"   tek yoruma yanıt yazar; zaten yanıtlanmışsa yazmaz
+    Yanıt kuralları: yayin/YORUM-KURALLARI.md
 
 Hesap adı yayin/instagram-hesap.txt dosyasından okunur. Anahtar burada tutulmaz; ortamın ağ sırları ekler.
 Video ve kapak, herkese açık GitHub deposundan çekilir: önce commit + push gerekir (depo özel olursa çalışmaz).
@@ -100,7 +103,28 @@ def sayilar(n=12):
         print(m["timestamp"][:16], v, "beğeni", m.get("like_count"), "yorum", m.get("comments_count"), "|", (m.get("caption") or "").split("\n")[0][:60], m["permalink"])
 
 
+def yorumlar(n=50):
+    """Son 25 paylaşımda hesabın henüz yanıtlamadığı yorumlar."""
+    u = hesap(); biz = open(Y + "/instagram-hesap.txt").read().strip().lstrip("@").lower(); out = []
+    alan = f"permalink,caption,comments.limit({n}){{id,text,username,timestamp,hidden,replies{{username,text}}}}"
+    for m in ok(curl("-G", f"{API}/{u}/media", "--data-urlencode", "fields=" + alan, "--data-urlencode", "limit=25"))["data"]:
+        for c in m.get("comments", {}).get("data", []):
+            if (c.get("username") or "").lower() == biz or c.get("hidden"): continue
+            if any((r.get("username") or "").lower() == biz for r in c.get("replies", {}).get("data", [])): continue
+            out.append({"id": c["id"], "kim": c.get("username"), "ne_zaman": c["timestamp"][:16], "yorum": c["text"], "paylasim": m["permalink"], "aciklama": (m.get("caption") or "")[:80]})
+    return out
+
+
+def yanitla(cid, metin):
+    metin = metin.strip()
+    if not metin or len(metin) > 300: sys.exit("yanıt boş ya da çok uzun")
+    if datetime.date.today() < datetime.date(2027, 1, 1) and re.search(YASAK, metin.lower()): sys.exit("yanıtta yasaklı ad var")
+    if cid not in [c["id"] for c in yorumlar()]: sys.exit("bu yorum bekleyenler arasında yok (yanıtlanmış ya da bizim değil)")
+    print("yanıtlandı:", ok(curl("-X", "POST", f"{API}/{cid}/replies", "--data-urlencode", "message=" + metin)))
+
+
 if __name__ == "__main__":
-    isler = dict(hesap=lambda: print("bağlı:", hesap()), onizle=onizle, yukle=yukle, durum=lambda c: print(durum(c)), yayinla=yayinla, sayilar=sayilar)
+    isler = dict(hesap=lambda: print("bağlı:", hesap()), onizle=onizle, yukle=yukle, durum=lambda c: print(durum(c)), yayinla=yayinla, sayilar=sayilar,
+                 yorumlar=lambda: print(json.dumps(yorumlar(), ensure_ascii=False, indent=1)), yanitla=yanitla)
     if len(sys.argv) < 2 or sys.argv[1] not in isler: sys.exit(__doc__)
     isler[sys.argv[1]](*sys.argv[2:])
