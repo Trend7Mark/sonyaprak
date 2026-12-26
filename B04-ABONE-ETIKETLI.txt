@@ -1,4 +1,4 @@
-SON YAPRAK · 4. BÖLÜM · "BOĞAZ" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v1 (Neon, onay bekliyor)
+SON YAPRAK · 4. BÖLÜM · "BOĞAZ" · ABONE VERSİYONU · ETİKETLİ METİN · v2 (ONAYLANDI, 26 Aralık 2026)
 ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
 Zaman: 3. bölümün ertesi günü (Perşembe 17.45 Kadıköy dairesi → 18.45–20.00 Boğaz'da restoran ve kıyı). Yeni gün = yeni kıyafet (ALI-03, NES-03, LAR-02, KEN-02).
 Açılış kalıbı: S (sondan bir an). Son soru: Lara, babasını bir adam için satacak mı?
@@ -35,7 +35,7 @@ PARÇA 1 · SAHNE 1–2 · Boğaz'da restoran (açılış: sondan bir an) + Kad�
 [LARA] [quietly] Yalan mı, anne? Hepimiz yorulduk.
 [ALİ RIZA] [tired] İyi akşamlar kızım. Dikkatli ol.
 [ANLATICI] [softly] Lara kapıda bir an duruyor. Babasının omuzlarına bakıyor.
-[ANLATICI] [softly] Sağ elindeki ince yılan yüzüğü paltonun cebine saklayıp dışarı çıkıyor.
+[ANLATICI] [softly] Yılan yüzüklü sağ elini paltosunun cebine saklayıp dışarı çıkıyor.
 
 ====================================================================
 PARÇA 2 · SAHNE 3 · Boğaz'da restoran (Mekân 07), Perşembe akşamı · 3 ses (ANLATICI, LARA, KENAN)
@@ -55,7 +55,7 @@ PARÇA 2 · SAHNE 3 · Boğaz'da restoran (Mekân 07), Perşembe akşamı · 3 s
 [KENAN] [confident] Dinle beni. Seninle oyun oynamıyorum. Babanla da.
 [LARA] [suspicious] O zaman neden bizim sokağa bu kadar takıldın?
 [KENAN] [calm] Seni tanımadan önce de o adayı topluyordum. Bunu biliyorsun.
-[KENAN] [calm] Üsküdar'da o küçük parsel tek başına etmez. Komşu parsellerle tevhit, yani birleştirme lazım. Yoksa proje daralır.
+[KENAN] [calm] Sizin parsel tek başına bir işe yaramaz. Komşularla birleşirse yarar. Birleşmezse proje daralır.
 [LARA] [quietly] Altmış milyon o yüzden mi?
 [KENAN] [confident] Piyasanın üstünde veriyorum. Şantiye beklemez. Hem o paranın yabancıya değil, ailene gitmesini isterim.
 [LARA] [bitter] Babam paraya bakmıyor, Kenan. O ev dedelerinden kalmış.
@@ -81,7 +81,7 @@ PARÇA 3 · SAHNE 4–5 · Boğaz'da restoran ve kıyı çıkışı, Perşembe g
 [KENAN] [confident] Senden sadece ikimizin geleceğini korumanı istiyorum.
 [ANLATICI] [softly] Lara kadehini masaya bırakıyor. Kırmızı ojeli parmakları örtüye değiyor.
 [LARA] [quietly] Beş gün.
-[KENAN] [calm] Salı akşamına kadar. Miras kalan eski tapuda satış için herkesin rızası ve imzası gerekir. O kapıyı açacak tek kişi baban.
+[KENAN] [calm] Salı akşamına kadar. O kapıyı açacak tek kişi baban.
 [LARA] [firm] Bir şartla. Bu iş bitene kadar kimse bizi bilmeyecek. Ne babam, ne Emre.
 [KENAN] [chuckles] Söz.
 [ANLATICI] [softly] Restorandan çıkıyorlar. Rıhtımda kasım poyrazı yüzlerine vuruyor.
