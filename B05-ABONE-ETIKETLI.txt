@@ -1,0 +1,96 @@
+SON YAPRAK · 5. BÖLÜM · "FOTOĞRAF" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v2 (Neon yazdı, Claude düzeltti; onay bekliyor)
+ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
+Zaman: 4. bölümün ertesi günü (Cuma 16.45 Dolap Sokağı'ndaki boş ev → 17.45–18.30 Kadıköy dairesi + 1920'lerin sonu sepya geçmiş). Yeni gün = yeni kıyafet (ADA-02, ALI-04, NES-04, LAR-03, ZEY-02; geçmiş: ALI-1925).
+Açılış kalıbı: B (bilinen gerçek + sürpriz; her parça karakter repliğiyle açılır). Son soru: Fotoğraftan kesilen kız kim?
+
+SESLER · 5. BÖLÜM
+ANLATICI      Tarkan – Deep, Expressive and Cinematic    [softly]
+ADA           Betül Tuna                                 [quietly]
+ZEYNEP        Tomris                                     [calm]
+ALİ RIZA      Seyfullah Kartal – Deep and Muffled        [quietly]
+NESRİN        Mimoza                                     [worried]     (kısa)
+LARA          Ece – Soft and Soulful                     [cold]        (kısa, Parça 1)
+ALİ RIZA BEY  — SEÇİLECEK (3 aday → deneme → onay)       [tired]       (yalnız Parça 3, mektup)
+
+====================================================================
+PARÇA 1 · SAHNE 1–2 · Dolap Sokağı (16.45) + Kadıköy dairesi, Cuma akşamüstü (17.45) · 6 ses (ADA, ANLATICI, NESRİN, ALİ RIZA, LARA, ZEYNEP)
+====================================================================
+
+[ADA] [whispers] Birini makasla kesmişler. Sadece elleri kalmış.
+[ANLATICI] [softly] Cuma, okul çıkışı. Dolap Sokağı. Ada vestiyerdeki yedek anahtarla girmiş, gömme dolapta bir kutu bulmuş.
+[ADA] [quietly] Herkes yerinde duruyor. Bir tek onu çıkarmışlar.
+[ADA] [whispers] Elleri hâlâ babasının dizine sarılı.
+[ANLATICI] [softly] Film makinesini kaldırıp bir kare çekiyor. Yangın duvarının dibine sarı bir yaprak düşüyor.
+[ADA] [surprised] Mektuplar da var. Altındaki imza... Ali Rıza. [pause] Babamın adı.
+[ANLATICI] [softly] Hava kararmadan kutuyu çantasına koyup kapıyı kilitliyor. Kadıköy'de gün batmış.
+[NESRİN] [tired] Defne aradı. Bu akşamki davet ertelenmiş. Emre'yle yemeğe de gelmiyorlar.
+[ALİ RIZA] [quietly] Hayırlısı, Nesrin. Bir akşam da sessiz otururuz.
+[LARA] [calm] Baba, yalnız konuşabilir miyiz? Salı akşamına sadece dört gün kaldı.
+[ALİ RIZA] [firm] Dün akşam da konuştuk, Lara. O ev satılmayacak, cevabım değişmedi.
+[LARA] [hurt] Bir kere de dinlemeden kesmesen... Altmış milyon az para değil...
+[ANLATICI] [softly] Zil çalıyor. Nesrin sağ bileğindeki tek bileziği düzeltip açıyor. Eşikte Zeynep.
+[NESRİN] [surprised] Zeynep? Kızım, haber vermeden nereden çıktın bu saatte?
+[ZEYNEP] [calm] Trenle geldim, anne. Telaşlanmayın diye haber vermedim.
+[NESRİN] [worried] Bir şey mi oldu? Kocanla bir sıkıntı mı var?
+[ZEYNEP] [chuckles] Yok anne, bağda her şey yolunda, çok iyiyiz. Babamı göresim geldi.
+[ALİ RIZA] [surprised] Hoş geldin kızım. Hiç söylemedin geleceğini.
+[LARA] [cold] Neyse... Sonra konuşuruz, baba.
+[ANLATICI] [softly] Lara çıkıyor. Nesrin mutfağa geçince baba kız yalnız kalıyor.
+[ZEYNEP] [quietly] Baba... Pazartesi telefonda söylediğinden beri içim rahat değil.
+[ALİ RIZA] [firm] Sesini alçalt, kızım. Bu evde kimse bilmiyor.
+
+====================================================================
+PARÇA 2 · SAHNE 3–4 · Kadıköy dairesi, Cuma akşamı (17.55–18.10) · 5 ses (ZEYNEP, ANLATICI, ALİ RIZA, ADA, NESRİN)
+====================================================================
+
+[ZEYNEP] [firm] İşten kendi isteğinle ayrılmadın, baba. Anneme neden söylemedin?
+[ANLATICI] [softly] Kadıköy dairesi. Mutfak kapısı kapalı. Ali Rıza pencereden karanlığa bakıyor, cep saatinin zincirini tutuyor.
+[ALİ RIZA] [tired] Söyleseydim uykusu kaçardı, Zeynep. Zaten herkesin derdini o çekiyor.
+[ZEYNEP] [worried] Otuz yıllık yerinden sahte rapora imza atmadın diye gönderildin. Bunun neresi ayıp?
+[ALİ RIZA] [quietly] Ayıp değil. Emekli maaşıyla nasıl döneceğiz diye korksun istemedim.
+[ZEYNEP] [calm] Pazartesi "önce bir şeyi kurtarmam lazım" demiştin. Neyi, baba?
+[ALİ RIZA] [bitter] Dolap Sokağı'ndaki evi. Salı günü müteahhitle oturduk. Altmış milyon veriyor, peşin.
+[ZEYNEP] [surprised] Altmış milyon mu? O küçücük ev için mi?
+[ALİ RIZA] [quietly] Arsa için. Sokağın dört yanını toplamış, bir tek biz kaldık.
+[ZEYNEP] [suspicious] Emre'yle Lara ne diyor?
+[ALİ RIZA] [tired] Sat diyorlar. Adam salı akşamına kadar süre verdi.
+[ZEYNEP] [firm] Sen satmak istemiyorsun. Belli.
+[ALİ RIZA] [quietly] Dedemin babası o evi son parasıyla almış. Çocukları bir bir dağılırken sığındığı kapıymış.
+[ZEYNEP] [calm] Benim evliliğime de herkes burun kıvırdı, baba. "Bağda ne işin var" dediler. Ama en huzurlu ben yaşıyorum.
+[ZEYNEP] [quietly] Doğru bildiğinden şaşma. Ama bu yükü tek başına sırtlama artık.
+[ALİ RIZA] [calm] Bu evde beni bir sen anlıyorsun, Zeynep.
+[ANLATICI] [softly] Dış kapı açılıyor, ikisi de susuyor. Antreden Ada geliyor; sırtında çanta, boynunda film makinesi.
+[ZEYNEP] [surprised] Ada! Gel bakalım. Nereden geliyorsun, hırkanın kolu hep toz olmuş?
+[ADA] [quietly] Hoş geldin abla. Okuldan sonra biraz yürüdüm, rüzgâr vardı.
+[NESRİN] [calm] Elini yüzünü yıka kızım, sofra hazır olacak. Zeynep, çay demlendi.
+[ANLATICI] [softly] Ada odasına geçip kapıyı usulca kapatıyor. Çantasından tozlu kutuyu çıkarıyor.
+[ADA] [whispers] İlk satırı şöyle başlıyor... [pause] "Kızımı fotoğraftan ben kestim."
+
+====================================================================
+PARÇA 3 · SAHNE 5–6 · Geçmiş (1920'lerin sonu, sepya) + Kadıköy, Ada'nın odası ve salon (18.15–18.30) · 5 ses (ALİ RIZA BEY, ANLATICI, ADA, ALİ RIZA, ZEYNEP)
+====================================================================
+
+[ALİ RIZA BEY] [tired] Kızımı fotoğraftan ben kestim. Kendi elimle.
+[ANLATICI] [softly] Yüz yıl önce. Petrol lambasının ışığında yaşlı bir adam. Yüzü görünmüyor; yalnız sırtı, elleri ve cep saati.
+[ALİ RIZA BEY] [tired] Bu evi son paramla aldım. Kalan çocuklarım bir çatı altında dursun diye. Sofrada kimse kalmadı.
+[ALİ RIZA BEY] [tired] Makas ellerine gelince durdum. Onları kesemedim.
+[ANLATICI] [softly] Bugün. Ada sararmış kâğıdı lambaya tutuyor.
+[ADA] [whispers] Harfleri eğri büğrü, ilkokul çocuğu gibi. Yeni yazıyı yaşlanınca öğrenmiş olmalı.
+[ADA] [quietly] Kızım diyor. Ama hangisi olduğunu yazmamış.
+[ANLATICI] [softly] Kutuyu yatağının altına saklayıp salona çıkıyor.
+[ADA] [quietly] Baba... sana bir şey sorabilir miyim?
+[ALİ RIZA] [calm] Sor bakalım, kızım.
+[ADA] [quietly] Büyük dedemin babasının... Ali Rıza Bey'in kaç çocuğu varmış?
+[ALİ RIZA] [surprised] Nereden çıktı şimdi bu, Ada?
+[ADA] [quietly] Hep o ev konuşuluyor ya. Merak ettim.
+[ALİ RIZA] [quietly] Beş. Bir oğlan, dört kız. Ama babam evde hepsinin adını anmazdı.
+[ZEYNEP] [suspicious] Neden, baba? Ne yapmışlar ki?
+[ALİ RIZA] [tired] Eski kırgınlıklar, Zeynep. Sorduğumda o da susardı.
+[ADA] [quietly] Onlardan kalma bir aile fotoğrafı gördün mü hiç, baba?
+[ALİ RIZA] [quietly] Hayır kızım. Görmedim.
+[ANLATICI] [softly] Ali Rıza cep saatini çıkarıp bakıyor. Ada donup kalıyor. Babası yalan söylerken hep saatine bakar.
+[ZEYNEP] [calm] Ada... Sen bugün Dolap Sokağı'ndaki eve mi gittin?
+[ADA] [nervous] Hayır abla.
+[ANLATICI] [softly] Ada odasına dönüyor. Pencerenin önünden sarı bir yaprak geçip karanlığa düşüyor.
+[ADA] [whispers] Babam onu biliyor.
+[ANLATICI] [softly] [slowly] Dört kız kardeş. Birinden geriye yalnız elleri kalmış. [pause] Fotoğraftan kesilen kız kim?

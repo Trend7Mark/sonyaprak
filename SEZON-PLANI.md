@@ -22,7 +22,7 @@
 |---|---|---|---|---|---|
 | 6 | **Oylama** | K | Akşam yemeği kavgası. Emre: "Hep dürüst oldun, ne kazandın?" Aile ikiye bölünür. Ada, Nil'in okula gitmediğini fark eder | Bütün aile, Nil | Nesrin hangi tarafı seçecek? |
 | 7 | **Bilezik** | S | Ali Rıza, Nesrin'in bileğindeki tek bileziği fark eder. Nesrin'in sırrı açılır: altınlarını Emre için bozdurmuştur | Ali Rıza, Nesrin, Emre | Ali Rıza, Emre'nin borcunu öğrenecek mi? |
-| 8 | **Zimmet** | B | Ada mektupları Zeynep'e okur: büyük büyük dedeleri Şevket bankada zimmetten hapis yatmış 📖; kesilen kız da Leyla'ymış 📖. Kapının arkasında Emre her şeyi duyar. Lara, Kenan'ın telefonda "tapudaki mirasçıları buldum" dediğini duyar | Ada, Zeynep, Emre, Lara, Kenan, Ali Rıza Bey (geçmiş) | Kenan hangi mirasçıları buldu? |
+| 8 | **Zimmet** | B | Ada mektupları Zeynep'e okur: büyük dedeleri Şevket bankada zimmetten hapis yatmış 📖; kesilen kız da Leyla'ymış 📖. Kapının arkasında Emre her şeyi duyar. Lara, Kenan'ın telefonda "tapudaki mirasçıları buldum" dediğini duyar | Ada, Zeynep, Emre, Lara, Kenan, Ali Rıza Bey (geçmiş) | Kenan hangi mirasçıları buldu? |
 | 9 | **Canlı yayın** | S | Defne'nin sponsorlu davetinde kartı herkesin önünde reddedilir; video yayılır | Defne, Emre, Lara | Defne'nin yazıştığı kişi Kenan'ın adamı mı? |
 | 10 | **Araba** | K | Ali Rıza, Lara'yı Kenan'ın arabasından inerken görür. Yüzleşme: "Sen o adamla mı?" | Ali Rıza, Lara, Kenan | Lara babasını mı seçecek, Kenan'ı mı? |
 
