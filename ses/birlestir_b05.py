@@ -28,6 +28,8 @@ for l in open('../B05-ABONE-ETIKETLI.txt'):
     m=re.match(r'\[([A-ZİĞÜŞÖÇ ]+)\] (.*)',l)
     if part and m: P[part].append((m[1],degis(re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip(),True)))
 cache={}
+# Neon'un dinleme raporuna göre seviye düzeltmeleri (dB)
+DB={'Hayırlısı, Nesrin':1.5,'Sesini alçalt':-2.5,'Dedemin babası o evi':-1.5,'Sat diyorlar':-1,'Nereden çıktı şimdi':-1.5,'Hayır kızım. Görmedim':1.5,'Babam onu biliyor':3}
 for n,L in P.items():
     d=f'B05-P{n}'; tab={}
     for spk in dict.fromkeys(s for s,_ in L):
@@ -51,9 +53,11 @@ for n,L in P.items():
     out=[];tim=[];t=0
     for i,(s,x) in enumerate(L):
         c=cache[(s,x)].copy()
+        db=next((v for k,v in DB.items() if x.startswith(k)),0); c=np.clip(c*10**(db/20),-1,1)
         if out:
             g=0.6 if 'ANLATICI' in (s,L[i-1][0]) else 0.35
             if x.startswith(('Yüz yıl önce','Bugün. Ada')) or (s,x[:14])==('NESRİN','Defne aradı. B'): g=1.0
+            if x.startswith('Makas ellerine'): g=0.7
             out.append(np.zeros(int(g*SR),np.float32)); t+=g
         f=min(int(0.01*SR),len(c)//2); c[:f]*=np.linspace(0,1,f); c[-f:]*=np.linspace(1,0,f)
         out.append(c); tim.append([s,round(t,3),round(t+len(c)/SR,3),degis(x)]); t+=len(c)/SR
