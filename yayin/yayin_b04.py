@@ -123,6 +123,7 @@ def tile(clip, length, xf=0.08):
         out = np.concatenate([out[:-f], out[-f:] * (1 - r) + clip[:f] * r, clip[f:]])
     return out[:length]
 def put(name, t0, t1=None, gain=-20, fade=0.6, loop=False):
+    if loop: return      # sürekli fon (rüzgâr, saat) konuşmanın arkasında uğultu gibi duyuluyor: kullanılmıyor
     c = load(f'{SFX}/{name}.mp3')
     nz = c[np.abs(c) > 1e-4]
     c = c / (np.sqrt(np.mean(nz ** 2)) + 1e-9)     # ham dosyalar çok farklı seviyede: önce RMS 0 dBFS'e, gain = hedef RMS
@@ -151,6 +152,11 @@ mix = mix[:int(TOTAL * SR)]
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
                 '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), '-ac', '2', '-c:a', 'pcm_s16le', f'{SP}/p{N_}mix.wav'],
                input=mix.astype(np.float32).tobytes(), check=True)
+if os.environ.get('SADECE_SES'):     # görüntüye dokunmadan yalnız sesi değiştir
+    for ek in ('yayin', 'yayin-hafif'):
+        v = f'{OUTD}/B04-parca{N_}-{ek}.mp4'; t = v.replace('.mp4', '-temiz.mp4')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', v, '-i', f'{SP}/p{N_}mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', t], check=True)
+    sys.exit()
 
 # ---- altyazı (replik içinde parçalar karakter oranıyla zamanlanır)
 def ts(x): return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
