@@ -21,7 +21,9 @@ def artik(c,win=0.01,thr=0.006,ada=0.09,bos=0.15):
 def tight(s,a,b,pad=0.06,thr=0.006):
     i0=int(a*SR); idx=np.where(np.abs(s[i0:int(b*SR)])>thr)[0]
     return (max(a,(i0+idx[0])/SR-pad),min(b,(i0+idx[-1])/SR+pad)) if len(idx) else (a,b)
-degis=lambda t,geri=False:t
+KES='Kadıköy dairesi. Mutfak kapısı kapalı. '      # kayıtta var, kurguda atılır (fısıltı gibi okunmuş)
+degis=lambda t,geri=False:(KES+t if t.startswith('Ali Rıza pencereden') else t) if geri else t.removeprefix(KES)
+YENI={'Sesini alçalt':'B05-P1/ali-fisilti.mp3','Hoş geldin abla':'B05-P2/ada-hosgeldin.mp3'}   # yeniden kaydedilen replikler
 P={1:[],2:[],3:[]}; part=0
 for l in open('../B05-ABONE-ETIKETLI.txt'):
     if l.startswith('PARÇA'): part+=1
@@ -29,7 +31,7 @@ for l in open('../B05-ABONE-ETIKETLI.txt'):
     if part and m: P[part].append((m[1],degis(re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip(),True)))
 cache={}
 # Neon'un dinleme raporuna göre seviye düzeltmeleri (dB)
-DB={'Hayırlısı, Nesrin':1.5,'Sesini alçalt':-2.5,'Dedemin babası o evi':-1.5,'Sat diyorlar':-1,'Nereden çıktı şimdi':-1.5,'Hayır kızım. Görmedim':1.5,'Babam onu biliyor':3}
+DB={'Sesini alçalt':1.5,'Hayırlısı, Nesrin':1.5,'Dedemin babası o evi':-1.5,'Sat diyorlar':-1,'Nereden çıktı şimdi':-1.5,'Hayır kızım. Görmedim':1.5,'Babam onu biliyor':3}
 for n,L in P.items():
     d=f'B05-P{n}'; tab={}
     for spk in dict.fromkeys(s for s,_ in L):
@@ -46,9 +48,14 @@ for n,L in P.items():
         for i,(a,b) in enumerate(T):
             A=quiet(s,T[i-1][1]-0.05,a+0.03) if i else 0.0
             B=quiet(s,b-0.03,T[i+1][0]+0.05) if i+1<len(T) else len(s)/SR
+            if mine[i].startswith(KES): A=quiet(s,W[sum(len(t.split()) for t in mine[:i])+4]['end']-0.03,W[sum(len(t.split()) for t in mine[:i])+5]['start']+0.03)
             A,B=tight(s,A,B); c=artik(s[int(A*SR):int(B*SR)])
             g=np.clip(20*np.log10(0.12/rms(c))*0.8,-3,10)      # çok kısık fısıltılar duyulsun (fark kısmen korunur)
             cache[(spk,mine[i])]=np.clip(c*10**(g/20),-1,1)
+    for k,v in cache.items():
+        y=next((f for q,f in YENI.items() if k[1].startswith(q)),None)
+        if y and y.startswith(d):
+            z=load(y); a,e=tight(z,0,len(z)/SR); z=z[int(a*SR):int(e*SR)]; cache[k]=np.clip(z*(rms(v)/rms(z)),-1,1)
     json.dump(tab,open(d+'/tablo.json','w'),ensure_ascii=False)
     out=[];tim=[];t=0
     for i,(s,x) in enumerate(L):

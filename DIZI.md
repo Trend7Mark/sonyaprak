@@ -131,7 +131,7 @@ ElevenLabs kütüphanesinden seçilecek. Türkçe, popüler, ek ücretsiz sesler
 |---|---|---|---|
 | Anlatıcı | Derin, ağır, sonbahar gibi; masalsı | **Tarkan – Deep, Expressive and Cinematic · `5WzTv66bK7WWszHUzwZ5`** ✅ (kullanıcı seçimi, 8 Ara) | [softly] |
 | Ali Rıza | Olgun erkek, ağır, onurlu, az konuşan | **Seyfullah Kartal – Deep and Muffled · `mF7tIc9VLrznhGooGjaT`** ✅ (kullanıcı seçimi, 8 Ara; Dizi House'un Adnan Bey sesi) | [quietly] |
-| Ali Rıza Bey (mektup) | Yaşlı erkek, eski İstanbul Türkçesi tadında | — | [tired] [nostalgic] |
+| Ali Rıza Bey (mektup) | Yaşlı erkek, eski İstanbul Türkçesi tadında | **Dede Hasan · `V6jwrhELTameIoMZ1qOx`** ✅ (kullanıcı onayı, B05) | [tired] [nostalgic] |
 | Nesrin | Orta yaş kadın, sıcak, endişeli | **Mimoza · `J2f0yzAg5MILTXuHmQvk`** ✅ (kullanıcı seçimi, 8 Ara; Melda'nın yerine) | [worried] |
 | Emre | Genç erkek, gergin, hızlı | **Fatih Yıldırım · `7VqWGAWwo2HMrylfKrcm`** ✅ | [nervous] |
 | Defne | Genç kadın, parlak, "kamera önü" sesi | **Gökçe Deniz · `oPC5I9GKjMReiaM29gjY`** ✅ | [cheerful] |

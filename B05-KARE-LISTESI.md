@@ -1,4 +1,4 @@
-# 5. Bölüm "Fotoğraf" · Kare listesi (34 kare) · ONAY BEKLİYOR
+# 5. Bölüm "Fotoğraf" · Kare listesi (34 kare) · ONAYLANDI
 
 🍂 düşen yaprak · 🟤 sepya geçmiş (yüz görünmez) · ♻ eski kare, yeniden çizilmez. Hiçbir kare bir parçada 3 kereden fazla görünmez.
 

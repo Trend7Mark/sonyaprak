@@ -1,0 +1,57 @@
+I am making a vertical illustrated web series. I need 10 images, described in the IMAGE LIST below. Every image is a SEPARATE full picture, vertical 9:16. Do NOT make a collage, a grid, a comic page or several panels in one image.
+
+ATTACHED
+- stil-balkon.png = the EXACT drawing style, colours and level of detail to copy for every image. Do not copy its person.
+- ada.png, zeynep.png, ali-riza.png = character references; copy each face and hair EXACTLY. Use them only for identity. Clothes: follow the CHARACTERS list below, NOT the sheets.
+- mekan-salon.png, mekan-koridor.png, mekan-gecmis.png, mekan-bag.png = places; copy the room, building or landscape only, not the people in them.
+- B5-05.png = the image you made in Part 1: copy THE BOX and the bundle of letters exactly.
+
+RULES FOR ALL IMAGES
+STYLE: same as stil-balkon.png: black ink linework with transparent watercolour washes, visible paper texture, autumn palette (mustard, rust, burnt orange, olive, deep brown, warm grey), deep navy night outside. NOT anime, NOT photorealistic, NOT 3D.
+FORMAT: vertical 9:16, full-bleed, no border. NO text, NO readable letters, NO numbers, NO logos, NO signs, NO phones, NO screens, NO speech bubbles.
+ANATOMY: every visible hand has exactly five separate fingers and a natural wrist; each person has exactly two hands. No hands touching the face. Only the people listed; NO extra people, NO background figures.
+LEFT/RIGHT: when a person faces us, their RIGHT hand is on the LEFT side of the picture.
+
+CHARACTERS (Friday, November)
+- ADA (ada.png): 14, small and slim, chin-length brown bob with a full fringe, big round dark glasses, freckles. TODAY: dark NAVY BLUE school cardigan over a white collared shirt, dark grey school trousers, white sneakers (NOT the yellow hoodie of the sheet). Her old black film camera hangs from a strap around her neck unless the image says otherwise. No rings, no nail polish.
+- ZEYNEP (zeynep.png): 37, short dark-brown pixie hair, bare natural face, calm strong look. TODAY: thick CREAM cable-knit sweater, blue jeans, brown ankle boots, small gold stud earrings; a thin black HAIR TIE on her RIGHT wrist only. Only where the image says so she also wears a cinnamon-brown wool coat. NOT the green cardigan and plaid shirt of the sheet. No ring.
+- ALI RIZA (ali-riza.png): 63, thin, upright, swept-back grey hair, grey moustache, round wire glasses. TODAY: cream shirt, dark NAVY knitted wool waistcoat, dark grey trousers, NO jacket, NO tie; gold pocket-watch chain on the waistcoat on the LEFT side of the picture when he faces us (his own right).
+- OLD MAN (only in the SEPIA images, the great-grandfather, about 1928): seen ONLY from behind or as hands or as a shadow; his FACE IS NEVER VISIBLE, not even in profile. Snow-white hair, long black old-fashioned frock coat, thin wrinkled hands, a gold pocket watch. He is NOT Ali Riza.
+
+PLACES
+- SALON as in mekan-salon.png: parents' modest 1980s apartment, dark wooden dining table (cleared unless the image says otherwise), bookcase, plants, framed old photos, floor lamp, one brown armchair, olive curtains, warm yellow ceiling lamp, dark night outside the window. Copy the room only, NONE of the people or the food in it.
+- HALLWAY as in mekan-koridor.png: coat hooks, shoe rack, patterned wallpaper, wooden front door. Copy the place only, not the people.
+- ADA'S ROOM: young teenager's bedroom in the same apartment: narrow wooden bed with a mustard blanket on the LEFT, a small bedside table with ONE lamp with a warm cloth shade, one window with olive curtains and night outside, a few black-and-white photos pinned to a plain wall. No posters, no books with titles, no screens.
+- THE PAST (about 1928, SEPIA images): copy the look of mekan-gecmis.png exactly: black ink and brown sepia wash ONLY, no other colour, one petrol lamp with a glass chimney, bare wooden walls, a small dark window. Copy the room and the old man's back, NOT the standing man.
+- VINEYARD as in mekan-bag.png: autumn vineyard on a hill near a small stone house, soft golden sun. Copy the place only.
+
+OBJECTS
+- THE BOX: a small dusty dark wooden box, about the size of a shoebox, with a plain lid; inside a bundle of yellowed letters tied with thin string. Handwriting is only faint wavy lines, NEVER readable letters.
+
+IMAGE LIST
+
+B5-13 · SALON. Close-up of Zeynep, three-quarter view, serious, she does not look away; loving but firm. Hands out of frame. Only Zeynep.
+
+B5-14 · SALON. Medium shot: Ali Riza stands at the dark window in three-quarter view and looks out into the night; the fingers of his right hand hold the watch chain on his waistcoat. His faint reflection in the glass. Only Ali Riza.
+
+B5-15 · SALON. Side view, medium-wide: Zeynep on the LEFT and Ali Riza on the RIGHT sit opposite each other at the cleared dining table under the yellow lamp, talking quietly. Forearms on the table. Exactly two people.
+
+B5-16 · SALON, at the dining table. Close-up of Ali Riza, tired and a little ashamed, eyes lowered. Hands out of frame. Only Ali Riza.
+
+B5-17 · THE PAST, SEPIA ONLY. Night: the OLD MAN, seen from behind, stands alone at the open door of a tiny dark timber house, holding a petrol lamp in one hand; a few fallen leaves at his feet. Face not visible. Only the old man.
+
+B5-18 · VINEYARD in soft golden daylight. Medium shot: Zeynep walks between the rows, peaceful, a small smile, one hand gently touching the yellow vine leaves. Cream sweater. Only Zeynep, no phone.
+
+B5-19 · SALON. Detail of the wooden table top: Zeynep's RIGHT hand (cream knitted sleeve, thin black hair tie on the wrist) rests gently on top of Ali Riza's wrinkled LEFT hand (cream shirt cuff), which lies flat on the table. They come from opposite sides of the picture. Exactly two hands, five fingers each, no faces.
+
+B5-20 · HALLWAY. Medium-wide shot: Ada has just come in and stands with her back to the closed front door, facing us, dark backpack on her back, camera around her neck, both hands holding the backpack straps, eyes wide as if caught. Only Ada.
+
+B5-21 · HALLWAY. Medium shot: Zeynep bends down a little towards Ada and looks at the grey dust on the sleeve of Ada's navy cardigan, curious and suspicious; Ada, backpack on, looks away. Hands of Zeynep out of frame. Exactly two people.
+
+B5-22 · ADA'S ROOM. Medium shot: Ada sits on the bed beside the lamp, THE BOX open next to her on the blanket, and reads a yellowed letter held in both hands; the paper is turned to her, we see only its blank back. Lamp light on her face, dark window. No camera around her neck. Only Ada.
+
+HOW TO WORK
+- Generate the images in the order of the list, starting with B5-13, each one as its own separate image. Before each image write only its code (for example "B5-13") as chat text, never inside the picture.
+- Keep faces, hair, clothes, places and objects identical in all 10 images.
+- If you cannot make all 10 in one reply, make as many as you can and stop. When I write "devam", continue with the next code in the list. Do not skip or repeat any. The last one is B5-22.
+- Do not ask questions. Start now with B5-13.

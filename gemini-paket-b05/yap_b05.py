@@ -1,0 +1,85 @@
+"""5. bölüm Gemini paketi: parça başına tek prompt. python3 yap_b05.py"""
+import os,re
+d=os.path.dirname(os.path.abspath(__file__))
+C=dict(
+ADA='- ADA (ada.png): 14, small and slim, chin-length brown bob with a full fringe, big round dark glasses, freckles. TODAY: dark NAVY BLUE school cardigan over a white collared shirt, dark grey school trousers, white sneakers (NOT the yellow hoodie of the sheet). Her old black film camera hangs from a strap around her neck unless the image says otherwise. No rings, no nail polish.',
+ZEYNEP='- ZEYNEP (zeynep.png): 37, short dark-brown pixie hair, bare natural face, calm strong look. TODAY: thick CREAM cable-knit sweater, blue jeans, brown ankle boots, small gold stud earrings; a thin black HAIR TIE on her RIGHT wrist only. Only where the image says so she also wears a cinnamon-brown wool coat. NOT the green cardigan and plaid shirt of the sheet. No ring.',
+ALI='- ALI RIZA (ali-riza.png): 63, thin, upright, swept-back grey hair, grey moustache, round wire glasses. TODAY: cream shirt, dark NAVY knitted wool waistcoat, dark grey trousers, NO jacket, NO tie; gold pocket-watch chain on the waistcoat on the LEFT side of the picture when he faces us (his own right).',
+NESRIN='- NESRIN (nesrin.png): 59, short dyed auburn wavy hair, soft round kind face. TODAY: OLIVE GREEN knitted cardigan, cream blouse, long dark-brown skirt (NOT the burgundy cardigan of the sheet). ONE thin gold bangle on her RIGHT wrist only; her LEFT wrist is bare.',
+LARA='- LARA (lara.png): 26, long straight black hair to the waist parted in the middle, olive skin, thick eyebrows, sharp cheekbones, dark red lipstick, bright crimson nail polish, a thin silver SNAKE RING on her RIGHT hand only. TODAY: thin fitted BLACK knit sweater, beige high-waisted trousers (NOT the camel coat of the sheet). No coat, no sunglasses.',
+ESKI='- OLD MAN (only in the SEPIA images, the great-grandfather, about 1928): seen ONLY from behind or as hands or as a shadow; his FACE IS NEVER VISIBLE, not even in profile. Snow-white hair, long black old-fashioned frock coat, thin wrinkled hands, a gold pocket watch. He is NOT Ali Riza.')
+FOTO='- THE CUT PHOTOGRAPH (important, identical every time): a palm-sized family photograph about 100 years old, printed on thick yellowed card with worn corners, brown sepia tones. A bearded father sits in the middle on a chair, the mother stands behind him, beside them one young man and three young women, all in 1920s Turkish dress. At the father\'s knee a fourth young woman once knelt: her body has been CUT OUT with scissors, leaving an EMPTY HOLE in the card, shaped like a kneeling girl, through which the background shows. Only her TWO small hands are still there, clasped around the father\'s knee. All faces are faded and rubbed, tiny, not recognisable. No writing on it.'
+KUTU='- THE BOX: a small dusty dark wooden box, about the size of a shoebox, with a plain lid; inside a bundle of yellowed letters tied with thin string. Handwriting is only faint wavy lines, NEVER readable letters.'
+ESKIODA='- OLD HOUSE ROOM as in mekan-eski-oda.png: empty, abandoned small room, cracked stained plaster, wooden floor, one old sash window looking straight at a ruined BRICK FIRE WALL a few metres away. A built-in wooden wall cupboard with two doors. Dusty golden late-afternoon light. Copy the room only, NOT the man in it.'
+SALON='- SALON as in mekan-salon.png: parents\' modest 1980s apartment, dark wooden dining table (cleared unless the image says otherwise), bookcase, plants, framed old photos, floor lamp, one brown armchair, olive curtains, warm yellow ceiling lamp, {} outside the window. Copy the room only, NONE of the people or the food in it.'
+KORIDOR='- HALLWAY as in mekan-koridor.png: coat hooks, shoe rack, patterned wallpaper, wooden front door. Copy the place only, not the people.'
+ODA='- ADA\'S ROOM: young teenager\'s bedroom in the same apartment: narrow wooden bed with a mustard blanket on the LEFT, a small bedside table with ONE lamp with a warm cloth shade, one window with olive curtains and night outside, a few black-and-white photos pinned to a plain wall. No posters, no books with titles, no screens.'
+GECMIS='- THE PAST (about 1928, SEPIA images): copy the look of mekan-gecmis.png exactly: black ink and brown sepia wash ONLY, no other colour, one petrol lamp with a glass chimney, bare wooden walls, a small dark window. Copy the room and the old man\'s back, NOT the standing man.'
+P={1:dict(
+ ek=['stil','ada.png, zeynep.png, ali-riza.png, nesrin.png, lara.png','mekan-eski-oda.png, mekan-eski-ev.png, mekan-salon.png, mekan-koridor.png'],
+ kisi=['ADA','ZEYNEP','ALI','NESRIN','LARA'],yer=[ESKIODA,'- OLD HOUSE OUTSIDE as in mekan-eski-ev.png: tiny old dark timber house alone between construction sites and cranes, cobbled street, fallen yellow leaves.',SALON.format('dusk, dark blue sky'),KORIDOR],esya=[FOTO,KUTU],
+ k=[('02','Close-up of THE CUT PHOTOGRAPH alone, lying flat on dark dusty floorboards, filling most of the picture, seen from straight above. The kneeling-girl-shaped hole and the two small hands left on the father\'s knee are clearly visible in the centre. A ray of golden light falls across it. NO living people, no other hands.'),
+ ('01','OLD HOUSE ROOM. Close-up of Ada, front view, holding the small old photograph up in both hands at chest height; we see only its blank yellowed BACK. Eyes wide behind her glasses, lips slightly open, shocked. Golden dusty light. Only Ada.'),
+ ('03','OLD HOUSE ROOM, wide shot. Ada kneels on the floorboards, side view, in front of the open built-in wall cupboard; THE BOX stands on the floor in front of her, lid off. Her dark backpack lies beside her. Window with the brick fire wall in the background. Only Ada.'),
+ ('04','OLD HOUSE ROOM. Medium shot, side view: Ada kneels and holds her old film camera to her eye with both hands, pointing it down at the small photograph lying on the floor. Behind her the window, the brick fire wall, and ONE yellow plane leaf falling outside. Only Ada.'),
+ ('05','OLD HOUSE ROOM. Detail from above: THE BOX open on the floorboards, the bundle of yellowed letters tied with string inside; ONE hand of Ada (navy cardigan sleeve, white cuff, sleeve a little dusty) lifts the edge of the top envelope with thumb and fingers. Exactly one hand, no face.'),
+ ('06','OLD HOUSE OUTSIDE at sunset, orange sky, long shadows. Wide shot: Ada, small in the frame, seen from behind with her dark backpack on, stands at the wooden front door turning a key in the lock with her right hand. Cranes and concrete skeletons around the little house, yellow leaves on the ground. Only Ada.'),
+ ('07','KADIKOY FLAT. Medium shot: Nesrin stands in the kitchen doorway drying her hands with a white kitchen cloth, tired, a little disappointed. Warm light behind her. Only Nesrin.'),
+ ('08','SALON. Medium shot: Ali Riza sits in the brown armchair, front view, firm and calm, looking slightly to the left of the picture; hands resting on the armrests. Only Ali Riza.'),
+ ('09','SALON. Medium shot: Lara stands facing us, looking slightly to the right of the picture, arms crossed, hurt and angry, chin up. Dusk in the window. Only Lara.'),
+ ('10','HALLWAY. Medium-wide shot from inside: the front door is open; Zeynep stands on the threshold facing us, wearing the cinnamon-brown wool coat over the cream sweater, a small brown travel bag in her LEFT hand, a warm shy smile. Nesrin stands in front, seen from behind, both hands raised a little in surprise. Exactly two people.'),
+ ('11','HALLWAY, at the open front door. Close-up of Zeynep in the cinnamon-brown coat, a warm reassuring smile, her cheeks pink from the cold. Hands out of frame. Only Zeynep.'),
+ ('12','SALON. Medium-wide shot: Zeynep (coat off, cream sweater) sits on a dining chair pulled close to Ali Riza\'s armchair and leans towards him, speaking quietly and worried; he has turned to her, alarmed, one flat hand lowered as if to say "quieter". Exactly two people.')]),
+2:dict(ek=['stil','ada.png, zeynep.png, ali-riza.png','mekan-salon.png, mekan-koridor.png, mekan-gecmis.png, mekan-bag.png','B5-05.png = the image you made in Part 1: copy THE BOX and the bundle of letters exactly.'],
+ kisi=['ADA','ZEYNEP','ALI','ESKI'],yer=[SALON.format('dark night'),KORIDOR,ODA,GECMIS,'- VINEYARD as in mekan-bag.png: autumn vineyard on a hill near a small stone house, soft golden sun. Copy the place only.'],esya=[KUTU],
+ k=[('13','SALON. Close-up of Zeynep, three-quarter view, serious, she does not look away; loving but firm. Hands out of frame. Only Zeynep.'),
+ ('14','SALON. Medium shot: Ali Riza stands at the dark window in three-quarter view and looks out into the night; the fingers of his right hand hold the watch chain on his waistcoat. His faint reflection in the glass. Only Ali Riza.'),
+ ('15','SALON. Side view, medium-wide: Zeynep on the LEFT and Ali Riza on the RIGHT sit opposite each other at the cleared dining table under the yellow lamp, talking quietly. Forearms on the table. Exactly two people.'),
+ ('16','SALON, at the dining table. Close-up of Ali Riza, tired and a little ashamed, eyes lowered. Hands out of frame. Only Ali Riza.'),
+ ('17','THE PAST, SEPIA ONLY. Night: the OLD MAN, seen from behind, stands alone at the open door of a tiny dark timber house, holding a petrol lamp in one hand; a few fallen leaves at his feet. Face not visible. Only the old man.'),
+ ('18','VINEYARD in soft golden daylight. Medium shot: Zeynep walks between the rows, peaceful, a small smile, one hand gently touching the yellow vine leaves. Cream sweater. Only Zeynep, no phone.'),
+ ('19','SALON. Detail of the wooden table top: Zeynep\'s RIGHT hand (cream knitted sleeve, thin black hair tie on the wrist) rests gently on top of Ali Riza\'s wrinkled LEFT hand (cream shirt cuff), which lies flat on the table. They come from opposite sides of the picture. Exactly two hands, five fingers each, no faces.'),
+ ('20','HALLWAY. Medium-wide shot: Ada has just come in and stands with her back to the closed front door, facing us, dark backpack on her back, camera around her neck, both hands holding the backpack straps, eyes wide as if caught. Only Ada.'),
+ ('21','HALLWAY. Medium shot: Zeynep bends down a little towards Ada and looks at the grey dust on the sleeve of Ada\'s navy cardigan, curious and suspicious; Ada, backpack on, looks away. Hands of Zeynep out of frame. Exactly two people.'),
+ ('22','ADA\'S ROOM. Medium shot: Ada sits on the bed beside the lamp, THE BOX open next to her on the blanket, and reads a yellowed letter held in both hands; the paper is turned to her, we see only its blank back. Lamp light on her face, dark window. No camera around her neck. Only Ada.')]),
+3:dict(ek=['stil','ada.png, zeynep.png, ali-riza.png','mekan-salon.png, mekan-gecmis.png','cep-saati.png = the gold pocket watch and how he holds it; copy the watch, not the clothes or the balcony.','B5-02.png = the image you made in Part 1: copy THE CUT PHOTOGRAPH exactly.','B5-22.png = the image you made in Part 2: copy ADA\'S ROOM, the box and her look exactly.'],
+ kisi=['ADA','ZEYNEP','ALI','ESKI'],yer=[GECMIS,SALON.format('dark night'),ODA+' Exactly as in B5-22.png.'],esya=[FOTO,KUTU],
+ k=[('23','THE PAST, SEPIA ONLY. Close-up from above of the OLD MAN\'s two wrinkled hands over a wooden table in petrol-lamp light: his RIGHT hand holds old iron scissors, his LEFT hand holds the family photograph. In THIS image the photograph is still being cut: the blades are halfway along the outline of the kneeling girl. Black sleeves. Exactly two hands, no face.'),
+ ('24','THE PAST, SEPIA ONLY. Medium-wide shot from BEHIND: the OLD MAN sits bent at a wooden table by the petrol lamp, white hair and black coat, the open pocket watch beside his arm on the table. Dark room. Face not visible. Only the old man.'),
+ ('25','THE PAST, SEPIA ONLY. A long dining table with six EMPTY chairs and only ONE plate and one petrol lamp on it; on the bare wooden wall the large soft SHADOW of one seated old man. No person visible, only the shadow.'),
+ ('26','THE PAST, SEPIA ONLY. Close-up from above: the iron scissors lie put down on the wooden table; beside them THE CUT PHOTOGRAPH with the girl-shaped hole and the two small hands on the father\'s knee; ONE old wrinkled hand rests next to it, the fingertips almost touching those two small hands. Exactly one living hand, no face.'),
+ ('27','ADA\'S ROOM. Close-up of Ada, three-quarter view, holding a yellowed sheet of paper up against the lit lamp with both hands; light shines through it, only faint wavy lines, no readable letters. She frowns, concentrating. No camera around her neck. Only Ada.'),
+ ('28','ADA\'S ROOM. Medium-wide shot, low angle: Ada kneels on the floor and pushes THE BOX (lid closed) under the bed with both hands, glancing over her shoulder towards the door. Only Ada.'),
+ ('29','SALON. Medium shot: Ada stands facing us, hands behind her back, shy but determined, looking slightly to the right of the picture. No camera around her neck. Only Ada.'),
+ ('30','SALON. Medium close-up: Ali Riza in the brown armchair has just raised his head, looking slightly to the left of the picture, uneasy, caught off guard. Hands out of frame. Only Ali Riza.'),
+ ('31','SALON. Medium shot: Zeynep sits at the dining table holding a small tulip-shaped glass of Turkish tea by its rim in her right hand, and watches someone to the left of the picture with a quiet, searching look. Only Zeynep.'),
+ ('32','SALON. In front, large: Ali Riza in the armchair, front view, looks DOWN at his open gold pocket watch, which he holds in his right hand on the LEFT side of the picture, the chain running to his waistcoat; his other hand is on the armrest. Watch face without readable numbers. Behind him, smaller and slightly blurred, Ada stands frozen, staring at him. Exactly two people.'),
+ ('33','ADA\'S ROOM, dark, lamp off, only cold blue night light. Ada stands at the window seen from BEHIND; outside ONE yellow plane leaf falls past the glass into the darkness. Arms at her sides. Only Ada.'),
+ ('34','ADA\'S ROOM. Final image: over-the-shoulder view from behind Ada, who holds THE CUT PHOTOGRAPH up against the lit lamp with both hands; we see its FRONT; bright warm light shines through the girl-shaped hole, the two small hands on the father\'s knee stand out in front of the light. The rest of the room is dark. Only Ada.')])}
+for n,p in P.items():
+    N=len(p['k']); a,z='B5-'+p['k'][0][0],'B5-'+p['k'][-1][0]; e=p['ek']
+    t=f'''I am making a vertical illustrated web series. I need {N} images, described in the IMAGE LIST below. Every image is a SEPARATE full picture, vertical 9:16. Do NOT make a collage, a grid, a comic page or several panels in one image.
+
+ATTACHED
+- stil-balkon.png = the EXACT drawing style, colours and level of detail to copy for every image. Do not copy its person.
+- {e[1]} = character references; copy each face and hair EXACTLY. Use them only for identity. Clothes: follow the CHARACTERS list below, NOT the sheets.
+- {e[2]} = places; copy the room, building or landscape only, not the people in them.
+'''+''.join(f'- {x}\n' for x in e[3:])+'''
+RULES FOR ALL IMAGES
+STYLE: same as stil-balkon.png: black ink linework with transparent watercolour washes, visible paper texture, autumn palette (mustard, rust, burnt orange, olive, deep brown, warm grey), deep navy night outside. NOT anime, NOT photorealistic, NOT 3D.
+FORMAT: vertical 9:16, full-bleed, no border. NO text, NO readable letters, NO numbers, NO logos, NO signs, NO phones, NO screens, NO speech bubbles.
+ANATOMY: every visible hand has exactly five separate fingers and a natural wrist; each person has exactly two hands. No hands touching the face. Only the people listed; NO extra people, NO background figures.
+LEFT/RIGHT: when a person faces us, their RIGHT hand is on the LEFT side of the picture.
+
+CHARACTERS (Friday, November)
+'''+'\n'.join(C[x] for x in p['kisi'])+'\n\nPLACES\n'+'\n'.join(p['yer'])+'\n\nOBJECTS\n'+'\n'.join(p['esya'])+'\n\nIMAGE LIST\n\n'+'\n\n'.join(f'B5-{c} · {x}' for c,x in p['k'])+f'''
+
+HOW TO WORK
+- Generate the images in the order of the list, starting with {a}, each one as its own separate image. Before each image write only its code (for example "{a}") as chat text, never inside the picture.
+- Keep faces, hair, clothes, places and objects identical in all {N} images.
+- If you cannot make all {N} in one reply, make as many as you can and stop. When I write "devam", continue with the next code in the list. Do not skip or repeat any. The last one is {z}.
+- Do not ask questions. Start now with {a}.
+'''
+    open(f'{d}/B05-PARCA-{n}-tek-prompt.txt','w').write(t); print(n,N,len(t),a,z)
+allc=sorted(c for p in P.values() for c,_ in p['k']); assert allc==[f'{i:02d}' for i in range(1,35)]
+files=set(re.findall(r'\b[a-z-]+\.png',''.join(open(f'{d}/B05-PARCA-{n}-tek-prompt.txt').read() for n in P))); print('eksik resim:',[f for f in files if not os.path.exists(f'{d}/referans/{f}')],'kullanılmayan:',[f for f in os.listdir(d+'/referans') if f not in files])

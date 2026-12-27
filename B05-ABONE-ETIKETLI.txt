@@ -37,14 +37,14 @@ PARÇA 1 · SAHNE 1–2 · Dolap Sokağı (16.45) + Kadıköy dairesi, Cuma akş
 [LARA] [cold] Neyse... Sonra konuşuruz, baba.
 [ANLATICI] [softly] Lara çıkıyor. Nesrin mutfağa geçince baba kız yalnız kalıyor.
 [ZEYNEP] [quietly] Baba... Pazartesi telefonda söylediğinden beri içim rahat değil.
-[ALİ RIZA] [firm] Sesini alçalt, kızım. Bu evde kimse bilmiyor.
+[ALİ RIZA] [whispers] Sesini alçalt, kızım. Bu evde kimse bilmiyor.
 
 ====================================================================
 PARÇA 2 · SAHNE 3–4 · Kadıköy dairesi, Cuma akşamı (17.55–18.10) · 5 ses (ZEYNEP, ANLATICI, ALİ RIZA, ADA, NESRİN)
 ====================================================================
 
 [ZEYNEP] [firm] İşten kendi isteğinle ayrılmadın, baba. Anneme neden söylemedin?
-[ANLATICI] [softly] Kadıköy dairesi. Mutfak kapısı kapalı. Ali Rıza pencereden karanlığa bakıyor, cep saatinin zincirini tutuyor.
+[ANLATICI] [softly] Ali Rıza pencereden karanlığa bakıyor, cep saatinin zincirini tutuyor.
 [ALİ RIZA] [tired] Söyleseydim uykusu kaçardı, Zeynep. Zaten herkesin derdini o çekiyor.
 [ZEYNEP] [worried] Otuz yıllık yerinden sahte rapora imza atmadın diye gönderildin. Bunun neresi ayıp?
 [ALİ RIZA] [quietly] Ayıp değil. Emekli maaşıyla nasıl döneceğiz diye korksun istemedim.
@@ -61,7 +61,7 @@ PARÇA 2 · SAHNE 3–4 · Kadıköy dairesi, Cuma akşamı (17.55–18.10) · 5
 [ALİ RIZA] [calm] Bu evde beni bir sen anlıyorsun, Zeynep.
 [ANLATICI] [softly] Dış kapı açılıyor, ikisi de susuyor. Antreden Ada geliyor; sırtında çanta, boynunda film makinesi.
 [ZEYNEP] [surprised] Ada! Gel bakalım. Nereden geliyorsun, hırkanın kolu hep toz olmuş?
-[ADA] [quietly] Hoş geldin abla. Okuldan sonra biraz yürüdüm, rüzgâr vardı.
+[ADA] [calm] Hoş geldin abla. Okuldan sonra biraz yürüdüm, rüzgâr vardı.
 [NESRİN] [calm] Elini yüzünü yıka kızım, sofra hazır olacak. Zeynep, çay demlendi.
 [ANLATICI] [softly] Ada odasına geçip kapıyı usulca kapatıyor. Çantasından tozlu kutuyu çıkarıyor.
 [ADA] [whispers] İlk satırı şöyle başlıyor... [pause] "Kızımı fotoğraftan ben kestim."
