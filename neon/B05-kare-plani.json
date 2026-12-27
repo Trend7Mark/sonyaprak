@@ -1,0 +1,528 @@
+{
+  "P1": [
+    {
+      "replik": 1,
+      "kare": "B5-02",
+      "bas": 0.0,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Kesik siluet sırrı hemen gösterir"
+    },
+    {
+      "replik": 1,
+      "kare": "B5-01",
+      "bas": 2.08,
+      "kart": "Sadece elleri",
+      "hareket": "up",
+      "neden": "Ada kalan elleri şaşkınlıkla inceler"
+    },
+    {
+      "replik": 2,
+      "kare": "B5-06",
+      "bas": 4.141,
+      "kart": null,
+      "hareket": "left",
+      "neden": "Vinçler arasındaki evi tanıtır"
+    },
+    {
+      "replik": 2,
+      "kare": "B5-03",
+      "bas": 7.57,
+      "kart": "Ada vestiyerdeki",
+      "hareket": "down",
+      "neden": "Ada kutuyu açık dolabın önünde bulur"
+    },
+    {
+      "replik": 3,
+      "kare": "B5-01",
+      "bas": 12.472,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada eksik kişiyi anlamaya çalışır"
+    },
+    {
+      "replik": 4,
+      "kare": "B5-02",
+      "bas": 15.919,
+      "kart": null,
+      "hareket": "down",
+      "neden": "Dizde kalan elleri gösterir"
+    },
+    {
+      "replik": 5,
+      "kare": "B5-04",
+      "bas": 18.839,
+      "kart": null,
+      "hareket": "right",
+      "neden": "Makine ve düşen yaprak birlikte görünür"
+    },
+    {
+      "replik": 6,
+      "kare": "B5-05",
+      "bas": 24.757,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada mektuplara uzanır"
+    },
+    {
+      "replik": 7,
+      "kare": "B5-06",
+      "bas": 29.742,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Ada gün batımında kapıyı kilitler"
+    },
+    {
+      "replik": 8,
+      "kare": "B5-07",
+      "bas": 35.743,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Nesrin haberi mutfak kapısından verir"
+    },
+    {
+      "replik": 9,
+      "kare": "B5-08",
+      "bas": 41.862,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Ali Rıza sessiz akşamı bekler"
+    },
+    {
+      "replik": 10,
+      "kare": "B5-09",
+      "bas": 46.046,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Lara yalnız konuşmak ister"
+    },
+    {
+      "replik": 11,
+      "kare": "B5-08",
+      "bas": 51.219,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Baba satışa karşı çıkar"
+    },
+    {
+      "replik": 12,
+      "kare": "B5-09",
+      "bas": 55.915,
+      "kart": null,
+      "hareket": "left",
+      "neden": "Lara teklifi hatırlatır"
+    },
+    {
+      "replik": 13,
+      "kare": "B5-07",
+      "bas": 59.953,
+      "kart": null,
+      "hareket": "down",
+      "neden": "Zille birlikte dikkat Nesrin'in bileziğine kayar"
+    },
+    {
+      "replik": 13,
+      "kare": "B5-10",
+      "bas": 64.503,
+      "kart": "Eşikte Zeynep",
+      "hareket": "out",
+      "neden": "Zeynep çantasıyla eşikte belirir"
+    },
+    {
+      "replik": 15,
+      "kare": "B5-11",
+      "bas": 70.278,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Zeynep gülümseyerek annesini yatıştırır"
+    },
+    {
+      "replik": 16,
+      "kare": "B5-10",
+      "bas": 74.104,
+      "kart": null,
+      "hareket": "left",
+      "neden": "Nesrin kızına endişeyle sorar"
+    },
+    {
+      "replik": 17,
+      "kare": "B5-11",
+      "bas": 77.047,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Zeynep geliş nedenini açıklar"
+    },
+    {
+      "replik": 18,
+      "kare": "B5-08",
+      "bas": 82.762,
+      "kart": null,
+      "hareket": "up",
+      "neden": "Baba kızını karşılar"
+    },
+    {
+      "replik": 19,
+      "kare": "B5-09",
+      "bas": 85.642,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Lara konuşmayı yarıda bırakıp ayrılır"
+    },
+    {
+      "replik": 20,
+      "kare": "B5-12",
+      "bas": 89.882,
+      "kart": "Nesrin mutfağa",
+      "hareket": "out",
+      "neden": "Nesrin çekilince baba kız yalnız kalır"
+    },
+    {
+      "replik": 21,
+      "kare": "B5-12",
+      "bas": 93.262,
+      "kart": null,
+      "hareket": "right",
+      "neden": "Zeynep kaygısını babasına açar"
+    },
+    {
+      "replik": 22,
+      "kare": "B5-12",
+      "bas": 97.737,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Baba sesini alçaltmasını ister"
+    }
+  ],
+  "P2": [
+    {
+      "replik": 1,
+      "kare": "B5-13",
+      "bas": 0.0,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Zeynep babasını doğrudan sorgular"
+    },
+    {
+      "replik": 2,
+      "kare": "B5-14",
+      "bas": 4.208,
+      "kart": null,
+      "hareket": "down",
+      "neden": "Pencereden saat zincirini tutan ele iner"
+    },
+    {
+      "replik": 4,
+      "kare": "B5-15",
+      "bas": 14.673,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Zeynep babasına haksızlığı hatırlatır"
+    },
+    {
+      "replik": 5,
+      "kare": "B5-16",
+      "bas": 19.997,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ali Rıza geçim korkusunu itiraf eder"
+    },
+    {
+      "replik": 6,
+      "kare": "B5-13",
+      "bas": 24.519,
+      "kart": null,
+      "hareket": "up",
+      "neden": "Zeynep kurtarılacak şeyi sorar"
+    },
+    {
+      "replik": 7,
+      "kare": "B4-17",
+      "bas": 29.103,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Vinçler evin çevresini kuşatmış"
+    },
+    {
+      "replik": 8,
+      "kare": "B5-15",
+      "bas": 35.127,
+      "kart": null,
+      "hareket": "left",
+      "neden": "Zeynep teklifin büyüklüğüne şaşırır"
+    },
+    {
+      "replik": 9,
+      "kare": "B5-16",
+      "bas": 38.219,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Baba arsanın önemini açıklar"
+    },
+    {
+      "replik": 10,
+      "kare": "B5-13",
+      "bas": 42.715,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Zeynep kardeşlerinin kararını sorup yanıtı dinler"
+    },
+    {
+      "replik": 12,
+      "kare": "B5-16",
+      "bas": 48.169,
+      "kart": null,
+      "hareket": "down",
+      "neden": "Babanın yüzü isteksizliğini ele verir"
+    },
+    {
+      "replik": 13,
+      "kare": "B5-17",
+      "bas": 50.642,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Yaşlı adam sığındığı kapıda yalnız"
+    },
+    {
+      "replik": 14,
+      "kare": "B5-18",
+      "bas": 57.0,
+      "kart": null,
+      "hareket": "right",
+      "neden": "Zeynep bağdaki huzurunu anlatır"
+    },
+    {
+      "replik": 15,
+      "kare": "B5-19",
+      "bas": 63.539,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Zeynep babasının elini tutarak destek verir"
+    },
+    {
+      "replik": 17,
+      "kare": "B5-15",
+      "bas": 70.993,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Kapı sesi masadaki konuşmayı keser"
+    },
+    {
+      "replik": 17,
+      "kare": "B5-20",
+      "bas": 73.996,
+      "kart": "Antreden Ada",
+      "hareket": "down",
+      "neden": "Ada antrede çantası ve makinesiyle görünür"
+    },
+    {
+      "replik": 18,
+      "kare": "B5-21",
+      "bas": 79.031,
+      "kart": null,
+      "hareket": "left",
+      "neden": "Zeynep tozlu kolu fark eder"
+    },
+    {
+      "replik": 19,
+      "kare": "B5-20",
+      "bas": 83.457,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada kapıda bahane arar"
+    },
+    {
+      "replik": 20,
+      "kare": "B5-21",
+      "bas": 87.942,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Nesrin'in seslendiği iki kardeş birlikte görünür"
+    },
+    {
+      "replik": 21,
+      "kare": "B5-22",
+      "bas": 93.223,
+      "kart": null,
+      "hareket": "down",
+      "neden": "Ada odasında kutuyu açar"
+    },
+    {
+      "replik": 22,
+      "kare": "B5-22",
+      "bas": 99.182,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada ilk satırdaki itirafı okur"
+    }
+  ],
+  "P3": [
+    {
+      "replik": 1,
+      "kare": "B5-23",
+      "bas": 0.0,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Makas fotoğraftaki küçük kızı kesiyor"
+    },
+    {
+      "replik": 2,
+      "kare": "B5-25",
+      "bas": 4.276,
+      "kart": null,
+      "hareket": "right",
+      "neden": "Lamba ve gölge geçmişi açar"
+    },
+    {
+      "replik": 2,
+      "kare": "B5-24",
+      "bas": 8.746,
+      "kart": "Yüzü görünmüyor",
+      "hareket": "down",
+      "neden": "Adamın sırtından masadaki saate iner"
+    },
+    {
+      "replik": 3,
+      "kare": "B5-25",
+      "bas": 13.337,
+      "kart": null,
+      "hareket": "out",
+      "neden": "Tek tabak ailenin dağılışını gösterir"
+    },
+    {
+      "replik": 4,
+      "kare": "B5-26",
+      "bas": 20.942,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Makas bırakılmış, iki küçük el yerinde"
+    },
+    {
+      "replik": 5,
+      "kare": "B5-27",
+      "bas": 25.545,
+      "kart": null,
+      "hareket": "up",
+      "neden": "Ada kâğıdı lambaya kaldırır"
+    },
+    {
+      "replik": 6,
+      "kare": "B5-27",
+      "bas": 29.311,
+      "kart": null,
+      "hareket": "down",
+      "neden": "Bakıştan eğri harflere iner"
+    },
+    {
+      "replik": 7,
+      "kare": "B5-27",
+      "bas": 35.137,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Kızın kimliği Ada'yı düşündürür"
+    },
+    {
+      "replik": 8,
+      "kare": "B5-28",
+      "bas": 38.738,
+      "kart": null,
+      "hareket": "right",
+      "neden": "Ada kutuyu yatağın altına iter"
+    },
+    {
+      "replik": 9,
+      "kare": "B5-29",
+      "bas": 42.08,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada çekinerek sorar ve izin bekler"
+    },
+    {
+      "replik": 11,
+      "kare": "B5-30",
+      "bas": 46.183,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Baba çocuk sayısı sorusunu dinler"
+    },
+    {
+      "replik": 13,
+      "kare": "B5-31",
+      "bas": 52.365,
+      "kart": null,
+      "hareket": "left",
+      "neden": "Zeynep Ada'nın açıklamasını dinler"
+    },
+    {
+      "replik": 14,
+      "kare": "B5-30",
+      "bas": 55.014,
+      "kart": null,
+      "hareket": "up",
+      "neden": "Baba anılmayan isimleri hatırlar"
+    },
+    {
+      "replik": 15,
+      "kare": "B5-31",
+      "bas": 61.075,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Zeynep kırgınlığın nedenini sorup babasını dinler"
+    },
+    {
+      "replik": 17,
+      "kare": "B5-29",
+      "bas": 68.293,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada fotoğrafı doğrudan babasına sorar"
+    },
+    {
+      "replik": 18,
+      "kare": "B5-30",
+      "bas": 71.534,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Baba fotoğrafı gördüğünü inkâr eder"
+    },
+    {
+      "replik": 19,
+      "kare": "B5-32",
+      "bas": 73.754,
+      "kart": null,
+      "hareket": "up",
+      "neden": "Saatten arkada donakalan Ada'ya yükselir"
+    },
+    {
+      "replik": 20,
+      "kare": "B5-31",
+      "bas": 80.951,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Zeynep Ada'yı süzer ve cevabını dinler"
+    },
+    {
+      "replik": 22,
+      "kare": "B5-33",
+      "bas": 86.262,
+      "kart": null,
+      "hareket": "right",
+      "neden": "Penceredeki sarı yaprak karanlığa düşer"
+    },
+    {
+      "replik": 23,
+      "kare": "B5-34",
+      "bas": 91.878,
+      "kart": null,
+      "hareket": "in",
+      "neden": "Ada fotoğrafı ışığa tutar"
+    },
+    {
+      "replik": 24,
+      "kare": "B5-02",
+      "bas": 95.39,
+      "kart": "Birinden geriye",
+      "hareket": "in",
+      "neden": "Son soru kesik siluette kalır"
+    }
+  ]
+}

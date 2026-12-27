@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,1,1,0,0,100,100,0,0,1,5,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:02.07,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Birini makasla kesmişler.
+Dialogue: 0,0:00:02.07,0:00:04.15,Sub,,0,0,150,,Sadece elleri kalmış.
+Dialogue: 0,0:00:04.42,0:00:06.28,Nar,,0,0,150,,Cuma, okul çıkışı. Dolap Sokağı.
+Dialogue: 0,0:00:06.28,0:00:10.26,Nar,,0,0,150,,Ada vestiyerdeki yedek anahtarla girmiş,
+Dialogue: 0,0:00:10.26,0:00:12.48,Nar,,0,0,150,,gömme dolapta bir kutu bulmuş.
+Dialogue: 0,0:00:12.75,0:00:14.36,Sub,,0,0,150,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Herkes yerinde duruyor.
+Dialogue: 0,0:00:14.36,0:00:16.18,Sub,,0,0,150,,Bir tek onu çıkarmışlar.
+Dialogue: 0,0:00:16.20,0:00:18.85,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Elleri hâlâ babasının dizine sarılı.
+Dialogue: 0,0:00:19.12,0:00:21.61,Nar,,0,0,0,,Film makinesini kaldırıp bir kare çekiyor.
+Dialogue: 0,0:00:21.61,0:00:24.77,Nar,,0,0,0,,Yangın duvarının dibine sarı bir yaprak düşüyor.
+Dialogue: 0,0:00:25.04,0:00:27.58,Sub,,0,0,150,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Mektuplar da var. Altındaki imza...
+Dialogue: 0,0:00:27.58,0:00:29.75,Sub,,0,0,150,,Ali Rıza. Babamın adı.
+Dialogue: 0,0:00:30.02,0:00:32.04,Nar,,0,0,150,,Hava kararmadan kutuyu çantasına
+Dialogue: 0,0:00:32.04,0:00:33.45,Nar,,0,0,150,,koyup kapıyı kilitliyor.
+Dialogue: 0,0:00:33.45,0:00:35.35,Nar,,0,0,150,,Kadıköy'de gün batmış.
+Dialogue: 0,0:00:36.02,0:00:39.74,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Defne aradı. Bu akşamki davet ertelenmiş.
+Dialogue: 0,0:00:39.74,0:00:42.12,Sub,,0,0,0,,Emre'yle yemeğe de gelmiyorlar.
+Dialogue: 0,0:00:42.14,0:00:43.97,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Hayırlısı, Nesrin.
+Dialogue: 0,0:00:43.97,0:00:46.31,Sub,,0,0,0,,Bir akşam da sessiz otururuz.
+Dialogue: 0,0:00:46.33,0:00:48.78,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Baba, yalnız konuşabilir miyiz?
+Dialogue: 0,0:00:48.78,0:00:51.48,Sub,,0,0,0,,Salı akşamına sadece dört gün kaldı.
+Dialogue: 0,0:00:51.50,0:00:53.20,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Dün akşam da konuştuk, Lara.
+Dialogue: 0,0:00:53.20,0:00:56.17,Sub,,0,0,0,,O ev satılmayacak, cevabım değişmedi.
+Dialogue: 0,0:00:56.20,0:00:57.99,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Bir kere de dinlemeden kesmesen...
+Dialogue: 0,0:00:57.99,0:00:59.96,Sub,,0,0,0,,Altmış milyon az para değil...
+Dialogue: 0,0:01:00.23,0:01:01.27,Nar,,0,0,0,,Zil çalıyor.
+Dialogue: 0,0:01:01.27,0:01:02.67,Nar,,0,0,0,,Nesrin sağ bileğindeki
+Dialogue: 0,0:01:02.67,0:01:04.64,Nar,,0,0,0,,tek bileziği düzeltip açıyor.
+Dialogue: 0,0:01:04.64,0:01:06.15,Nar,,0,0,0,,Eşikte Zeynep.
+Dialogue: 0,0:01:06.42,0:01:07.34,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Zeynep?
+Dialogue: 0,0:01:07.34,0:01:10.54,Sub,,0,0,0,,Kızım, haber vermeden nereden çıktın bu saatte?
+Dialogue: 0,0:01:10.56,0:01:12.09,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Trenle geldim, anne.
+Dialogue: 0,0:01:12.09,0:01:14.36,Sub,,0,0,0,,Telaşlanmayın diye haber vermedim.
+Dialogue: 0,0:01:14.38,0:01:17.31,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Bir şey mi oldu? Kocanla bir sıkıntı mı var?
+Dialogue: 0,0:01:17.33,0:01:21.32,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Yok anne, bağda her şey yolunda, çok iyiyiz.
+Dialogue: 0,0:01:21.32,0:01:23.02,Sub,,0,0,0,,Babamı göresim geldi.
+Dialogue: 0,0:01:23.04,0:01:25.90,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Hoş geldin kızım. Hiç söylemedin geleceğini.
+Dialogue: 0,0:01:25.92,0:01:28.61,Sub,,0,0,0,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Neyse... Sonra konuşuruz, baba.
+Dialogue: 0,0:01:28.88,0:01:29.97,Nar,,0,0,0,,Lara çıkıyor.
+Dialogue: 0,0:01:29.97,0:01:33.27,Nar,,0,0,0,,Nesrin mutfağa geçince baba kız yalnız kalıyor.
+Dialogue: 0,0:01:33.54,0:01:34.34,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Baba...
+Dialogue: 0,0:01:34.34,0:01:36.16,Sub,,0,0,0,,Pazartesi telefonda söylediğinden
+Dialogue: 0,0:01:36.16,0:01:38.00,Sub,,0,0,0,,beri içim rahat değil.
+Dialogue: 0,0:01:38.02,0:01:39.68,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sesini alçalt, kızım.
+Dialogue: 0,0:01:39.68,0:01:41.61,Sub,,0,0,0,,Bu evde kimse bilmiyor.
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}5. Bölüm · Fotoğraf (1/3)

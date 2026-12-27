@@ -34,6 +34,10 @@ for i,p in sorted(F.items()):
         for (x,y),(u,v) in zip(P,P[1:]):
             n=max(2,int(np.hypot(u-x,v-y)/5))
             for k in range(n): q=(int(x+(u-x)*k/n),int(y+(v-y)*k/n)); cv2.ellipse(im,q,(3,2),65,0,360,(20,35,45),2,cv2.LINE_AA); cv2.ellipse(im,q,(3,2),65,0,360,(70,175,215),1,cv2.LINE_AA)
+    if i==32:                                          # Ada'nın eteği → pantolon (pileler silinir, bacak çizgisi)
+        m=np.zeros(im.shape[:2],np.uint8); cv2.fillPoly(m,[np.array([(555,737),(596,735),(601,788),(606,791),(608,818),(554,818)])],255); m=cv2.GaussianBlur(m,(3,3),0)
+        c=np.median(im[745:812,560:594].reshape(-1,3),0); b=np.clip(c+(im.astype(float)-cv2.medianBlur(im,5))*.5,0,255); im=karis(im,b,m)
+        cv2.polylines(im,[np.array([(573,752),(575,780),(577,819)])],False,(34,34,32),2,cv2.LINE_AA)
     if i==4:                                           # ayakkabı beyaz spor ayakkabı
         m=np.zeros(im.shape[:2],np.uint8); cv2.fillPoly(m,[np.array([(57,1104),(68,1090),(88,1078),(98,1056),(112,1042),(128,1044),(141,1052),(121,1076),(124,1096),(112,1108),(84,1112),(62,1112)])],255); m=cv2.GaussianBlur(m,(5,5),0)
         g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(float); g=np.interp(cv2.GaussianBlur(g,(0,0),.8),[0,22,45,80,255],[12,60,165,205,225]); b=np.stack([g*.88,g*.95,g],-1)

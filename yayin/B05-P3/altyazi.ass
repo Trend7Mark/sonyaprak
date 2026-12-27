@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,1,1,0,0,100,100,0,0,1,5,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:03.89,Sub,,0,0,140,,{\c&H7FC8F0&}ALİ RIZA BEY:{\c&HFFFFFF&} Kızımı fotoğraftan ben kestim. Kendi elimle.
+Dialogue: 0,0:00:04.56,0:00:05.91,Nar,,0,0,0,,Yüz yıl önce.
+Dialogue: 0,0:00:05.91,0:00:08.85,Nar,,0,0,0,,Petrol lambasının ışığında yaşlı bir adam.
+Dialogue: 0,0:00:08.85,0:00:11.35,Nar,,0,0,0,,Yüzü görünmüyor; yalnız sırtı,
+Dialogue: 0,0:00:11.35,0:00:13.35,Nar,,0,0,0,,elleri ve cep saati.
+Dialogue: 0,0:00:13.62,0:00:15.72,Sub,,0,0,150,,{\c&H7FC8F0&}ALİ RIZA BEY:{\c&HFFFFFF&} Bu evi son paramla aldım.
+Dialogue: 0,0:00:15.72,0:00:18.67,Sub,,0,0,150,,Kalan çocuklarım bir çatı altında dursun diye.
+Dialogue: 0,0:00:18.67,0:00:20.85,Sub,,0,0,150,,Sofrada kimse kalmadı.
+Dialogue: 0,0:00:21.22,0:00:23.54,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA BEY:{\c&HFFFFFF&} Makas ellerine gelince durdum.
+Dialogue: 0,0:00:23.54,0:00:25.16,Sub,,0,0,0,,Onları kesemedim.
+Dialogue: 0,0:00:25.82,0:00:29.32,Nar,,0,0,0,,Bugün. Ada sararmış kâğıdı lambaya tutuyor.
+Dialogue: 0,0:00:29.59,0:00:32.67,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Harfleri eğri büğrü, ilkokul çocuğu gibi.
+Dialogue: 0,0:00:32.67,0:00:35.40,Sub,,0,0,0,,Yeni yazıyı yaşlanınca öğrenmiş olmalı.
+Dialogue: 0,0:00:35.42,0:00:38.75,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Kızım diyor. Ama hangisi olduğunu yazmamış.
+Dialogue: 0,0:00:39.02,0:00:42.09,Nar,,0,0,140,,Kutuyu yatağının altına saklayıp salona çıkıyor.
+Dialogue: 0,0:00:42.36,0:00:44.84,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Baba... sana bir şey sorabilir miyim?
+Dialogue: 0,0:00:44.86,0:00:46.44,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sor bakalım, kızım.
+Dialogue: 0,0:00:46.46,0:00:48.15,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Büyük dedemin babasının...
+Dialogue: 0,0:00:48.15,0:00:50.60,Sub,,0,0,0,,Ali Rıza Bey'in kaç çocuğu varmış?
+Dialogue: 0,0:00:50.62,0:00:52.62,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Nereden çıktı şimdi bu, Ada?
+Dialogue: 0,0:00:52.65,0:00:55.27,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Hep o ev konuşuluyor ya. Merak ettim.
+Dialogue: 0,0:00:55.29,0:00:58.17,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Beş. Bir oğlan, dört kız.
+Dialogue: 0,0:00:58.17,0:01:01.33,Sub,,0,0,0,,Ama babam evde hepsinin adını anmazdı.
+Dialogue: 0,0:01:01.36,0:01:04.13,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Neden, baba? Ne yapmışlar ki?
+Dialogue: 0,0:01:04.15,0:01:06.36,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Eski kırgınlıklar, Zeynep.
+Dialogue: 0,0:01:06.36,0:01:08.55,Sub,,0,0,0,,Sorduğumda o da susardı.
+Dialogue: 0,0:01:08.57,0:01:10.33,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Onlardan kalma bir aile fotoğrafı
+Dialogue: 0,0:01:10.33,0:01:11.79,Sub,,0,0,0,,gördün mü hiç, baba?
+Dialogue: 0,0:01:11.81,0:01:13.76,Sub,,0,0,150,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Hayır kızım. Görmedim.
+Dialogue: 0,0:01:14.03,0:01:16.40,Nar,,0,0,150,,Ali Rıza cep saatini çıkarıp bakıyor.
+Dialogue: 0,0:01:16.40,0:01:17.94,Nar,,0,0,150,,Ada donup kalıyor.
+Dialogue: 0,0:01:17.94,0:01:20.96,Nar,,0,0,150,,Babası yalan söylerken hep saatine bakar.
+Dialogue: 0,0:01:21.23,0:01:21.98,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Ada...
+Dialogue: 0,0:01:21.98,0:01:24.99,Sub,,0,0,0,,Sen bugün Dolap Sokağı'ndaki eve mi gittin?
+Dialogue: 0,0:01:25.01,0:01:26.27,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Hayır abla.
+Dialogue: 0,0:01:26.54,0:01:28.07,Nar,,0,0,0,,Ada odasına dönüyor.
+Dialogue: 0,0:01:28.07,0:01:29.97,Nar,,0,0,0,,Pencerenin önünden sarı bir yaprak
+Dialogue: 0,0:01:29.97,0:01:31.89,Nar,,0,0,0,,geçip karanlığa düşüyor.
+Dialogue: 0,0:01:32.16,0:01:33.65,Sub,,0,0,0,,{\c&H7FC8F0&}ADA:{\c&HFFFFFF&} Babam onu biliyor.
+Dialogue: 0,0:01:33.92,0:01:35.44,Nar,,0,0,0,,Dört kız kardeş.
+Dialogue: 0,0:01:35.44,0:01:38.66,Nar,,0,0,0,,Birinden geriye yalnız elleri kalmış.
+Dialogue: 0,0:01:38.66,0:01:41.01,Nar,,0,0,0,,Fotoğraftan kesilen kız kim?
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}5. Bölüm · Fotoğraf (3/3)
+Dialogue: 1,0:01:40.97,0:01:44.17,Nar,,0,0,0,,{\an8\fs54\bord5\pos(540,190)\fad(500,500)}Fotoğraftan kesilen kız\Nsence kim?
