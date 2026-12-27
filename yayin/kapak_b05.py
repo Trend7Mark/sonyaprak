@@ -20,13 +20,15 @@ K = [('1', 'kareler/B05-P3/B5-34.png', '“Birini makasla kesmişler.', 'Sadece 
 row = []
 for n, src, l1, l2 in K:
     im = big(src); k = {'1': 95, '2': 120, '3': 100}[n]     # görüntü aşağı: 'Bölüm 5' satırı yüzün/kartın üstüne binmesin
-    a = im.crop((0, 0, 1080, 8)).resize((1080, k)); b = im.crop((0, 0, 1080, 1920 - k)); im.paste(a, (0, 0)); im.paste(b, (0, k)); im = grad(im, 0, 300, 90, 90); im = grad(im, 300, 820, 90, 0); im = grad(im, 0, 700, 245, 0)
-    if n == '3': im = grad(im, 250, 420, 0, 150); im = grad(im, 420, 640, 150, 0); im = grad(im, 1000, 1500, 0, 205)
+    a = im.crop((0, 0, 1080, k)).transpose(Image.FLIP_TOP_BOTTOM); b = im.crop((0, 0, 1080, 1920 - k)); im.paste(a, (0, 0)); im.paste(b, (0, k)); im = grad(im, 0, 300, 90, 90); im = grad(im, 300, 820, 90, 0); im = grad(im, 0, 700, 245, 0)
+    if n == '3': im = grad(im, 250, 420, 0, 150); im = grad(im, 420, 640, 150, 0)
+    if n == '2': im = grad(im, 0, 130, 255, 235); im = grad(im, 130, 300, 235, 0)     # aynalanan tavan görünmesin
+    im = grad(im, 1050, 1500, 0, 205)     # üç kapakta da: yoksa 1500'de sert çizgi kalıyor
     im = grad(im, 1500, 1920, 205, 245)
     d = ImageDraw.Draw(im)
     ctext(d, 300, 'SON YAPRAK', font(118, b=True), cream)
     ctext(d, 440, f'Bölüm 5  ·  Parça {n}', font(46, i=True), gold)
-    y = 1490 if n == '3' else 1400
+    y = {'1': 1480, '2': 1550, '3': 1490}[n]
     ctext(d, y, l1, font(56, i=True), cream); ctext(d, y + 80, l2, font(56, i=True), cream)
     im.save(f'{O}B05-P{n}-kapak.png'); im.save(f'{O}B05-P{n}-kapak.jpg', quality=93)
     g = im.crop((0, 240, 1080, 1680)).resize((450, 600)); f = im.resize((338, 600))

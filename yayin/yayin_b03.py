@@ -74,6 +74,7 @@ def tile(clip, length, xf=0.08):
         out = np.concatenate([out[:-f], out[-f:] * (1 - r) + clip[:f] * r, clip[f:]])
     return out[:length]
 def put(name, t0, t1=None, gain=-20, fade=0.6, loop=False):
+    if loop: return      # sürekli fon (rüzgâr, saat, ortam) konuşmanın arkasında uğultu gibi duyuluyor: kullanılmıyor
     c = load(f'{SFX}/{name}.mp3')
     nz = c[np.abs(c) > 1e-4]
     c = c / (np.sqrt(np.mean(nz ** 2)) + 1e-9)     # ham dosyalar çok farklı seviyede: önce RMS 0 dBFS'e, gain = hedef RMS
@@ -100,8 +101,13 @@ else:
 mix = bed.copy(); mix[:len(voice)] += voice
 mix = mix[:int(TOTAL * SR)]
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
-                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), '-ac', '2', '-c:a', 'pcm_s16le', f'{SP}/mix.wav'],
+                '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', str(SR), '-ac', '2', '-c:a', 'pcm_s16le', f'{SP}/p{N_}mix.wav'],
                input=mix.astype(np.float32).tobytes(), check=True)
+if os.environ.get('SADECE_SES'):     # görüntüye dokunmadan yalnız sesi değiştir
+    for ek in ('yayin', 'yayin-hafif'):
+        v = f'{OUTD}/B03-parca{N_}-{ek}.mp4'; t = v.replace('.mp4', '-temiz.mp4')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', v, '-i', f'{SP}/p{N_}mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', t], check=True)
+    sys.exit()
 
 # ---- altyazı (replik içinde parçalar karakter oranıyla zamanlanır)
 def ts(x): return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
@@ -188,7 +194,7 @@ for k in range(1, len(parts)):
     off += parts[k - 1][1] - XF
     flt.append(f"[{last}][{k}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[v{k}]"); last = f'v{k}'
 flt.append(f"[{last}]subtitles={OUTD}/altyazi.ass,fade=t=out:st={TOTAL - 1.2:.2f}:d=1.2[vout]")
-subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-i', f'{SP}/mix.wav',
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-i', f'{SP}/p{N_}mix.wav',
                 '-filter_complex', ';'.join(flt), '-map', '[vout]', '-map', f'{len(parts)}:a',
                 '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-preset', 'medium', '-crf', '21', '-c:a', 'aac', '-b:a', '192k', '-shortest',
                 '-movflags', '+faststart', f'{OUTD}/B03-parca{N_}-yayin.mp4'], check=True)
