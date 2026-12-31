@@ -27,7 +27,7 @@ for l in open('../B06-ABONE-ETIKETLI.txt'):
     m=re.match(r'\[([A-ZİĞÜŞÖÇ ]+)\] (.*)',l)
     if part and m: P[part].append((m[1],re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip()))
 cache={}
-DB={'Yemekten önce':1.5,'Herkes ayağını':1.5,'Sus, Zeynep':3,'Parayı bölüş':1.5,'Kendi ayaklarımın':-1.5,'Hepiniz kendi':1,'Evde herkes':2,'Ev giderse':-1,'Dörde üç':-2,'Üçe üç':2,'Tamam, gitmiyorum':-1.5,'O bölümde':-1.5,'Sakın evde':-2,'Pazartesi, okul':1}   # Neon'un dinleme raporuna göre seviye düzeltmeleri (dB)
+DB={'Yemekten önce':1.5,'Herkes ayağını':1.5,'Sus, Zeynep':1.5,'Parayı bölüş':1.5,'Kendi ayaklarımın':-1.5,'Hepiniz kendi':1,'Evde herkes':2,'Ev giderse':-1,'Dörde üç':-2,'Üçe üç':2,'Tamam, gitmiyorum':-1.5,'O bölümde':-1.5,'Sakın evde':-2,'Pazartesi, okul':1}   # Neon'un dinleme raporuna göre seviye düzeltmeleri (dB)
 def bol(s,mine):
     # anlatıcı: kelime zamanı yok; sessizlik uzunluğu + beklenen süreyle en iyi sınırlar (DP)
     n=int(.02*SR); e=np.array([np.abs(s[i:i+n]).max()<0.006 for i in range(0,len(s),n)]); g=[];i=0
@@ -73,7 +73,17 @@ def es(bas,oran,ek):
         while j<len(q) and q[j]<.006: j+=1
         r.append((j-i,i)); i=max(j,i+1)
     L_,i=max(r); o=m-w+(i+L_//2)*n; print('  es',bas,round(o/SR,2),'boşluk',round(L_*.02,2)); cache[k]=np.concatenate([c[:o],np.zeros(int(ek*SR),np.float32),c[o:]])
-es('Nil donup',len('Nil donup kalıyor.')/110,.8); es('Camın dışından',.73,.5)
+# yeniden kaydedilen replikler (31 Ara)
+def yeni(f,a,b,ref):
+    z=load(f); A,B=tight(z,a,b or len(z)/SR); z=z[int(A*SR):int(B*SR)]; return np.clip(z*(rms(ref)/rms(z)),-1,1)
+def an(bas): return next(k for k in cache if k[1].startswith(bas))
+Y='B06/anlatici-yeni.mp3'
+k=an('Pazartesi, okul'); cache[k]=yeni(Y,0,7.6,cache[k])
+k=an('Masa altında'); cache[k]=yeni(Y,9.5,None,cache[k])
+k=an('Sus, Zeynep'); cache[k]=yeni('B06/ali-sus.mp3',0,None,cache[k])
+es('Nil donup',len('Nil donup kalıyor.')/110,.8)
+k=an('Nil donup'); c=cache[k]; cut=int(2.0*SR); cache[k]=np.concatenate([yeni(Y,7.6,9.5,c),np.zeros(int(1.3*SR),np.float32),c[cut:][np.argmax(np.abs(c[cut:])>.006):]])
+es('Camın dışından',.73,.5)
 json.dump(tab,open('B06/tablo.json','w'),ensure_ascii=False)
 for n,L in P.items():
     d=f'B06-P{n}'; os.makedirs(d,exist_ok=True)
