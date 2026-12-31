@@ -86,7 +86,8 @@ ANATOMY: two hands with five clearly separated fingers each, two feet, normal ad
 | Zeynep | karakterler/zeynep.png | ✅ v2 |
 | Lara | karakterler/lara.png | ✅ v2 |
 | Ada | karakterler/ada.png | ✅ v1 |
-| Nil, Nour | — | Henüz çizilmedi (tekrar eden karakterler) |
+| Nil | karakterler/nil.png | ✅ v1 onaylı (31 Ara; Neon'un görsel aracıyla çizildi) |
+| Nour | — | Henüz çizilmedi |
 | Kenan | — | Gemini görünümü (B01-P3): koyu geriye taranmış saç, şakaklarda kır; kır sakal; siyah balıkçı yaka, antrasit takım, kulakta kulaklık |
 
 ---
@@ -141,6 +142,7 @@ ElevenLabs kütüphanesinden seçilecek. Türkçe, popüler, ek ücretsiz sesler
 | Kenan | Kalın erkek sesi, kendinden emin | **Ahmet – Steady, Confident · `ZsYcqahfiS2dy4J6XYC5`** ✅ | [confident] |
 | Lara | Genç kadın sesi, soğuk/alaycı | **Ece – Soft and Soulful · `3svfamWEHSN9U9bBYWGK`** ✅ (B02) | [cold] [sarcastic] |
 | Müdür (yalnız B1) | Orta yaş erkek, kibar ama soğuk bürokrat | **Orhan – Expressive Istanbul Actor · `y6X1mFgtBqHFtQwrOezf`** ✅ | [cold] |
+| Nil | Genç kadın, tedirgin, dik başlı | **Gamze – Warm Turkish Narrator · `b1LfWQw2HwiCIFaJIwkb`** ✅ (kullanıcı onayı, B06) | [nervous] |
 | Nour Abdelwahab | Kadın, sakin; Türkçesi Fransız ve Arap aksanlı, eski kelimeler kullanıyor | — | [calm] |
 
 > Ses kadrosu kilitlendi (7 Aralık 2026, B01 replik denemesiyle onaylandı). 8 Aralık: Anlatıcı, Ali Rıza, Müdür değişti; kullanıcının kendi denemesinde spiker gibi duyuldular. **Ders:** ses seçerken önizlemeye ve kullanım sayısına değil, tanıtımına bak; "haber, belgesel, reklam, anlatıcı" sesleri karakter için kullanılmaz. Dublaj, tiyatro, oyuncu sesleri ara ve her zaman karakterin repliğiyle dene. Stability 30–35 (Creative). Model: eleven_v4. Seçilen ses bir daha değişmez. Boş kalanlar (Ali Rıza Bey, Lara, Nour) ilk göründükleri bölümden önce aynı yolla seçilir: 3 aday → önizleme → replik denemesi → onay. Adaylar: `ses/ADAYLAR.md`, denemeler: `ses/deneme/`.
