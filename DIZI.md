@@ -203,3 +203,9 @@ Not: Neon girişi yalnızca o bulut oturumunda geçerli; yeni oturumda giriş ba
 
 ## Instagram yayını (26 Ara 2026)
 Hesap: @sonyaprak.dizi. Claude `yayin/instagram.py` ile paylaşır: `onizle` → `yukle` (paylaşmaz) → kullanıcı onayı → `yayinla`. Her paylaşımdan önce onay şart. Anahtar ortamın ağ sırlarında. B01–B03 (9 parça) kullanıcı tarafından paylaşıldı; kayıt `yayin/instagram-kayit.json`. Yorumu sabitleme, öne çıkanlar ve konum elle yapılır.
+
+## 6. bölüm "Oylama" (31 Aralık'ta üretildi)
+- Olay: Ada, Nil'in okulu dondurup kafede çalıştığını öğrenir. Aynı akşam sekiz kişi ilk kez aynı masadadır. Ev satışı oylanır: üçe üç, son söz Nesrin'de.
+- Oylar: Satılsın: Emre, Lara, Nil. Satılmasın: Ali Rıza, Zeynep, Ada. Defne'nin oyu sayılmaz. Teklif ertesi akşam (salı) biter.
+- Kıyafet: Ada yeşil okul kazağı; Nil kiremit kapüşonlu (kafede yeşil önlük); Ali Rıza açık mavi gömlek, lacivert kravat, kahverengi yelek; Nesrin mavi hırka; Zeynep hardal balıkçı yaka; Emre açık gri gömlek; Defne pembe bluz; Lara bordo balıkçı yaka.
+- Bilinen küçük kusurlar: B6-23'te cep saati zinciri ters tarafta ve sofra iki kişilik; B6-32'de Emre'nin elinde kaşık var.

@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1
+Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,1,1,0,0,100,100,0,0,1,5,1,2,80,80,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:02.68,Sub,,0,0,150,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Yarın akşam altmış milyon uçup gidecek,
+Dialogue: 0,0:00:02.68,0:00:05.17,Sub,,0,0,150,,biz hâlâ eski duvar konuşuyoruz!
+Dialogue: 0,0:00:05.44,0:00:07.28,Nar,,0,0,0,,Masanın başında Ali Rıza,
+Dialogue: 0,0:00:07.28,0:00:09.42,Nar,,0,0,0,,karşısında Emre'yle Defne.
+Dialogue: 0,0:00:09.42,0:00:12.11,Nar,,0,0,0,,Tencere ortada, yemek soğuyor.
+Dialogue: 0,0:00:12.38,0:00:14.42,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} O eski duvar dediğiniz yer, dedemin
+Dialogue: 0,0:00:14.42,0:00:17.34,Sub,,0,0,0,,babasının son parasıyla aldığı tek sığınak.
+Dialogue: 0,0:00:17.36,0:00:18.90,Sub,,0,0,150,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Yüz yıl geçti, baba.
+Dialogue: 0,0:00:18.90,0:00:22.64,Sub,,0,0,150,,Ev boş, çatısı akıyor, her yıl vergisi çıkıyor.
+Dialogue: 0,0:00:22.66,0:00:25.57,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Kimse keyfinden konuşmuyor, Ali Rıza amca.
+Dialogue: 0,0:00:25.57,0:00:28.19,Sub,,0,0,0,,Bu devirde geçinmek kolay değil.
+Dialogue: 0,0:00:28.21,0:00:29.61,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Çocuklar, lütfen.
+Dialogue: 0,0:00:29.61,0:00:32.46,Sub,,0,0,0,,Sesinizi yükseltmeden, kırmadan konuşun.
+Dialogue: 0,0:00:32.48,0:00:34.08,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Altmış milyon bölünür,
+Dialogue: 0,0:00:34.08,0:00:36.57,Sub,,0,0,0,,iki yılda borca harca erir gider.
+Dialogue: 0,0:00:36.57,0:00:38.25,Sub,,0,0,0,,Ama bir çatı kalır.
+Dialogue: 0,0:00:38.27,0:00:40.10,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Başınız sıkıştığında döneceğiniz
+Dialogue: 0,0:00:40.10,0:00:42.51,Sub,,0,0,0,,son kapıyı kendi elinizle yıkmayın.
+Dialogue: 0,0:00:42.53,0:00:45.68,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Başımız zaten sıkıştı, baba! Görmüyor musun?
+Dialogue: 0,0:00:45.70,0:00:48.53,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Herkes ayağını yorganına göre uzatır, Emre.
+Dialogue: 0,0:00:48.53,0:00:50.53,Sub,,0,0,0,,Otuz yıl dürüstçe yaşadım.
+Dialogue: 0,0:00:50.80,0:00:52.28,Nar,,0,0,150,,Masa altında Emre'nin
+Dialogue: 0,0:00:52.28,0:00:54.49,Nar,,0,0,150,,sol bileğindeki saat titriyor.
+Dialogue: 0,0:00:54.49,0:00:56.25,Nar,,0,0,150,,Denetime beş gün kaldı.
+Dialogue: 0,0:00:56.25,0:00:58.07,Nar,,0,0,0,,Gözünü babasına dikiyor.
+Dialogue: 0,0:00:58.55,0:01:00.92,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Hep dürüst oldun, ne kazandın?
+Dialogue: 0,0:01:01.39,0:01:03.37,Nar,,0,0,0,,Masa bir anda buz kesiyor.
+Dialogue: 0,0:01:03.37,0:01:05.37,Nar,,0,0,150,,Zeynep'in eli bardağı sıkıyor.
+Dialogue: 0,0:01:05.37,0:01:07.50,Nar,,0,0,150,,Gerçeği bir tek o biliyor.
+Dialogue: 0,0:01:07.77,0:01:10.64,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Emre! Ağzından çıkanı kulağın duysun!
+Dialogue: 0,0:01:10.66,0:01:11.40,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Ne var abla?
+Dialogue: 0,0:01:11.40,0:01:13.13,Sub,,0,0,0,,Kendi isteğiyle emekli oldu,
+Dialogue: 0,0:01:13.13,0:01:15.70,Sub,,0,0,0,,dışarıdaki dertten haberi bile yok!
+Dialogue: 0,0:01:15.72,0:01:17.15,Sub,,0,0,0,,{\c&H7FC8F0&}ZEYNEP:{\c&HFFFFFF&} Hiçbir şey bilmiyorsun!
+Dialogue: 0,0:01:17.15,0:01:18.92,Sub,,0,0,0,,Babam o işten neden...
+Dialogue: 0,0:01:19.19,0:01:21.79,Nar,,0,0,0,,Ali Rıza başını kaldırıp Zeynep'e bakıyor.
+Dialogue: 0,0:01:21.79,0:01:25.64,Nar,,0,0,0,,Tek bir ağır bakış. Zeynep yutkunup susuyor.
+Dialogue: 0,0:01:25.91,0:01:28.13,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Sus, Zeynep.
+Dialogue: 0,0:01:28.75,0:01:31.87,Sub,,0,0,0,,{\c&H7FC8F0&}DEFNE:{\c&HFFFFFF&} Neden ne? Bizden bir şey mi saklıyorsunuz?
+Dialogue: 0,0:01:31.89,0:01:33.64,Sub,,0,0,0,,{\c&H7FC8F0&}ALİ RIZA:{\c&HFFFFFF&} Saklanan bir şey yok, Defne.
+Dialogue: 0,0:01:33.64,0:01:35.76,Sub,,0,0,0,,Yarın akşam arayıp hayır diyeceğim.
+Dialogue: 0,0:01:35.78,0:01:37.86,Sub,,0,0,0,,{\c&H7FC8F0&}NESRİN:{\c&HFFFFFF&} Ali Rıza, çocukların yüzüne bir bak...
+Dialogue: 0,0:01:37.86,0:01:39.19,Sub,,0,0,0,,En azından dinle.
+Dialogue: 0,0:01:39.21,0:01:40.73,Sub,,0,0,0,,{\c&H7FC8F0&}EMRE:{\c&HFFFFFF&} Baba, yalvarıyorum...
+Dialogue: 0,0:01:40.73,0:01:42.87,Sub,,0,0,0,,Bu evi satmaya mecburum.
+Dialogue: 0,0:01:42.89,0:01:44.86,Sub,,0,0,150,,{\c&H7FC8F0&}LARA:{\c&HFFFFFF&} Tek başına karar veremezsin, baba.
+Dialogue: 0,0:01:44.86,0:01:47.34,Sub,,0,0,150,,Herkes fikrini söylesin. Oylayalım!
+Dialogue: 1,0:00:00.00,0:00:04.00,Nar,,0,0,0,,{\an8\fs70\pos(540,180)\fad(400,600)}SON YAPRAK
+Dialogue: 1,0:00:00.30,0:00:04.00,Nar,,0,0,0,,{\an8\fs46\bord6\shad3\pos(540,270)\fad(400,600)}6. Bölüm · Oylama (2/3)

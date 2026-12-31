@@ -21,7 +21,7 @@ def load(path, sr=SR):
 voice = load(VOICE)
 RZ = json.load(open(f'{P}/ses/B06-P{N_}/replik-zamanlari.json'))
 # replikler arasına ek boşluk (Neon video raporu): P2 telefon çalma sesi için, P3 'Gece yarısı.' öncesi nefes
-GAP = {}   # {replik no: o replikten önce eklenecek saniye}
+GAP = {'3': {10: .2, 16: .35}}.get(N_, {})   # {replik no: o replikten önce eklenecek saniye}
 for i, r in enumerate(RZ): r.append(i + 1)
 voice = np.concatenate([np.zeros(int(.12 * SR), np.float32), voice])
 for r in RZ: r[1] += .12; r[2] += .12
@@ -45,7 +45,7 @@ pauses, k0 = [], None
 for k, v in enumerate(np.append(sil, False)):
     if v and k0 is None: k0 = k
     elif not v and k0 is not None:
-        if (k - k0) * 0.02 >= 0.22: pauses.append((k0 + k) / 2 * 0.02)
+        if (k - k0) * 0.02 >= 0.22: pauses.append(max((k0 + k) / 2 * .02, k * .02 - .2))
         k0 = None
 BAG = {'sarı', 'bir', 'gömme', 'yedek', 'kesilen', 'petrol', 'cep', 'yangın', 'altmış', 'dört', 'yüz', 'son', 'büyük', 'sağ', 'aile'}
 def sentences(t):
@@ -76,9 +76,19 @@ for i, (sp, tx) in enumerate(L):
         near = [p for p in pauses if bn[-1] + 0.5 < p < a1 - 0.3 and abs(p - est) < 0.9]
         bn.append(max(min(near, key=lambda p: abs(p - est)) + 0.05 if near else est, bn[-1] + 0.6))
     bn.append(min(ends[i] + 0.4, (starts[i + 1] - 0.05) if i + 1 < len(L) else DUR + 0.5)); KART.append((ch, bn))
+# Neon: ardışık repliklerde seviye/tını sıçraması. {parça: {replik: (dB, tiz dB)}}
+AYAR = {'1': {2: (-2, -1.5), 7: (-2, -1.5), 9: (-1, -1), 16: (1, 2), 19: (-1, 0)},
+        '2': {8: (0, -1), 10: (1.5, 2.5), 18: (2, 3), 20: (0, -1)},
+        '3': {10: (1.5, 2), 14: (-1, -1.5), 15: (-2, -1.5), 16: (1.5, 1), 17: (.5, 1.5), 18: (0, -1.5), 20: (-2, -2), 23: (1.5, 1)}}[N_]
+for no, (g, tiz) in AYAR.items():
+    r = RZ[no - 1]; a, b = int(r[1] * SR), int(r[2] * SR)
+    x = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', f'volume={g}dB,treble=g={tiz}:f=3000', '-f', 'f32le', '-'], input=voice[a:b].astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    x = np.frombuffer(x, np.float32); voice[a:a + len(x)] = x[:b - a]
 def bas(r, m=None):
     i = [q[4] for q in RZ].index(r)
     if not m: return max(0, starts[i] - 0.15) if i else 0.0
+    if m[0] == '~':   # kartın içindeki ilk duraklama: ikinci cümlede kes
+        t = bas(r, m[1:]); return next(p for p in pauses if p > t + .8) + .1
     ch, bn = KART[i]; return bn[[k for k, x in enumerate(ch) if m in x][0]]
 # ---- kare planı: Astra'nın planı + Claude ve Neon düzeltmeleri. (replik, kare, hareket, kırpım, kart metni)
 PL = json.load(open(f'{P}/yayin/B06-plan.json'))[N_]
@@ -135,7 +145,7 @@ ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920"
        "Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,1,0,0,0,100,100,0,0,1,4,1,2,80,80,330,1",
        "Style: Nar,DejaVu Serif,52,&H00B8E6F5,&H00FFFFFF,&H00101010,&H96000000,1,1,0,0,100,100,0,0,1,5,1,2,80,80,330,1",
        "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-LOWSUB = {x: 150 for x in ('B6-02', 'B6-06', 'B6-09', 'B6-17', 'B6-20', 'B6-33', 'B6-31', 'B6-30', 'B6-12')}
+LOWSUB = {x: 150 for x in ('B6-02', 'B6-06', 'B6-09', 'B6-17', 'B6-20', 'B6-33', 'B6-31', 'B6-30', 'B6-12', 'B6-25')}
 def shot_at(t): return [im for a, b, im in shots if a <= t < b][0] if t < TOTAL else shots[-1][2]
 for (s, _), (chunks, bounds) in zip(L, KART):
     for c, txt in enumerate(chunks):
@@ -145,7 +155,7 @@ for (s, _), (chunks, bounds) in zip(L, KART):
 ass.append(f"Dialogue: 1,{ts(0)},{ts(4)},Nar,,0,0,0,,{{\\an8\\fs70\\pos(540,180)\\fad(400,600)}}SON YAPRAK")
 ass.append(f"Dialogue: 1,{ts(0.3)},{ts(4)},Nar,,0,0,0,,{{\\an8\\fs46\\bord6\\shad3\\pos(540,270)\\fad(400,600)}}6. Bölüm · Oylama ({N_}/3)")
 if N_ == '3':   # bölüm sonu sorusu
-    ass.append(f"Dialogue: 1,{ts(DUR + 0.3)},{ts(TOTAL)},Nar,,0,0,0,,{{\\an8\\fs54\\bord5\\pos(540,190)\\fad(500,500)}}Nesrin hangi tarafı\\Nseçecek?")
+    ass.append(f"Dialogue: 1,{ts(DUR + 0.3)},{ts(TOTAL)},Nar,,0,0,0,,{{\\an8\\fs54\\bord5\\pos(500,170)\\fad(500,500)}}Nesrin hangi tarafı\\Nseçecek?")
 open(f'{OUTD}/altyazi.ass', 'w').write('\n'.join(ass) + '\n')
 
 def yol(im): return f'{P}/neon-kare-b06/{im}.png'
