@@ -27,7 +27,7 @@ for l in open('../B06-ABONE-ETIKETLI.txt'):
     m=re.match(r'\[([A-ZİĞÜŞÖÇ ]+)\] (.*)',l)
     if part and m: P[part].append((m[1],re.sub(r'\s*\[[^\]]+\]\s*',' ',m[2]).strip()))
 cache={}
-DB={}   # Neon'un dinleme raporuna göre seviye düzeltmeleri (dB)
+DB={'Yemekten önce':1.5,'Herkes ayağını':1.5,'Sus, Zeynep':3,'Parayı bölüş':1.5,'Kendi ayaklarımın':-1.5,'Hepiniz kendi':1,'Evde herkes':2,'Ev giderse':-1,'Dörde üç':-2,'Üçe üç':2,'Tamam, gitmiyorum':-1.5,'O bölümde':-1.5,'Sakın evde':-2,'Pazartesi, okul':1}   # Neon'un dinleme raporuna göre seviye düzeltmeleri (dB)
 def bol(s,mine):
     # anlatıcı: kelime zamanı yok; sessizlik uzunluğu + beklenen süreyle en iyi sınırlar (DP)
     n=int(.02*SR); e=np.array([np.abs(s[i:i+n]).max()<0.006 for i in range(0,len(s),n)]); g=[];i=0
@@ -65,6 +65,15 @@ for spk in dict.fromkeys(s for s,_ in TUM):
         B=quiet(s,b-0.03,T[i+1][0]+0.05) if i+1<len(T) else len(s)/SR
         A,B=tight(s,A,B); c=artik(s[int(A*SR):int(B*SR)])
         c=np.clip(c*10**(np.clip(20*np.log10(0.12/rms(c))*0.8,-3,10)/20),-1,1); cache[(spk,mine[i])]=c
+def es(bas,oran,ek):
+    k=next(k for k in cache if k[1].startswith(bas)); c=cache[k]; n=int(.02*SR); m=int(oran*len(c)); w=int(.9*SR)
+    q=[np.abs(c[i:i+n]).max() for i in range(m-w,m+w,n)]; r=[];i=0
+    while i<len(q):
+        j=i
+        while j<len(q) and q[j]<.006: j+=1
+        r.append((j-i,i)); i=max(j,i+1)
+    L_,i=max(r); o=m-w+(i+L_//2)*n; print('  es',bas,round(o/SR,2),'boşluk',round(L_*.02,2)); cache[k]=np.concatenate([c[:o],np.zeros(int(ek*SR),np.float32),c[o:]])
+es('Nil donup',len('Nil donup kalıyor.')/110,.8); es('Camın dışından',.73,.5)
 json.dump(tab,open('B06/tablo.json','w'),ensure_ascii=False)
 for n,L in P.items():
     d=f'B06-P{n}'; os.makedirs(d,exist_ok=True)
@@ -75,7 +84,10 @@ for n,L in P.items():
         if out:
             g=0.6 if 'ANLATICI' in (s,L[i-1][0]) else 0.35
             if x.startswith('Hep dürüst') or L[i-1][1].startswith('Hep dürüst'): g=0.8
-            if x.startswith('Sus, Zeynep'): g=0.6
+            o=L[i-1][1]
+            if x.startswith(('Sus, Zeynep','Parayı bölüş','Kendi ayakl','Ev giderse')): g=0.6
+            if o.startswith('Sus, Zeynep'): g=0.95
+            if o=='Abla...': g=0.75
             out.append(np.zeros(int(g*SR),np.float32)); t+=g
         f=min(int(0.01*SR),len(c)//2); c[:f]*=np.linspace(0,1,f); c[-f:]*=np.linspace(1,0,f)
         out.append(c); tim.append([s,round(t,3),round(t+len(c)/SR,3),x]); t+=len(c)/SR
