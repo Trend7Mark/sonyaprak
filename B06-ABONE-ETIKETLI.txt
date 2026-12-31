@@ -1,4 +1,4 @@
-SON YAPRAK · 6. BÖLÜM · "OYLAMA" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v2 (Neon + Claude kontrolü, onay bekliyor)
+SON YAPRAK · 6. BÖLÜM · "OYLAMA" · ABONE VERSİYONU · ETİKETLİ METİN · v2 (ONAYLANDI, 31 Aralık 2026)
 ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
 Zaman: 5. bölümün üç gün sonrası (Pazartesi 16.15 Kadıköy'de kafe önü → 19.15–19.55 Kadıköy dairesi, akşam yemeği). Teklif süresinin dolmasına bir gün var (Salı akşamı); Emre'nin denetimine beş gün. Yeni gün = yeni kıyafet (ADA-03, NIL-01, ALI-05, NES-05, ZEY-03, EMR-04, DEF-04, LAR-04).
 Açılış kalıbı: K (kavga; her parça karakter repliğiyle açılır). Son soru: Nesrin hangi tarafı seçecek?
