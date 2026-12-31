@@ -20,7 +20,8 @@ PLACE (all images): the dining room of B6-10.png at night: warm yellow lamp, nav
 CHARACTERS
 '''+'\n'.join('- '+C[k]+'.' for k in kim)+'\n\nIMAGE LIST\n\n'+'\n\n'.join(f'B6-{n:02d} · {s}' for n,_,_,s in L)+'''
 
-Make the images ONE BY ONE in this order. Start now with the first one only. When I write "next", make the next one. Before each image write its code (for example B6-'''+str(a)+''') in the chat, never inside the picture. Do not ask questions.
+DELIVERY
+Generate ALL '''+str(len(L))+''' images now, one after another, without stopping and without waiting for me. Do not ask questions and do not wait for "next". Each image is its own full 9:16 file. Then put all of them into ONE ZIP file named B06-PARCA-'''+str(p)+'''.zip and give me one download link. File names inside the ZIP: B6-'''+f'{a:02d}'+'''.png to B6-'''+f'{b:02d}'+'''.png, matching the codes above. Full original resolution, no resizing, no contact sheet. Before you make the ZIP, check that all '''+str(len(L))+''' files are there; make any missing one first.
 '''
     open(f'gemini-paket-b06/B06-PARCA-{p}-tek-prompt.txt','w').write(t)
     d=f'gemini-paket-b06/parca-{p}-ekler'; shutil.rmtree(d,ignore_errors=True); os.makedirs(d)
