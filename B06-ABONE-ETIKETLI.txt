@@ -1,0 +1,100 @@
+SON YAPRAK · 6. BÖLÜM · "OYLAMA" · ABONE VERSİYONU · ETİKETLİ METİN · TASLAK v2 (Neon + Claude kontrolü, onay bekliyor)
+ElevenLabs · Model: eleven_v4 · Her konuşmacı tek çekim, repliklerin arasında [pause] · Kurguda kesilip birleştirilir
+Zaman: 5. bölümün üç gün sonrası (Pazartesi 16.15 Kadıköy'de kafe önü → 19.15–19.55 Kadıköy dairesi, akşam yemeği). Teklif süresinin dolmasına bir gün var (Salı akşamı); Emre'nin denetimine beş gün. Yeni gün = yeni kıyafet (ADA-03, NIL-01, ALI-05, NES-05, ZEY-03, EMR-04, DEF-04, LAR-04).
+Açılış kalıbı: K (kavga; her parça karakter repliğiyle açılır). Son soru: Nesrin hangi tarafı seçecek?
+
+SESLER · 6. BÖLÜM
+ANLATICI      Tarkan – Deep, Expressive and Cinematic    [softly]
+ALİ RIZA      Seyfullah Kartal – Deep and Muffled        [quietly]
+NESRİN        Mimoza                                     [worried]
+ZEYNEP        Tomris                                     [calm]
+EMRE          Fatih Yıldırım                             [nervous]
+DEFNE         Gökçe Deniz                                [cheerful]
+LARA          Ece – Soft and Soulful                     [cold]
+ADA           Betül Tuna                                 [quietly]
+NİL           — SEÇİLECEK (3 aday → deneme → onay)       [nervous]     (yeni ses, 22 yaş)
+
+====================================================================
+PARÇA 1 · SAHNE 1–2 · Kadıköy'de kafe önü (16.15) + Kadıköy dairesi, Pazartesi akşamı (19.15) · 7 ses (ADA, NİL, ANLATICI, NESRİN, ZEYNEP, ALİ RIZA, EMRE)
+====================================================================
+
+[ADA] [firm] Senin şu an derste olman gerekmiyor mu, abla? Bu önlük ne?
+[NİL] [angry] Sesini alçalt! Ne işin var senin burada?
+[ANLATICI] [softly] Pazartesi, okul çıkışı. Kadıköy'de küçük bir kafe. Nil'in topladığı masaya sarı bir yaprak düşüyor.
+[ADA] [suspicious] Okul yolum burası. Geçen pazartesi de sınavım var demiştin.
+[NİL] [nervous] Arkadaşımın yerine bakıyorum, iki haftalık. Derslerim sabah bitti.
+[ADA] [quietly] Sabah ben çıkarken uyuyordun. Çantan da kapının arkasındaydı.
+[NİL] [shaky] Tamam, gitmiyorum! Bu dönem dondurdum, oldu mu?
+[ADA] [surprised] Dondurdun mu, bıraktın mı, abla?
+[NİL] [bitter] O bölümde boğuluyordum, Ada. Okuyup ne olacağım? Kendi paramı kazanmak istedim.
+[NİL] [worried] Sakın evde ağzından kaçırma. Babam duyarsa kalbine iner. Söz ver.
+[ADA] [quietly] Bu evde herkes benden susmamı istiyor. Söz veremem, abla.
+[ANLATICI] [softly] Nil donup kalıyor. [pause] Üç saat sonra, hava kararmış. Kadıköy'de büyük masa açılmış; sekiz kişi ilk kez aynı evde.
+[NESRİN] [cheerful] Kaç zaman sonra beş çocuğum birden aynı sofrada. Zeynep, şu tabakları uzat kızım.
+[ZEYNEP] [calm] Hafta sonu kalayım dedim, iyi ki kalmışım anne.
+[NESRİN] [worried] Emre'yle Defne de geldi sonunda. Ama yüzünüz niye asık, oğlum?
+[ALİ RIZA] [quietly] Yemekten önce keyfimizi kaçırmayalım, Nesrin. Çorbalar soğumasın.
+[ANLATICI] [softly] En son Nil oturuyor, Ada'dan gözünü kaçırıyor. Öbür uçta Lara'yla Defne sessiz.
+[EMRE] [nervous] Çorbayı bekleyecek vaktimiz yok, baba.
+[ALİ RIZA] [firm] Yemek masasında iş konuşulmaz, Emre.
+[EMRE] [bitter] Yarın akşam teklif bitiyor. Bu bir iş değil, hepimizin hayatı.
+[ZEYNEP] [calm] Emre, babam daha yeni oturdu, bir soluklansın.
+[EMRE] [angry] Beş gündür nefes alamıyorum, abla! Bu akşam karar çıkmadan kalkmayacağız.
+
+====================================================================
+PARÇA 2 · SAHNE 3 · Kadıköy dairesi, yemek masası (19.30–19.45) · 7 ses (LARA, ANLATICI, ALİ RIZA, DEFNE, NESRİN, EMRE, ZEYNEP)
+====================================================================
+
+[LARA] [bitter] Yarın akşam altmış milyon uçup gidecek, biz hâlâ eski duvar konuşuyoruz!
+[ANLATICI] [softly] Masanın başında Ali Rıza, karşısında Emre'yle Defne. Tencere ortada, yemek soğuyor.
+[ALİ RIZA] [firm] O eski duvar dediğiniz yer, dedemin babasının son parasıyla aldığı tek sığınak.
+[LARA] [cold] Yüz yıl geçti, baba. Ev boş, çatısı akıyor, her yıl vergisi çıkıyor.
+[DEFNE] [tired] Kimse keyfinden konuşmuyor, Ali Rıza amca. Bu devirde geçinmek kolay değil.
+[NESRİN] [worried] Çocuklar, lütfen. Sesinizi yükseltmeden, kırmadan konuşun.
+[ALİ RIZA] [calm] Altmış milyon bölünür, iki yılda borca harca erir gider. Ama bir çatı kalır.
+[ALİ RIZA] [firm] Başınız sıkıştığında döneceğiniz son kapıyı kendi elinizle yıkmayın.
+[EMRE] [bitter] Başımız zaten sıkıştı, baba! Görmüyor musun?
+[ALİ RIZA] [quietly] Herkes ayağını yorganına göre uzatır, Emre. Otuz yıl dürüstçe yaşadım.
+[ANLATICI] [softly] Masa altında Emre'nin sol bileğindeki saat titriyor. Denetime beş gün kaldı. Gözünü babasına dikiyor.
+[EMRE] [angry] Hep dürüst oldun, ne kazandın?
+[ANLATICI] [softly] Masa bir anda buz kesiyor. Zeynep'in eli bardağı sıkıyor. Gerçeği bir tek o biliyor.
+[ZEYNEP] [angry] Emre! Ağzından çıkanı kulağın duysun!
+[EMRE] [bitter] Ne var abla? Kendi isteğiyle emekli oldu, dışarıdaki dertten haberi bile yok!
+[ZEYNEP] [shaky] Hiçbir şey bilmiyorsun! Babam o işten neden...
+[ANLATICI] [softly] Ali Rıza başını kaldırıp Zeynep'e bakıyor. Tek bir ağır bakış. Zeynep yutkunup susuyor.
+[ALİ RIZA] [quietly] Sus, Zeynep.
+[DEFNE] [suspicious] Neden ne? Bizden bir şey mi saklıyorsunuz?
+[ALİ RIZA] [cold] Saklanan bir şey yok, Defne. Yarın akşam arayıp hayır diyeceğim.
+[NESRİN] [hurt] Ali Rıza, çocukların yüzüne bir bak... En azından dinle.
+[EMRE] [shaky] Baba, yalvarıyorum... Bu evi satmaya mecburum.
+[LARA] [firm] Tek başına karar veremezsin, baba. Herkes fikrini söylesin. Oylayalım!
+
+====================================================================
+PARÇA 3 · SAHNE 4 · Kadıköy dairesi, yemek masası (19.45–19.55) · 8 ses (EMRE, ALİ RIZA, ANLATICI, LARA, ZEYNEP, NİL, ADA, DEFNE)
+====================================================================
+
+[EMRE] [firm] Herkes tek tek söylesin. Satılsın mı, satılmasın mı?
+[ALİ RIZA] [firm] Benim cevabım değişmedi. Satılmasın.
+[ANLATICI] [softly] Kimse çorbasına dokunmamış.
+[EMRE] [shaky] Keyfimden istemiyorum. Yıllardır yük taşıdım, ilk kez sıkıştım. Satılsın.
+[LARA] [calm] Ben de satılsın diyorum. Annem hâlâ pazarda hesap yapıyor, babam yeni emekli oldu.
+[LARA] [firm] Yarın akşam o kapı kapanır. Ben de kendi hayatımı kurmak istiyorum.
+[ZEYNEP] [calm] Benim oyum satılmasın.
+[LARA] [sarcastic] Tabii abla, senin bağda tuzun kuru.
+[ZEYNEP] [firm] Tuzum kuru değil, Lara. Burun kıvırdınız ama huzuru orada buldum.
+[ZEYNEP] [quietly] Parayı bölüşürsek yarın yüz yüze bile bakmayız. Babam haklı, satılmasın.
+[EMRE] [nervous] İkiye iki. Nil, sen ne diyorsun?
+[ANLATICI] [softly] Nil'in eli boynundaki beyaz kulaklığa gidiyor. Ada gözünü ablasından ayırmıyor.
+[NİL] [quietly] Hepiniz kendi yolunuzu çizdiniz. Ben yirmi iki yaşındayım, hâlâ el açıyorum.
+[NİL] [firm] Kendi ayaklarımın üstünde durmak istiyorum. Satılsın.
+[ADA] [surprised] Abla...
+[EMRE] [nervous] Üçe iki. Ada, sen kaldın.
+[ADA] [quietly] Evde herkes bir şey saklıyor. Kimse kimseyi dinlemiyor.
+[ADA] [firm] Ev giderse bizi tutan son şey de gider. "Görmedim" deyince bir şey yok olmuyor, baba. Satılmasın.
+[ANLATICI] [softly] Ali Rıza'nın eli saatinin zincirinde donuyor.
+[DEFNE] [angry] Dörde üç! Ben bu ailenin geliniyim, yükünü ben de çekiyorum. Satılsın!
+[ZEYNEP] [calm] Sözün başımız üstüne, Defne. Ama bu oy babamın evlatlarıyla annemin.
+[DEFNE] [hurt] Yük taşırken ailedenim, karar verirken dışarıda. Anladım.
+[EMRE] [quietly] Üçe üç. [pause] Anne... son söz sende.
+[ANLATICI] [softly] Gözler Nesrin'de. Ali Rıza'ya, sonra Emre'ye bakıyor. Sağ bileğindeki tek altın bileziğe dokunuyor.
+[ANLATICI] [softly] Camın dışından sarı bir yaprak düşüyor. Dudaklarını aralıyor, susuyor. [pause] Nesrin hangi tarafı seçecek?
